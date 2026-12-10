@@ -1,0 +1,132 @@
+---
+title: Work with tasks and projects
+description: Track follow-ups as tasks, group tasks in projects, and see them on each account.
+---
+
+Use a task for a follow-up or for something that you promised a customer. Use a project to
+group tasks for one or more accounts, for example an onboarding or a migration.
+
+Open **Tasks** in the sidebar. It has two pages: **Tasks** and **Projects**.
+
+{/* screenshot needed: the Tasks list, grouped by status */}
+
+## The Tasks list
+
+Each task has a number, for example **T-12**. The list groups the tasks by status: **To do**,
+**In progress**, **Blocked**, **Done** and **Cancelled**. The groups **Done** and **Cancelled**
+start closed. The line above the list shows how many tasks are open, overdue, due this week and
+blocked.
+
+- To change the status of a task, select the status mark before its title.
+- A task with subtasks shows its progress next to the title, for example **2/5**. Select it to
+  show or hide the subtasks.
+- Sort, group, filter and choose the properties that show, as on the other lists. The search
+  looks at titles, task numbers, accounts and projects.
+
+To change many tasks at once, select them. Then change the status, the assignee, the priority,
+the due date or the project in the bar at the bottom. When you delete tasks, you can select
+**Undo** for a few seconds.
+
+When you mark a task done and it has open subtasks, Aloy asks what to do with them. Select
+**Mark them done too**, or select **Only** and the task number to keep the subtasks open.
+
+## The Projects list
+
+Each project has a number, for example **P-4**. The list groups the projects by status:
+**Planned**, **In progress**, **Paused**, **Review**, **Completed** and **Archived**. The line
+above the list shows how many projects are in progress, planned, past due and in review.
+
+- When you complete or archive a project with open tasks, Aloy asks what to do with them:
+  **Mark them done**, **Cancel them** or **Delete them**.
+- When you reopen a project and Aloy cancelled its tasks when you completed it, Aloy asks:
+  **Restore them** or **Keep them cancelled**.
+- When you delete a project with tasks, Aloy asks: **Keep the tasks** (they stay on their
+  accounts, with no project) or **Delete the tasks too**.
+
+To use a project again, open it, open the **More** menu and select **Use as a template**. The
+**Templates** view lists your templates. A template does not show in your other views.
+
+## Create a task or a project
+
+1. On **Tasks** or **Projects**, select **New** (or press **C**). The panel opens on the right.
+   To change between a task and a project, select the title of the panel.
+2. Type a title.
+3. For a project, choose a template in **Start from**, or keep **Blank**.
+4. Set the properties: status, priority, assignee (owner for a project), co-owner, due date and
+   accounts. For a task, you can also choose a project and a phase.
+5. Optional: type a description. Add subtasks to a task, or phases to a project.
+6. Select **Create task** or **Create project**.
+
+Aloy shows a notice, for example "Created T-34 on Acme." Select **Undo** in the notice to delete
+what you created. For a project, this also deletes its tasks. For a task, it also deletes its
+subtasks.
+
+- **Accounts:** add one or more accounts, or a segment. A segment adds the accounts that are in
+  it now. Accounts that join the segment later do not get the task.
+- **Creates:** with two or more accounts, choose **1 shared task** (done once for all accounts)
+  or one task for each account. Projects work the same way.
+- **Create more:** turn it on to create the next task at once. The panel stays open.
+- **Discard** closes the panel. To get your text back, select **Undo** in the notice.
+
+You can also create a task on an account: open the account, select **New**, then **Task**. The
+account is already set.
+
+{/* screenshot needed: the New task panel with properties and subtasks */}
+
+## Open a task
+
+Select a task to open it. It fills the screen. The list is on the left; press **Q** to show or
+hide it. The right panel has the tabs **Details**, **Account** (or **Accounts**) and **Issues**.
+
+- **Mark done** (or **Shift+C**) closes the task. **Reopen** opens it again.
+- Select the title or the description to change it.
+- In **Subtasks**, type in **Add a subtask** and press **Enter**. Each subtask has its own number,
+  assignee and due date, so it shows in the lists.
+
+A subtask uses the accounts, the project and the phase of its parent task. You change these on
+the parent. A subtask has no subtasks of its own. It has a **Checklist** for quick steps: type
+in **Add an item** and press **Enter**.
+
+Keys: **J** and **K** go to the next and the previous task, **S** changes the status, **E**
+opens the edit panel, **Cmd+Z** (**Ctrl+Z** on Windows) undoes the last change, and **Esc** goes
+back.
+
+## Open a project
+
+Select a project to open it. The **Tasks** card shows the tasks of the project and how much is
+done.
+
+- Select **Add task** to create a task in this project.
+- Type in **Add a phase** and press **Enter** to add a phase, for example Kickoff or Go-live.
+- When the project has phases, choose **Phase** or **Status** to group the tasks.
+- Open the menu of a phase to rename it, set its target date, move it up or down, or delete it.
+- **Complete** (or **Shift+C**) completes the project. **Reopen** opens it again.
+
+{/* screenshot needed: a project with phases and tasks */}
+
+## Set a due date and a time
+
+1. Select the due date of a task or a project.
+2. Select a quick pick, for example **Today**, **Tomorrow** or **Next Monday**, or a day in the
+   calendar.
+3. Optional: type a time in 24-hour format, for example `14:30`. You can also type `1430`.
+4. Select **Done**, or press **Enter**.
+
+The time is in your Personal timezone. The picker shows your timezone next to the time. When the
+Workspace timezone is another timezone, the picker also shows the same time in Workspace time.
+To remove the time and keep the day, select the **X** next to the time. To remove the due date,
+select **No due date**.
+
+Aloy shows all dates and times in your Personal timezone. To change it, open **Settings** →
+**Personal** → **Profile**, select the **Preferences** tab, and choose your **Timezone**.
+
+When you change the due date in a list, you change the day only. The time stays.
+
+## See tasks on an account
+
+Open an account and select the **Tasks** tab. Choose **Tasks** or **Projects** to see the tasks
+and projects of this account. A subtask shows here when its parent task is on the account.
+Select a row to open it; **Esc** brings you back to the account. Select **Open in Tasks** or
+**Open in Projects** to open the full list.
+
+{/* screenshot needed: the Tasks tab of an account */}

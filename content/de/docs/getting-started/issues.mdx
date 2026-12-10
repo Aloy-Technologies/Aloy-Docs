@@ -1,0 +1,77 @@
+---
+title: Mit Issues arbeiten
+description: Sortiere deine Issues auf dem Board, beantworte sie im Fokusmodus und lege ein Issue von Hand an.
+---
+
+Jede Nachricht, die ein Kunde über Slack, E-Mail oder ein Formular schickt, öffnet ein Issue.
+Öffne **Support** in der Seitenleiste, um sie zu sehen.
+
+{/* screenshot needed: the Issues board with the five columns */}
+
+## Spalten und State
+
+Jedes Issue steht in einer von fünf Spalten: **New**, **On you**, **On customer**, **On hold**
+und **Closed**. Die Spalte setzt den State des Issues:
+
+| Spalte | State |
+|---|---|
+| New | Open |
+| On you | Pending |
+| On customer | Pending |
+| On hold | On hold |
+| Closed | Closed |
+
+Automations lesen den State. Um die Spalte zu ändern, ziehst du die Karte in eine andere Spalte
+oder wählst eine Spalte im Issue. Wenn du ein Issue beantwortest, wandert es nach
+**On customer**, außer es ist on hold.
+
+Die Priorität heißt **P0 Urgent**, **P1 High**, **P2 Normal** und **P3 Low**.
+
+## Board und Tabelle
+
+Jede View hat zwei Layouts: **Board** und **Table**. Das Board ist der Standard. Wähle das Layout
+rechts neben den View-Tabs; jede View behält ihr eigenes Layout. Mit den Werkzeugen daneben
+sortierst und gruppierst du und wählst die Properties, die sichtbar sind. Zum Filtern wählst du
+**+ Filter** unter den View-Tabs, dann eine Property und ihre Werte. Im Suchfeld findest du eine
+Property oder einen Wert, zum Beispiel den Namen eines Accounts.
+
+Auf dem Board zeigt **Group** eine Zeile für jeden Wert, zum Beispiel für jede zugewiesene Person,
+jede Priorität oder jede Account Health. Zieh eine Karte in eine andere Zeile, um die zugewiesene
+Person oder die Priorität zu ändern. Jede View behält ihre eigene Board-Gruppierung. Du kannst auch
+nach den Properties des Accounts filtern und gruppieren, zum Beispiel **Account Health** oder
+**Account Owner**.
+
+Um viele Issues auf einmal zu ändern, wählst du sie aus. In der Tabelle wählst du das Kästchen der
+Zeile. Im Board wählst du das Kästchen oben rechts auf der Karte, oder du hältst **Cmd** (**Strg**
+unter Windows) und wählst die Karten. Mit **Shift** wählst du einen Bereich, oder du zeigst auf eine
+Karte und drückst **X**. Dann änderst du in der Leiste unten die zugewiesene Person, die Spalte oder
+die Priorität. Mit **Esc** hebst du die Auswahl auf. Wenn du Issues löschst, kannst
+du für ein paar Sekunden **Undo** wählen.
+
+## Ein Issue im Fokusmodus beantworten
+
+Wähle ein Issue, um es im Fokusmodus zu öffnen. Links steht deine Queue: die offenen Issues in
+**New** und **On you**, die niemandem oder dir zugewiesen sind.
+
+- **Reply** schickt deine Nachricht in deinem Namen in den Channel des offenen Tabs.
+- **Internal note** bleibt in Aloy. Sie geht an keinen Channel. Tippe `@`, um eine Teamkollegin
+  oder einen Teamkollegen zu erwähnen.
+- **+ Internal thread** startet einen Thread zum Issue in einem deiner internen Slack-Channels.
+  Antworten in diesem Thread erscheinen im Issue.
+
+Wenn du als Erste oder Erster auf ein Issue antwortest, das niemandem zugewiesen ist, weist Aloy
+es dir zu. Text, den du noch nicht gesendet hast, bleibt stehen, wenn du zu einem anderen Tab oder
+Issue wechselst.
+
+Tasten: **J** und **K** gehen zum nächsten und vorigen Issue, **R** startet eine Antwort, **N**
+eine Internal note, **Shift+C** schließt das Issue, und **Esc** führt zurück zum Board.
+
+## Ein Issue von Hand anlegen
+
+Issues aus Slack, E-Mail und Formularen entstehen von selbst. So hältst du einen Anruf, ein
+Meeting oder etwas fest, das dir selbst aufgefallen ist:
+
+1. Wähle in **Support** **New** (oder drücke **C**).
+2. Gib einen Titel ein und wähle den Account.
+3. Optional: Wähle einen Contact oder lege einen neuen an, und setze die anderen Properties.
+4. Wähle **Create issue**.

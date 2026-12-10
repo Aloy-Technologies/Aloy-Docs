@@ -1,0 +1,144 @@
+---
+title: Mit Tasks und Projects arbeiten
+description: Halte Follow-ups als Tasks fest, fasse Tasks in Projects zusammen und sieh sie bei jedem Account.
+---
+
+Nutze einen Task für ein Follow-up oder für etwas, das du einem Kunden versprochen hast. Nutze
+ein Project, um Tasks für einen oder mehrere Accounts zusammenzufassen, zum Beispiel ein
+Onboarding oder eine Migration.
+
+Öffne **Tasks** in der Seitenleiste. Dort gibt es zwei Seiten: **Tasks** und **Projects**.
+
+{/* screenshot needed: the Tasks list, grouped by status */}
+
+## Die Liste Tasks
+
+Jeder Task hat eine Nummer, zum Beispiel **T-12**. Die Liste gruppiert die Tasks nach Status:
+**To do**, **In progress**, **Blocked**, **Done** und **Cancelled**. Die Gruppen **Done** und
+**Cancelled** sind zuerst zugeklappt. Die Zeile über der Liste zeigt, wie viele Tasks offen,
+überfällig, diese Woche fällig und blockiert sind.
+
+- Um den Status eines Tasks zu ändern, wählst du das Status-Zeichen vor seinem Titel.
+- Ein Task mit Subtasks zeigt seinen Fortschritt neben dem Titel, zum Beispiel **2/5**. Wähle
+  ihn, um die Subtasks ein- oder auszublenden.
+- Sortiere, gruppiere, filtere und wähle die sichtbaren Properties wie in den anderen Listen.
+  Die Suche durchsucht Titel, Task-Nummern, Accounts und Projects.
+
+Um viele Tasks auf einmal zu ändern, wählst du sie aus. Dann änderst du in der Leiste unten den
+Status, die zugewiesene Person, die Priorität, das Fälligkeitsdatum oder das Project. Wenn du
+Tasks löschst, kannst du für ein paar Sekunden **Undo** wählen.
+
+Wenn du einen Task auf Done setzt und er offene Subtasks hat, fragt Aloy, was mit ihnen
+passieren soll. Wähle **Mark them done too**, oder wähle **Only** und die Task-Nummer, damit die
+Subtasks offen bleiben.
+
+## Die Liste Projects
+
+Jedes Project hat eine Nummer, zum Beispiel **P-4**. Die Liste gruppiert die Projects nach
+Status: **Planned**, **In progress**, **Paused**, **Review**, **Completed** und **Archived**.
+Die Zeile über der Liste zeigt, wie viele Projects laufen, geplant, überfällig und in Review
+sind.
+
+- Wenn du ein Project mit offenen Tasks abschließt oder archivierst, fragt Aloy, was mit ihnen
+  passieren soll: **Mark them done**, **Cancel them** oder **Delete them**.
+- Wenn du ein Project wieder öffnest und Aloy seine Tasks beim Abschließen abgebrochen hat, fragt
+  Aloy: **Restore them** oder **Keep them cancelled**.
+- Wenn du ein Project mit Tasks löschst, fragt Aloy: **Keep the tasks** (sie bleiben ohne
+  Project bei ihren Accounts) oder **Delete the tasks too**.
+
+Um ein Project wieder zu verwenden, öffnest du es, öffnest das Menü **More** und wählst **Use as
+a template**. Die View **Templates** zeigt deine Vorlagen. Eine Vorlage erscheint nicht in deinen
+anderen Views.
+
+## Einen Task oder ein Project anlegen
+
+1. Wähle auf **Tasks** oder **Projects** **New** (oder drücke **C**). Rechts öffnet sich das
+   Panel. Um zwischen Task und Project zu wechseln, wählst du den Titel des Panels.
+2. Gib einen Titel ein.
+3. Für ein Project wählst du unter **Start from** eine Vorlage, oder du lässt **Blank** stehen.
+4. Setze die Properties: Status, Priorität, zugewiesene Person (bei einem Project die
+   verantwortliche Person), Co-owner, Fälligkeitsdatum und Accounts. Für einen Task kannst du
+   auch ein Project und eine Phase wählen.
+5. Optional: Gib eine Beschreibung ein. Füge einem Task Subtasks hinzu oder einem Project Phasen.
+6. Wähle **Create task** oder **Create project**.
+
+Aloy zeigt eine Meldung, zum Beispiel „Created T-34 on Acme.“ Wähle **Undo** in der Meldung, um
+das Angelegte wieder zu löschen. Bei einem Project löscht das auch seine Tasks. Bei einem Task
+löscht es auch seine Subtasks.
+
+- **Accounts:** Füge einen oder mehrere Accounts hinzu oder ein Segment. Ein Segment fügt die
+  Accounts hinzu, die jetzt darin sind. Accounts, die später ins Segment kommen, bekommen den
+  Task nicht.
+- **Creates:** Bei zwei oder mehr Accounts wählst du **1 shared task** (einmal erledigt für alle
+  Accounts) oder einen Task pro Account. Bei Projects funktioniert es genauso.
+- **Create more:** Schalte es ein, um gleich den nächsten Task anzulegen. Das Panel bleibt offen.
+- **Discard** schließt das Panel. Um deinen Text zurückzubekommen, wählst du **Undo** in der
+  Meldung.
+
+Du kannst einen Task auch bei einem Account anlegen: Öffne den Account, wähle **New** und dann
+**Task**. Der Account ist schon gesetzt.
+
+{/* screenshot needed: the New task panel with properties and subtasks */}
+
+## Einen Task öffnen
+
+Wähle einen Task, um ihn zu öffnen. Er füllt den Bildschirm. Links steht die Liste; mit **Q**
+blendest du sie ein oder aus. Das Panel rechts hat die Tabs **Details**, **Account** (oder
+**Accounts**) und **Issues**.
+
+- **Mark done** (oder **Shift+C**) schließt den Task. **Reopen** öffnet ihn wieder.
+- Wähle den Titel oder die Beschreibung, um sie zu ändern.
+- Tippe unter **Subtasks** in **Add a subtask** und drücke **Enter**. Jeder Subtask hat eine
+  eigene Nummer, eine zugewiesene Person und ein Fälligkeitsdatum. So erscheint er in den Listen.
+
+Ein Subtask nutzt die Accounts, das Project und die Phase seines übergeordneten Tasks. Du
+änderst sie beim übergeordneten Task. Ein Subtask hat keine eigenen Subtasks. Er hat eine
+**Checklist** für kurze Schritte: Tippe in **Add an item** und drücke **Enter**.
+
+Tasten: **J** und **K** gehen zum nächsten und vorigen Task, **S** ändert den Status, **E**
+öffnet das Panel zum Bearbeiten, **Cmd+Z** (**Strg+Z** unter Windows) macht die letzte Änderung
+rückgängig, und **Esc** führt zurück.
+
+## Ein Project öffnen
+
+Wähle ein Project, um es zu öffnen. Die Karte **Tasks** zeigt die Tasks des Projects und wie
+viel erledigt ist.
+
+- Wähle **Add task**, um einen Task in diesem Project anzulegen.
+- Tippe in **Add a phase** und drücke **Enter**, um eine Phase hinzuzufügen, zum Beispiel
+  Kickoff oder Go-live.
+- Wenn das Project Phasen hat, gruppierst du die Tasks mit **Phase** oder **Status**.
+- Im Menü einer Phase benennst du sie um, setzt ihr Zieldatum, verschiebst sie nach oben oder
+  unten oder löschst sie.
+- **Complete** (oder **Shift+C**) schließt das Project ab. **Reopen** öffnet es wieder.
+
+{/* screenshot needed: a project with phases and tasks */}
+
+## Ein Fälligkeitsdatum mit Uhrzeit setzen
+
+1. Wähle das Fälligkeitsdatum eines Tasks oder eines Projects.
+2. Wähle eine Schnellauswahl, zum Beispiel **Today**, **Tomorrow** oder **Next Monday**, oder
+   einen Tag im Kalender.
+3. Optional: Gib eine Uhrzeit im 24-Stunden-Format ein, zum Beispiel `14:30`. Du kannst auch
+   `1430` tippen.
+4. Wähle **Done** oder drücke **Enter**.
+
+Die Uhrzeit gilt in deiner Personal timezone. Der Picker zeigt deine Zeitzone neben der Uhrzeit.
+Wenn die Workspace timezone eine andere ist, zeigt der Picker dieselbe Uhrzeit auch in
+Workspace time. Um nur die Uhrzeit zu entfernen und den Tag zu behalten, wählst du das **X**
+neben der Uhrzeit. Um das Fälligkeitsdatum zu entfernen, wählst du **No due date**.
+
+Aloy zeigt alle Daten und Uhrzeiten in deiner Personal timezone. Um sie zu ändern, öffnest du
+**Settings** → **Personal** → **Profile**, wählst den Tab **Preferences** und wählst deine
+**Timezone**.
+
+Wenn du das Fälligkeitsdatum in einer Liste änderst, änderst du nur den Tag. Die Uhrzeit bleibt.
+
+## Tasks bei einem Account sehen
+
+Öffne einen Account und wähle den Tab **Tasks**. Wähle **Tasks** oder **Projects**, um die Tasks
+und Projects dieses Accounts zu sehen. Ein Subtask erscheint hier, wenn sein übergeordneter
+Task beim Account ist. Wähle eine Zeile, um sie zu öffnen; **Esc** bringt dich zurück zum
+Account. Wähle **Open in Tasks** oder **Open in Projects**, um die ganze Liste zu öffnen.
+
+{/* screenshot needed: the Tasks tab of an account */}

@@ -1,0 +1,137 @@
+---
+title: Mit deinem Team auf People arbeiten
+description: Sieh, wer verfügbar ist, setze deine Arbeitszeiten und deine Abwesenheit, und gib die Arbeit eines deaktivierten Teammates weiter.
+---
+
+**People** zeigt deine Teammates in diesem Workspace: wer sie sind, was sie gut können und ob
+sie gerade verfügbar sind. Öffne **People** in der Seitenleiste.
+
+{/* screenshot needed: the People page with the Teams card and the list of teammates */}
+
+## Die Seite People
+
+Die Liste zeigt jeden Teammate mit den Spalten **Name**, **Availability**, **Role**, **Teams**,
+**Expertise** und **Local time**. Die Karte **Teams** links zeigt **All teammates**, jedes Team
+und **No team**. Wähle ein Team, um nur seine Teammates zu sehen.
+
+- **Search** (oder **/**) durchsucht Namen, E-Mail-Adressen, Teams und Expertise.
+- **Filter** (oder **F**) filtert nach **Expertise**, **Speaks**, **Role**, **Availability** und
+  **Timezone**. Bei einem Expertise-Filter wählst du das niedrigste Level, das du brauchst.
+- **Group** gruppiert die Liste nach **Role**, **Availability** oder **Timezone**.
+
+Wähle einen Teammate, um rechts sein Profil zu öffnen. Um dein eigenes Profil zu ändern, wählst
+du **Edit** (oder drückst **E**) und dann **Save changes**.
+
+Admins sehen auch die Tabs **Active**, **Pending** und **Disabled**. Sie legen mit **New team**
+ein Team an und fügen mit **Invite** Personen hinzu. **Invite** öffnet **Settings** →
+**Workspace** → **Members** mit **Add people**.
+
+## Expertise
+
+Expertise zeigt deinem Team, was jeder Teammate gut kann, zum Beispiel SSO oder Billing. Jeder
+Teammate wählt seine Expertise-Bereiche und setzt ein Level: **Learning**, **Skilled** oder
+**Expert**.
+
+Ein Admin legt die Liste der Expertise-Bereiche für den Workspace an:
+
+1. Öffne **Settings** → **Workspace** → **Members** und wähle den Tab **Expertise**.
+2. Wähle **Add**, gib einen Namen ein und wähle **Add**.
+3. Um einen Bereich umzubenennen oder zu löschen, öffnest du das Menü seiner Zeile.
+
+So fügst du deine Expertise hinzu:
+
+1. Wähle dich selbst auf **People** und dann **Edit**.
+2. Wähle **Add expertise** und einen Bereich. Er beginnt mit **Skilled**.
+3. Wähle das Level und dann **Save changes**.
+
+Admins ändern die Expertise jedes Teammates auf dieselbe Art.
+
+## Working hours und Availability
+
+Jeder Teammate hat Working hours. Sie gelten in deiner Personal timezone und sind in jedem
+Workspace gleich. Ein neuer Teammate beginnt mit Montag bis Freitag, 09:00 bis 17:00 Uhr. Ändere sie auf deine eigenen Zeiten.
+
+Availability zeigt, ob ein Teammate gerade Arbeit übernehmen kann. Sie erscheint in der Liste
+und als Zeichen an jedem Avatar:
+
+- **Available**: in seinen Working hours.
+- **After hours**: außerhalb seiner Working hours. Aloy setzt das aus den Working hours.
+- **Unavailable**: abwesend, oder von einem Admin als nicht verfügbar gesetzt.
+
+So setzt du deine Working hours:
+
+1. Öffne **Settings** → **Personal** → **Profile** und wähle den Tab **Preferences**.
+2. Wähle unter **Working hours** die Tage, an denen du arbeitest, und gib Beginn und Ende deiner
+   Zeiten im 24-Stunden-Format ein, zum Beispiel `09:00` und `17:00`.
+3. Optional: Wähle **Range**, um einen zweiten Zeitraum hinzuzufügen, zum Beispiel nach der
+   Mittagspause. Wähle **Set hours per day**, wenn die Tage verschiedene Zeiten haben.
+4. Wähle **Save**.
+
+Für eine Nachtschicht endet der Zeitraum um `24:00`, und der nächste beginnt um `00:00` am
+nächsten Tag.
+
+Admins können auch die Working hours und die Availability eines Teammates ändern. Wähle den
+Teammate auf **People**. Wähle den Wert neben **Availability**, um ihn als nicht verfügbar zu
+setzen, zum Beispiel **Unavailable today**. Wähle **Edit**, um seine Working hours zu ändern.
+
+{/* screenshot needed: Settings › Profile, Preferences tab, with Availability, Time off and Working hours */}
+
+## Abwesenheit eintragen
+
+Trage eine Abwesenheit ein, wenn du nicht da bist, zum Beispiel im Urlaub oder an einem freien
+Tag.
+
+1. Öffne **Settings** → **Personal** → **Profile** und wähle den Tab **Preferences**.
+2. Wähle unter **Time off** **Set time off…**.
+3. Um heute zu beginnen, wählst du eine Schnellauswahl: **Today only**, **Until Friday**,
+   **For 1 week**, **For 2 weeks** oder **No end date**.
+4. Um eine Abwesenheit ab einem späteren Tag zu planen, wählst du im Kalender den ersten und
+   dann den letzten Tag. Dann wählst du **Done**.
+
+Aloy speichert die Abwesenheit sofort. Ab dem ersten Tag zeigen People und die Auswahl der
+zugewiesenen Person dich als **Unavailable**. Deine Abwesenheit endet von selbst nach dem
+letzten Tag. Um sie zu ändern, wählst du **Change**. Um sie zu beenden, wählst du **End time
+off**, oder **Cancel time off**, wenn sie noch nicht begonnen hat.
+
+## Arbeit einem Teammate zuweisen
+
+Wenn du ein Issue oder einen Task zuweist oder die verantwortliche Person eines Projects oder
+eines Accounts wählst, zeigt die Auswahl das Availability-Zeichen an jedem Avatar. Sie zeigt
+zuerst die Teammates mit **Available**, dann **After hours**, dann **Unavailable**.
+
+Wenn du einen Teammate wählst, der nicht verfügbar ist, zeigt Aloy einen Hinweis, zum Beispiel
+„Priya is unavailable until Dec 12.“ Die Arbeit wird trotzdem zugewiesen.
+
+## Einen Teammate deaktivieren und seine Arbeit weitergeben
+
+Admins können einen Teammate deaktivieren, der geht. Ein deaktivierter Teammate kann sich nicht
+anmelden. Seine Historie bleibt, und du kannst ihn wieder aktivieren.
+
+1. Öffne auf **People** das Menü des Teammates und wähle **Disable teammate**.
+2. Wähle den Tab **Disabled**. Die Spalte **Open work** zeigt die Issues, Tasks, Projects und
+   Accounts, die der Teammate noch hat.
+3. Wähle **Reassign**. Das Profil des Teammates öffnet sich mit **Open work**.
+4. Wähle einen Teammate für **Everything**, oder wähle einen Teammate für jede Art von Arbeit.
+   Offene Issues und offene Tasks können auch **Back to the queue** gehen, ohne zugewiesene
+   Person.
+5. Wähle **Reassign** mit der Anzahl der Einträge.
+
+Die Auswahl zeigt zuerst die Teammates mit **Available**, dann **After hours**, dann
+**Unavailable**. In jeder Gruppe stehen zuerst Teammates aus demselben Team, dann Teammates mit
+derselben Expertise. Die Contacts, Segments und offenen Opportunities eines Accounts gehen mit
+dem Account mit. Um das rückgängig zu machen, wählst du **Undo** in der Meldung.
+
+Damit sich der Teammate wieder anmelden kann, wählst du **Enable** im Tab **Disabled**.
+
+## Business hours und SLA-Timer
+
+Business hours sind die Tage und Zeiten deines Teams, in der Workspace timezone. SLA-Timer zählen
+nur die Business hours. Ein Issue, das am Freitagabend kommt, ist also am Samstag nicht
+überfällig. Ein neuer Workspace beginnt mit Montag bis Freitag, 09:00 bis 17:00.
+
+Admins setzen die Business hours:
+
+1. Öffne **Settings** → **Workspace** → **General**.
+2. Prüfe unter **Currency and time** die **Timezone** des Workspaces.
+3. Wähle unter **Business hours** die Tage und Zeiten, wie bei den Working hours.
+4. Wähle **Save changes**.

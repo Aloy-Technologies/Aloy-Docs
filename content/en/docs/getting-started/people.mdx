@@ -1,0 +1,132 @@
+---
+title: Work with your team on People
+description: See who is available, set your working hours and time off, and move the work of a disabled teammate.
+---
+
+**People** shows your teammates in this workspace: who they are, what they know well, and if
+they are available now. Open **People** in the sidebar.
+
+{/* screenshot needed: the People page with the Teams card and the list of teammates */}
+
+## The People page
+
+The list shows each teammate with the columns **Name**, **Availability**, **Role**, **Teams**,
+**Expertise** and **Local time**. The **Teams** card on the left shows **All teammates**, each
+team, and **No team**. Select a team to see only its teammates.
+
+- **Search** (or press **/**) looks at names, emails, teams and expertise.
+- **Filter** (or press **F**) filters by **Expertise**, **Speaks**, **Role**, **Availability** and
+  **Timezone**. For an expertise filter, choose the lowest level that you need.
+- **Group** groups the list by **Role**, **Availability** or **Timezone**.
+
+Select a teammate to open their profile on the right. To change your own profile, select
+**Edit** (or press **E**), then **Save changes**.
+
+Admins also see the tabs **Active**, **Pending** and **Disabled**. They can select **New team**
+to make a team, and **Invite** to add people. **Invite** opens **Settings** → **Workspace** →
+**Members**, with **Add people**.
+
+## Expertise
+
+Expertise shows your team what each teammate knows well, for example SSO or Billing. Each
+teammate picks their expertise areas and sets a level: **Learning**, **Skilled** or **Expert**.
+
+An admin makes the list of expertise areas for the workspace:
+
+1. Open **Settings** → **Workspace** → **Members** and select the **Expertise** tab.
+2. Select **Add**, type a name, and select **Add**.
+3. To rename or delete an area, open the menu of its row.
+
+To add your expertise:
+
+1. On **People**, select yourself, then select **Edit**.
+2. Select **Add expertise** and choose an area. It starts at **Skilled**.
+3. Choose the level, then select **Save changes**.
+
+Admins can change the expertise of every teammate in the same way.
+
+## Working hours and Availability
+
+Each teammate has Working hours. They are in your Personal timezone, and they are the same in
+every workspace. A new teammate starts with Monday to Friday, 09:00 to 17:00. Change them to your own hours.
+
+Availability shows if a teammate can take work now. It shows in the list and as a mark on each
+avatar:
+
+- **Available**: in their Working hours.
+- **After hours**: outside their Working hours. Aloy sets this from the Working hours.
+- **Unavailable**: on time off, or set as unavailable by an admin.
+
+To set your Working hours:
+
+1. Open **Settings** → **Personal** → **Profile** and select the **Preferences** tab.
+2. In **Working hours**, select the days that you work, and type the start and the end of your
+   hours in 24-hour format, for example `09:00` and `17:00`.
+3. Optional: select **Range** to add a second range, for example after a lunch break. Select
+   **Set hours per day** when the days have different hours.
+4. Select **Save**.
+
+For a night shift, end the range at `24:00` and start the next range at `00:00` on the next day.
+
+Admins can also change the Working hours and the Availability of a teammate. On **People**,
+select the teammate. Select the value next to **Availability** to set them unavailable, for
+example **Unavailable today**. Select **Edit** to change their Working hours.
+
+{/* screenshot needed: Settings › Profile, Preferences tab, with Availability, Time off and Working hours */}
+
+## Set time off
+
+Set time off when you are away, for example on vacation or on a day off.
+
+1. Open **Settings** → **Personal** → **Profile** and select the **Preferences** tab.
+2. In **Time off**, select **Set time off…**.
+3. To start today, select a quick pick: **Today only**, **Until Friday**, **For 1 week**,
+   **For 2 weeks** or **No end date**.
+4. To plan time off from a later day, select the first day and then the last day in the
+   calendar. Then select **Done**.
+
+Aloy saves time off at once. From the first day, People and the assignee pickers show you as
+**Unavailable**. Your time off ends by itself after the last day. To change it, select
+**Change**. To stop it, select **End time off**, or **Cancel time off** when it has not started.
+
+## Assign work to a teammate
+
+When you assign an issue or a task, or choose the owner of a project or an account, the picker
+shows the Availability mark on each avatar. It lists **Available** teammates first, then
+**After hours**, then **Unavailable**.
+
+When you choose a teammate who is unavailable, Aloy shows a warning, for example "Priya is
+unavailable until Dec 12." The work is still assigned.
+
+## Disable a teammate and move their work
+
+Admins can disable a teammate who leaves. A disabled teammate cannot sign in. Their history
+stays, and you can enable them again.
+
+1. On **People**, open the menu of the teammate and select **Disable teammate**.
+2. Select the **Disabled** tab. The **Open work** column shows the issues, tasks, projects and
+   accounts that the teammate still has.
+3. Select **Reassign**. The teammate's profile opens with **Open work**.
+4. Choose one teammate for **Everything**, or choose a teammate for each kind of work. Open
+   issues and open tasks can also go **Back to the queue**, with no assignee.
+5. Select **Reassign** and the number of items.
+
+The picker lists **Available** teammates first, then **After hours**, then **Unavailable**. In
+each group, it lists teammates of the same team first, then teammates with the same expertise.
+The contacts, segments and open opportunities of an account go with the account. To undo the
+move, select **Undo** in the notice.
+
+To let the teammate sign in again, select **Enable** on the **Disabled** tab.
+
+## Business hours and SLA timers
+
+Business hours are the days and hours of your team, in the Workspace timezone. SLA timers count
+only Business hours. For example, an issue that comes in on Friday evening is not late on
+Saturday. A new workspace starts with Monday to Friday, 09:00 to 17:00.
+
+Admins set the Business hours:
+
+1. Open **Settings** → **Workspace** → **General**.
+2. In **Currency and time**, check the **Timezone** of the workspace.
+3. In **Business hours**, choose the days and the hours, as for Working hours.
+4. Select **Save changes**.

@@ -2,6 +2,77 @@
 
 What changed in each Aloy release, newest first.
 
+## v0.7.3 — 2026-12-10
+
+New Support, Tasks, Projects and People pages, and a faster app.
+
+Support, Tasks, Projects and People have a new design. Teammates now have
+expertise, working hours and time off, and SLA timers count only your Business
+hours. Aloy also opens faster, and many small problems are fixed.
+
+### Changed
+
+- **A new Support section.** Issues use the same page as Accounts and
+  Contacts, with a Board and a Table layout in each saved view. Filter, sort,
+  group and select issues, change many at once, and undo a delete for a few
+  seconds. On the board, group by assignee, priority, account health or
+  another property, and drag a card to another row to change it.
+- **Columns set the state.** An issue's column (New, On you, On customer,
+  On hold, Closed) sets its state. Priority shows as P0 Urgent, P1 High,
+  P2 Normal and P3 Low. When you are the first person to answer an unassigned
+  issue, it is assigned to you.
+- **Focus mode for issues.** An open issue fills the screen, with your queue
+  on the left. Press J and K for the next and the previous issue, and Esc to go
+  back. Donna is in the right rail, and Reply sends in your name to the channel
+  of the open tab. You create and edit issues in the panel on the right.
+- **Issue tags, Account labels and Contact labels.** Each has its own list in
+  Settings › Tags & labels, with one of eight colours. Question types are now
+  called issue types. The tags that were on accounts are removed; your tags
+  stay in the Issue tags list.
+- **New Tasks and Projects pages.** Tasks and Projects each have a page in the
+  sidebar, with numbers (T-12, P-4), the same list as Accounts and Issues, and
+  focus mode. Create them in the panel on the right. A task can have subtasks,
+  a project groups its tasks by phase, and a due date can have a time.
+- **A new People page.** People shows your teammates with their availability,
+  role, teams, expertise and local time. Admins make the list of expertise
+  areas, and on the Disabled tab they move the open work of a disabled
+  teammate to other teammates.
+- **Working hours and time off.** Each teammate sets Working hours and time off
+  in Settings › Profile › Preferences. The pickers that assign work show who
+  is available.
+- **Business hours.** Admins set them in Settings › Workspace › General. SLA
+  timers now count only Business hours. A new workspace starts with Monday to
+  Friday, 09:00 to 17:00.
+- **Contacts.** Edit a contact's properties in place, as on an account. A new
+  contact has a first name and a last name, saved as you typed them.
+- **Aloy loads faster.** The first page downloads about half as much as
+  before, and long lists arrive in a much smaller download. When a page cannot
+  load, Aloy says so and gives you a Reload button.
+- **A reply draft stays.** The text in the reply box of an issue stays when you
+  reload the page, until you send it or delete it.
+- **Browser tabs name the workspace,** for example "Contacts · Acme Support".
+- **Settings.** A settings page scrolls once, the selected tab has the coloured
+  line, and a value that you cannot change shows a lock.
+
+### Fixed
+
+- **All issues.** The board, the table, the search and the counts cover every
+  issue. Before, a workspace with more than 500 issues saw only the newest 500.
+- **Due dates.** The day that you pick as a due date is the day that is saved,
+  in every timezone.
+- **Failed loads.** When a list does not load, the page says so and offers
+  "Try again", not "No tasks yet" or a count of 0.
+- **Long names** of accounts, contacts, teams, projects and teammates no longer
+  overlap or push buttons out of view.
+- **Teams.** You can add a teammate to a team again, and a new team keeps its
+  lead as a member.
+- **Disabled teammates** can no longer get new tasks, issues, projects or
+  accounts. Their current work stays with them until you reassign it.
+- **Contact email.** When a retired or deleted contact already has the email,
+  Aloy tells you so. A contact's email must be an email address.
+- **Workspaces.** A workspace cannot take the name of another workspace in your
+  organization, and an account shows only the labels of its own workspace.
+
 ## v0.7.2 — 2026-12-01
 
 Small improvements to the login page and the invitation email.
