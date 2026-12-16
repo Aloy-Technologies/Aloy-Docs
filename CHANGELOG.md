@@ -2,6 +2,16 @@
 
 What changed in each Aloy release, newest first.
 
+## v0.7.5 — 2026-12-16
+
+A small fix in Workspace settings.
+
+### Fixed
+
+- **Workspace settings show the help center address.** Settings › Workspace ›
+  General showed an old address for the Workspace slug. It now shows the
+  address of your help center, such as `yourteam.portal.usealoy.com`.
+
 ## v0.7.4 — 2026-12-16
 
 Your help center, a public roadmap and support email in Aloy.
