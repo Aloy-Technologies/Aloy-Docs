@@ -1,0 +1,152 @@
+---
+title: Eine Roadmap aus Feature Requests planen
+description: Setze, was du baust, auf eine Roadmap, verknüpfe die Feature Requests dazu und sag deinen Kunden, wenn es fertig ist.
+releaseFlag: roadmap
+---
+
+Die Roadmap zeigt, was du bauen willst. Jedes Roadmap-Item kann die Feature Requests verknüpfen,
+die danach fragen. So zeigt das Item, wie groß die Nachfrage ist und wem du Bescheid gibst, wenn
+es fertig ist.
+
+Öffne **Product** in der Seitenleiste und dann **Roadmap**.
+
+{/* screenshot needed: the Roadmap board with the five stages */}
+
+## Das Board
+
+Das Board hat eine Spalte für jede Stage: **Backlog**, **Planned**, **Next**, **In progress**
+und **Done**.
+
+- Ziehe ein Item in eine andere Spalte, um seine Stage zu ändern.
+- Jede Kachel zeigt die gewichtete Nachfrage des Items: die Nachfrage aller verknüpften Feature
+  Requests und die Stimmen von Kunden, die sich im Portal angemeldet haben. Ein Contact zählt
+  einmal, auch wenn er in zwei Requests gefragt oder zusätzlich abgestimmt hat.
+- Eine Kachel in **Done** zeigt, wann das Item ausgeliefert wurde. Eine zweite Zeile zeigt das
+  Datum der Ankündigung oder **Not announced**.
+- Wähle ein Item, um rechts sein Panel zu öffnen. Mit **E** bearbeitest du es.
+- Die Zeile unter dem Titel zeigt, wie viele Items auf der Roadmap sind, wie viele in Arbeit
+  sind, wie viele in den letzten 90 Tagen fertig wurden und wie viele fertige Items noch nicht
+  angekündigt sind.
+- Die Tabs darunter sind **All items** und ein Tab für jede Area.
+
+## Ein Roadmap-Item anlegen
+
+1. Wähle auf **Roadmap** den Punkt **New item** (oder drücke **C**). Das Panel öffnet sich
+   rechts.
+2. Gib einen Titel ein und eine **Public description** in den Worten deiner Kunden.
+3. Setze die **Stage**. Optional: Füge das Item zu einer oder mehreren **Areas** hinzu.
+4. Optional: Wähle unter **Feature requests** den Punkt **Link a request**.
+5. Wähle **Create item**.
+
+Im Panel eines Items kannst du außerdem einen Owner, eine ETA und Tags setzen. Eine neue ETA
+bleibt intern, bis du **Show on the portal** wählst.
+
+## Feature Requests mit einem Item verknüpfen
+
+- Wähle im Panel eines Items **Link a request** und suche den Feature Request.
+- Oder öffne **Feature requests**, wähle einen Request und wähle **Add to roadmap**.
+
+Ein Feature Request folgt seinem Item in drei Momenten:
+
+- Wenn du einen Request mit dem Status **New** verknüpfst, wechselt er zu **Backlog**.
+- Wenn das Item zu **In progress** wechselt, wechseln seine verknüpften Requests mit dem Status
+  **New** oder **Backlog** zu **In progress**.
+- Wenn das Item fertig ist, wechseln seine verknüpften Requests zu **Done**. Archivierte
+  Requests bleiben archiviert.
+
+Jede dieser Änderungen zeigt einen Hinweis mit **Undo**.
+
+## Requests finden, die nicht auf der Roadmap sind
+
+Auf **Feature requests** zeigt die Spalte **Roadmap** das Roadmap-Item jedes Requests mit
+seiner Phase. Um nur die Requests zu sehen, die mit keinem Item verknüpft sind, wählst du
+**Filter**, dann **Roadmap item** und dann **Not linked**. Du kannst auch ein oder mehrere
+Items wählen oder **Linked to any**. Um wieder alle Requests zu sehen, wählst du
+**Clear filters**.
+
+## Nachweise eines Items
+
+Das Panel eines Items hat den Abschnitt **Evidence**. Er zeigt, warum Kunden das Item wollen:
+
+1. **Vote reasons**: die Gründe, die Kunden angeben, wenn sie im Portal für das Item
+   abstimmen, die neuesten zuerst. Ein angemeldeter Kunde erscheint mit seinem Contact, seinem
+   Account und seinem Role weight. Eine Stimme ohne Anmeldung erscheint als **Anonymous** und
+   zählt nicht mit.
+2. Danach die Nachweise jedes verknüpften Feature Requests, nach Request gruppiert.
+
+Ein Grund zu einer Stimme ist nur ein Nachweis für das Roadmap-Item. Er ist kein Nachweis für
+einen Feature Request und erhöht die gewichtete Nachfrage eines Requests nicht. Die Stimme
+eines angemeldeten Kunden erhöht die gewichtete Nachfrage des Items um das Role weight des
+Contacts. Die Gründe sind nie öffentlich: Nur dein Team sieht sie.
+
+## Areas
+
+Eine Area ist ein Teil deiner Roadmap, zum Beispiel ein Produkt oder ein Team. Ein Item kann in
+mehr als einer Area sein.
+
+1. Wähle auf **Roadmap** den Punkt **New area**.
+2. Gib einen Namen ein. Optional: Gib einen Untertitel ein.
+3. Wähle **Create area**.
+
+Eine Area ist **Enabled** oder ausgeschaltet. Eine eingeschaltete Area ist der Teil der Roadmap,
+den du mit Kunden teilst. Ein Item, das in keiner eingeschalteten Area ist, bleibt intern. Um
+die Areas zu ändern, wählst du **Manage areas**.
+
+Im Portal jedes Workspace ist die Roadmap eingeschaltet. Ein Admin kann sie ausschalten: Öffne
+**Settings**, **Portal**, und schalte **Roadmap** aus. Das Help Center bleibt eingeschaltet.
+Solange die Roadmap aus ist, behält das Help Center den Link **Request a feature**. Er öffnet
+das Standardformular deines Workspace für Feature Requests.
+
+## Ein Item ausliefern
+
+Ziehe ein Item nach **Done**. Das Item ist sofort ausgeliefert; Aloy fragt nicht nach. In dem
+Hinweis kannst du **Undo** wählen.
+
+Was danach passiert, hängt von der Einstellung **Draft an announcement when an item ships** ab:
+
+- **An** (Standard): Nach dem Verschieben entwirft Donna eine Ankündigung. Der Entwurf wartet
+  im Ankündigungs-Panel des Items und im AI work panel. Ein Teammitglied sendet ihn oder wählt
+  **Not now**. Aloy sendet nie von selbst. Jeder Entwurf verbraucht Credits.
+- **Aus**: Aloy erstellt keinen Entwurf. Um das Item anzukündigen, wählst du beim Item
+  **Announce**.
+
+Wenn Donna für deinen Workspace aus ist oder dein Workspace keine Credits hat, wird das Item
+ohne Entwurf ausgeliefert und zeigt **Not announced**. Wähle beim Item **Announce**, um die
+Ankündigung zu beginnen.
+
+Wenn du das Verschieben nach **Done** rückgängig machst, entfernt Aloy den Entwurf, der noch
+nicht gesendet ist.
+
+Ein Admin stellt **Draft an announcement when an item ships** unter **Settings**, **Portal**
+auf dem Tab **Roadmap** unter **Announcements** ein.
+
+## Ein fertiges Item ankündigen
+
+Die Ankündigung sagt den Kunden, die gefragt haben, dass das Item fertig ist.
+
+1. Wähle auf der Kachel des Items in **Done** den Punkt **Review draft**, wenn ein Entwurf
+   wartet, oder **Announce**, wenn es keinen Entwurf gibt. Du kannst auch die Schaltfläche im
+   Panel des Items nutzen: **Announce** oder zum Beispiel **Announce to 3 accounts**. Das
+   Ankündigungs-Panel öffnet sich.
+2. Lies die **Message** und ändere sie, wo es nötig ist. Das Panel zeigt, wer den Entwurf
+   geschrieben hat, zum Beispiel **Drafted by Donna**.
+3. Prüfe unter **Send to** die Empfänger. Sie sind nach Account gruppiert, und jede Person zeigt
+   einen Grund: **Asked**, **Voted**, **Follows** oder **Sent the form**. Entferne den Haken
+   einer Person oder eines Accounts, um sie auszulassen.
+4. Wähle unter **Channels** die Punkte **Email the Contacts who asked** und
+   **Post in the account’s shared Slack channel**. Ein Kanal, der nicht eingerichtet ist, zeigt
+   den Grund.
+5. Optional: Wähle **Send me a preview**, um die E-Mail selbst zu bekommen.
+6. Wähle **Send**.
+
+Du kannst 6 Sekunden lang **Undo** wählen. Danach sendet Aloy die Ankündigung. Jede Person
+bekommt eine E-Mail, und eine Antwort kommt als Unterhaltung beim Account an. Das Item zeigt dann
+**Announced** mit dem Datum. Wähle im Panel des Items **See delivery**, um zu sehen, wer sie
+bekommen hat.
+
+- **Not now** schließt die Ankündigung, ohne sie zu senden. Du kannst das Item später
+  ankündigen.
+- Ein Entwurf, der auf dich wartet, erscheint auch im AI work panel als Freigabe:
+  **Announcement for** und der Titel des Items. Wähle ihn, um das Ankündigungs-Panel zu öffnen.
+
+{/* screenshot needed: the announce panel with the message and the recipients by account */}

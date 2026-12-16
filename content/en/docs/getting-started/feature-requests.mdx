@@ -1,0 +1,162 @@
+---
+title: Work with feature requests
+description: See what customers ask for, who asked, and how much demand each feature request has.
+---
+
+A feature request is something that customers ask you to build. Aloy keeps each feature request
+together with its evidence: the customer messages that show the ask. So you see who asked, and
+how much demand a request has.
+
+Open **Product** in the sidebar, then **Feature requests**.
+
+{/* screenshot needed: the Feature requests list with the preview of one request */}
+
+## The list
+
+Each feature request has a number, for example **FR-12**, and a status: **New**, **Backlog**,
+**In progress**, **Done** or **Archived**.
+
+- The tabs are **Open**, **Done** and **Archived**. The **Open** tab groups the requests by
+  status.
+- The line under the title shows how many requests are open and new, how many came from a form,
+  and how many are possible duplicates.
+- Select a request to see its preview on the right: the weighted demand, the accounts, who asked
+  and the latest quotes from customers.
+- To open a request, select **Open the request** in the preview, or press **Enter**.
+- To change the status, select the status mark of a request, or press **S**.
+- The search looks at titles, descriptions, accounts and the people who asked.
+- The **Owner** column shows the teammate who owns a request.
+
+## Filter the list
+
+Select **Filter** next to the search. Pick a property, then pick one or more values.
+
+- **Owner**: **No owner**, or one or more teammates.
+- **Roadmap item**: **Not linked**, **Linked to any**, or one or more roadmap items. This
+  property shows only when the roadmap is on for your workspace.
+
+A request shows when it matches one of the values of a property. With two properties, a request
+must match both. The filters apply to all three tabs and stay when you leave the page. The
+counts on the tabs do not change. To remove all filters, select **Clear filters**.
+
+To change many requests at once, select them. Then select **Merge**, **Status**, **Archive** or
+**Delete** in the bar at the bottom.
+
+## Weighted demand
+
+**Weighted demand** is one number that shows how much demand a request has.
+
+- Each Contact who asked counts once, also when the Contact asked two times.
+- A Contact counts with their **Role weight**. The role of a Contact sets the weight, so a
+  decision maker counts more than an occasional user.
+- Only a Contact on an account counts.
+- A request that came from a form shows the mark **From portal**. Its sender did not sign in, so
+  the sender shows as **Not verified** and adds no weight.
+
+## Create a feature request
+
+1. On **Feature requests**, select **New feature request** (or press **C**). The panel opens on
+   the right.
+2. Type a title. While you type, **Similar requests** shows requests that are already there.
+   Select **Open it** to use one of them.
+3. Optional: type a description, set the status and choose an **Owner**.
+4. Optional: under **Evidence**, search for an issue and select it.
+5. Select **Create request**.
+
+A form can also create feature requests. See
+[Collect feature requests with a form](/en/docs/integrations/feature-request-forms/).
+
+## Open a feature request
+
+Select a request and press **Enter** to open it. It fills the screen. The list is on the left;
+press **Q** to show or hide it.
+
+- The line under the title shows the weighted demand, the number of accounts, the date of the
+  last mention and one date: **Done on** when the request is done and did not change after
+  that, else **Updated on** when it changed after it was created, else **Created on**.
+- On the **Details** tab, **Properties** shows **Created**, **Updated** and, for a request with
+  the status **Done**, **Done on**.
+- **Owner** is the teammate who owns the request. Select the owner, or **Set owner**, to choose
+  a teammate. To remove the owner, select **Clear** in the list. Aloy never sets an owner
+  by itself. When a teammate is removed from the workspace, their requests have no owner.
+- The **Evidence** tab shows the customer messages that show the ask, grouped by day. Select a
+  quote to read the conversation around it.
+- The right panel has the tabs **Details**, **Accounts** and **Activity**, and a **Donna** tab
+  with questions that you can ask about the request.
+- Select the title or the description to change it.
+- Open the **⋯** menu to edit, archive or delete the request, or to copy its link.
+
+Keys: **J** and **K** go to the next and the previous request, **S** changes the status, **E**
+opens the edit panel, and **Esc** goes back to the list.
+
+{/* screenshot needed: an open feature request with the Evidence tab and the Details panel */}
+
+## Link evidence
+
+Evidence is a customer message in an issue. One issue can give several pieces of evidence.
+
+1. Open a request. On the **Evidence** tab, select **Add evidence from an issue**.
+2. Search for the issue and select it.
+3. Pick the customer messages that show the ask. A reply of a teammate cannot be evidence.
+4. Select **Link 1 message** (the number shows how many messages you picked).
+
+In the issue, each of these messages now shows **Evidence for FR-12**, with a link to the request.
+To remove a piece of evidence, select **Unlink this evidence** on its row. You can select
+**Undo** in the notice.
+
+## Merge feature requests
+
+When two requests ask for the same thing, merge them.
+
+1. On the list, select two or more requests.
+2. Select **Merge** in the bar at the bottom.
+3. Pick the request that stays. **After the merge** shows its new weighted demand.
+4. Select **Merge**.
+
+The evidence of the other requests moves into the request that stays. Their titles show there
+under **Also asked as**, and a link to a merged request opens the request that stays. Each
+Contact counts once, so the weighted demand can grow less than the sum. You can select **Undo**
+for 6 seconds.
+
+## Possible duplicates
+
+Aloy compares each new request with the open requests. When two requests are close in meaning,
+the request shows the card **Possible duplicate · caught by Aloy**, with **High match** or
+**Medium match**.
+
+- Select **Merge into FR-12** to merge the two requests.
+- Select **Not a duplicate** to remove the card. Aloy does not suggest this pair again.
+
+Aloy uses Donna for this. When Donna is off for your workspace, Aloy suggests no duplicates.
+
+## Discuss a request with your team
+
+You can discuss a request in one of your internal Slack channels.
+
+1. Open the request. Open the **⋯** menu and select **Discuss with a team…**.
+2. Select a channel. The menu shows one group for each team, with the channels of that team.
+   Channels that are not linked to a team show under **No team**. Aloy starts a thread in the
+   channel that you select.
+
+A request has one thread for each channel. A channel that already has a thread for the request
+shows **Open** and you cannot select it in the menu. Open the tab of the thread instead.
+
+The request gets a tab for the thread. The tab shows the channel and the team, for example
+**#product · Engineering**. Every reply in the thread shows in this tab, and a **Reply** that
+you write in Aloy goes to the thread.
+
+An admin links internal channels to teams. A channel can be linked to more than one team. Only
+an internal channel that has no account can be linked to a team.
+
+- On **People**, select a team, then select **Edit team**. Under **Channels**, select
+  **Add channels**.
+- Or open **Settings**. Under **Connections**, select **Channels**, then the **Slack** tab.
+  Under **Internal channels**, select the teams of a channel in the **Teams** column.
+
+To write something that stays in Aloy, select **Internal note** in the composer. Type **@** to
+mention a teammate.
+
+## Archive or delete a request
+
+- **Archive** moves a request to the **Archived** tab. **Restore to Backlog** brings it back.
+- **Delete** removes a request. You can select **Undo** in the notice.

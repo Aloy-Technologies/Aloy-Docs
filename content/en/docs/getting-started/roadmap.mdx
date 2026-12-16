@@ -1,0 +1,139 @@
+---
+title: Plan a roadmap from feature requests
+description: Put what you build on a roadmap, link the feature requests that ask for it, and tell customers when it ships.
+releaseFlag: roadmap
+---
+
+The roadmap shows what you plan to build. Each roadmap item can link the feature requests that
+ask for it, so the item shows how much demand it has and who to tell when it ships.
+
+Open **Product** in the sidebar, then **Roadmap**.
+
+{/* screenshot needed: the Roadmap board with the five stages */}
+
+## The board
+
+The board has one column for each stage: **Backlog**, **Planned**, **Next**, **In progress** and
+**Done**.
+
+- Drag an item to another column to change its stage.
+- Each tile shows the weighted demand of the item: the demand of all its linked feature requests,
+  and the votes of customers who signed in to the portal. A Contact who asked in two requests,
+  or who asked and voted, counts once.
+- A tile in **Done** shows the date when the item shipped. A second row shows the date of the
+  announcement, or **Not announced**.
+- Select an item to open its panel on the right. Press **E** to edit it.
+- The line under the title shows how many items are on the roadmap, how many are in progress,
+  how many shipped in the last 90 days, and how many shipped items are not announced.
+- The tabs under it are **All items** and one tab for each area.
+
+## Create a roadmap item
+
+1. On **Roadmap**, select **New item** (or press **C**). The panel opens on the right.
+2. Type a title, and a **Public description** in the words of your customers.
+3. Set the **Stage**. Optional: add the item to one or more **Areas**.
+4. Optional: under **Feature requests**, select **Link a request**.
+5. Select **Create item**.
+
+In the panel of an item, you can also set an owner, an ETA and tags. A new ETA stays internal
+until you select **Show on the portal**.
+
+## Link feature requests to an item
+
+- In the panel of an item, select **Link a request** and find the feature request.
+- Or open **Feature requests**, select a request and select **Add to roadmap**.
+
+A feature request follows its item at three moments:
+
+- When you link a request with the status **New**, it moves to **Backlog**.
+- When the item moves to **In progress**, its linked requests that are **New** or in **Backlog**
+  move to **In progress**.
+- When the item ships, its linked requests move to **Done**. Archived requests stay archived.
+
+Each of these changes shows a notice with **Undo**.
+
+## Find requests that are not on the roadmap
+
+On **Feature requests**, the **Roadmap** column shows the roadmap item of each request, with its
+stage. To see only the requests that are linked to no item, select **Filter**, then
+**Roadmap item**, then **Not linked**. You can also pick one or more items, or **Linked to any**.
+To see all requests again, select **Clear filters**.
+
+## Evidence of an item
+
+The panel of an item has the section **Evidence**. It shows why customers want the item:
+
+1. **Vote reasons**: the reasons that customers type when they vote for the item on the portal,
+   the newest first. A customer who signed in shows with their Contact, account and Role weight.
+   A vote without a sign-in shows as **Anonymous** and adds no weight.
+2. Then the evidence of each linked feature request, grouped by request.
+
+A vote reason is evidence of the roadmap item only. It is not evidence of a feature request,
+and it adds nothing to the weighted demand of a request. The vote of a customer who signed in
+adds the Role weight of the Contact to the weighted demand of the item. Vote reasons are never
+public: only your team sees them.
+
+## Areas
+
+An area is one part of your roadmap, for example a product or a team. An item can be in more
+than one area.
+
+1. On **Roadmap**, select **New area**.
+2. Type a name. Optional: type a subtitle.
+3. Select **Create area**.
+
+An area is **Enabled** or disabled. An enabled area is the part of the roadmap that you share
+with customers. An item that is in no enabled area stays internal. To change the areas, select
+**Manage areas**.
+
+The roadmap is on in the portal of each workspace. An admin can turn it off: open **Settings**,
+**Portal**, and turn off the switch **Roadmap**. The help center stays on. When the roadmap is
+off, the help center keeps the link **Request a feature**. It opens the default feature request
+form of your workspace.
+
+## Ship an item
+
+Drag an item to **Done**. The item ships at once; Aloy asks no question. You can select
+**Undo** in the notice.
+
+What happens next depends on the setting **Draft an announcement when an item ships**:
+
+- **On** (the default): after the move, Donna drafts an announcement. The draft waits in the
+  announce panel of the item and in the AI work panel. A teammate sends it or selects
+  **Not now**. Aloy never sends it automatically. Each draft uses Credits.
+- **Off**: Aloy makes no draft. To announce the item, select **Announce** on the item.
+
+When Donna is off for your workspace, or your workspace has no Credits, the item ships with no
+draft and shows **Not announced**. Select **Announce** on the item to start the announcement.
+
+When you undo a move to **Done**, Aloy removes the draft that was not sent.
+
+An admin sets **Draft an announcement when an item ships** in **Settings**, **Portal**, on the
+tab **Roadmap**, under **Announcements**.
+
+## Announce a shipped item
+
+The announcement tells the customers who asked that the item shipped.
+
+1. On the tile of the item in **Done**, select **Review draft** when a draft waits, or
+   **Announce** when there is no draft. You can also use the button in the panel of the item:
+   **Announce**, or for example **Announce to 3 accounts**. The announce panel opens.
+2. Read the **Message** and change it where necessary. The panel shows who wrote the draft, for
+   example **Drafted by Donna**.
+3. Under **Send to**, check the recipients. They are grouped by account, and each person shows a
+   reason: **Asked**, **Voted**, **Follows** or **Sent the form**. Clear the check box of a
+   person or of an account to leave them out.
+4. Under **Channels**, choose **Email the Contacts who asked** and
+   **Post in the account’s shared Slack channel**. A channel that is not set up shows the reason.
+5. Optional: select **Send me a preview** to get the email yourself.
+6. Select **Send**.
+
+You can select **Undo** for 6 seconds. After that, Aloy sends the announcement. Each person gets
+one email, and a reply comes back as a conversation on the account. The item then shows
+**Announced** with the date. Select **See delivery** in the panel of the item to see who got it.
+
+- **Not now** closes the announcement without sending it. You can announce the item later.
+- A draft that waits for you also shows in the AI work panel, as an approval:
+  **Announcement for** and the title of the item. Select it to open the announce panel.
+
+{/* screenshot needed: the announce panel with the message and the recipients by account */}

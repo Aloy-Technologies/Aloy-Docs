@@ -2,6 +2,81 @@
 
 What changed in each Aloy release, newest first.
 
+## v0.7.4 — 2026-12-16
+
+Your help center, a public roadmap and support email in Aloy.
+
+Each workspace now has a help center and a public roadmap that your customers can open,
+and support email comes into Aloy and goes out from it. The knowledge base and Feature
+requests have new pages, and you can upload photos and logos.
+
+### Changed
+
+- **Your help center is live.** Each workspace has a help center at
+  `{workspace}.portal.usealoy.com`. It shows your published articles, lets your customers sign
+  in and read the articles for customers only, and has a contact form and a feature request
+  form. Admins set it up in Settings › Portal: the switch for the whole portal and for each
+  part, the logo, the favicon, the fonts, the links and the languages. The fixed texts of the
+  help center show in seven languages.
+- **Show the help center on your own domain.** An admin can show it on a subdomain of your
+  company, for example `help.yourcompany.com`: open Settings › Portal › General and select
+  **Manage** next to **Custom domain**, then add the two CNAME records that Aloy shows. Aloy
+  shows the status of the domain and its certificate, checks the domain every day, and tells
+  the admins by email when it stops working.
+- **Choose which contacts can sign in.** Each contact has the property Portal access:
+  Enabled, Disabled or Not set. A contact on an account can sign in at once; set Enabled for
+  any other contact, or Disabled to stop one. Each change shows on the contact's timeline.
+- **A new knowledge base.** Articles show in one table with filters. A teammate can review
+  an article before it is published, an article can be Public or Customers only, and
+  collections can contain other collections. Donna can draft a translation, and a
+  translation shows Outdated when the original changes. Gaps (before: Voids) groups the
+  questions that no article answers.
+- **A roadmap.** Product has a new Roadmap page: a board with five stages, areas, and the
+  feature requests that ask for each item, with their weighted demand and evidence. The
+  enabled areas show on your public roadmap, where customers vote and follow items. A move to
+  Done ships an item, and Donna drafts an announcement to the customers who asked. You review
+  it and send it; nothing goes out by itself.
+- **A new Feature requests page.** Each request shows its weighted demand, the accounts and
+  the customer messages that show the ask. Link one message of an issue as evidence, merge
+  requests, discuss a request with a team in an internal Slack channel, and see possible
+  duplicates. The statuses are New, Backlog, In progress, Done and Archived, and a request can
+  have an Owner.
+- **Support email in Aloy.** Mail between your workspace and your customers has its own
+  address, `your-slug@inbox.usealoy.com`. Forward your support address there: each new email
+  opens an issue, and your replies go out from Aloy. It does not share a sender with Aloy's
+  own email, so a problem with one cannot send the other to spam.
+- **Upload photos and logos.** Upload your profile photo, the workspace logo and the
+  organization logo. Every upload works the same way: drag, paste or select a file, see the
+  accepted types and sizes, and crop a picture where needed. The portal logo and favicon can
+  have a dark version.
+- **The workspace logo shows everywhere:** in the sidebar, in the workspace menus, in
+  Settings and on the organization pages. A workspace with no logo shows its initials.
+- **Font previews.** Each font in the portal font menus shows a short sample in that font.
+- **Faster pages.** An issue opens with less than half the data it loaded before, the Issues
+  list loads about a quarter less, and large lists of accounts and contacts load their
+  properties with fewer requests.
+- **Expansion is paused.** The Expansion section and the Expansion tab of an account are
+  hidden while we improve them. Your Expansion data stays.
+
+### Fixed
+
+- **Email answers stay in their issue.** When a customer answered a reply from your team,
+  Aloy could open a new issue. Aloy now finds the issue from the reply address and the
+  thread headers.
+- **Support email through a Google Group.** When Google sends a customer's email on "via"
+  your group, the issue is now on the customer, and your reply goes to them.
+- **Workflow replies to email issues** now go to the issue's contact, with "Re:" and the
+  issue's subject.
+- **Slack Connect channels open issues again.** Aloy now links a channel that you share with
+  another company to that company's account, so its messages open issues.
+- **Slack channel setup is for your teammates only.** In a shared channel, a person of the
+  other company no longer gets the setup card.
+- **Knowledge base translations save again** for a new language.
+- **Clear in a picker saves again** on the contact and account pages and tables.
+- **A paid upgrade stays.** While an upgrade waits for its payment, Change plan refuses a
+  new downgrade and says why.
+- **The trial recap** shows examples only from the workspaces where you are a teammate.
+
 ## v0.7.3 — 2026-12-10
 
 New Support, Tasks, Projects and People pages, and a faster app.

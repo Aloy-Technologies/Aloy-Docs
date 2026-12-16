@@ -1,0 +1,292 @@
+---
+title: Write knowledge base articles
+description: Write, review, publish and translate the articles that answer your customers' questions.
+---
+
+The knowledge base holds the articles that answer the questions of your customers. You write
+an article one time, and Donna uses it when Donna drafts a reply to a customer.
+
+Open **Knowledge base** in the sidebar. The page has four tabs: **Articles**, **Collections**,
+**Gaps** and **Performance**. The line under the title shows how many articles are published
+and in review, how many wait on you, and how many gaps come from issues.
+
+{/* screenshot needed: the Knowledge base page with the Articles table */}
+
+## The articles
+
+The **Articles** tab lists each article with its collection, status and author.
+
+- An article has one of these statuses: **Draft**, **In review**, **Published**,
+  **Published · changes in draft** or **Archived**.
+- Use **Status**, **Collection**, **Author** and **Translation** to filter the list. Use
+  **Group** to group it.
+- A lock after a title shows an article that is **Customers only**. A dot shows an article that
+  waits on your review.
+- Select an article to open it. To change many articles at once, select them and use the bar
+  at the bottom.
+
+## Write an article
+
+1. On **Knowledge base**, select **New article** (or press **C**).
+2. Type a title and a short summary.
+3. Write the text. Type **/** for headings, lists, code, callouts and images.
+
+Aloy saves the article while you type. The top of the page shows **Saved**.
+
+Select the panel button at the top right (or press **⌘.**) to open **Properties**. There you
+set the **Collection**, the **Visibility** and the **Link** of the article, and the texts for
+search engines under **SEO**. **Versions** lists the published versions; select **Restore** to
+go back to one of them.
+
+{/* screenshot needed: the article editor with the Properties panel */}
+
+## Publish an article
+
+What you select to publish depends on the setting **Review before publishing**.
+
+**With review on**, a teammate approves each article before customers can read it.
+
+1. In the article, select **Request review**. The status changes to **In review**. You can keep
+   editing; the reviewer sees your latest version.
+2. A teammate opens the article and selects **Approve and publish**.
+3. If something must change, the teammate selects **Request changes**, types what should
+   change and selects **Send back**. The article is a **Draft** again and shows the comment at
+   the top.
+
+The author of an article and the teammate who asked for the review cannot approve it. To take
+a request back, open the **⋯** menu and select **Cancel the request**. An admin can open the
+**⋯** menu and select **Publish without review**.
+
+**With review off**, select **Publish**.
+
+When you edit a published article, customers keep the published version. The status shows
+**Published · changes in draft** until you publish again.
+
+An admin sets the review in **Settings**, **Portal**, on the tab **Knowledge base**: **Review
+before publishing**.
+
+## Who can read an article
+
+The **Visibility** of an article says who can read it when it is published.
+
+- **Public**: everyone.
+- **Customers only**: customers who signed in to the help center.
+- **Same as its collection**: the article uses the visibility of its collection.
+
+A draft is never public. Customers read only the published version of an article.
+
+An admin sets the visibility that a new article gets in **Settings**, **Portal**, on the tab
+**Knowledge base**: **Visibility of new articles**.
+
+Donna uses only **Public** articles in a reply to a customer.
+
+## The help center
+
+The help center is a part of the portal of your workspace. Its address is
+`{workspace}.portal.usealoy.com`, with the address of your workspace in place of `{workspace}`.
+**Settings**, **Portal** shows the full address under **Default address**.
+
+The portal of each workspace is on. An admin can turn off each part on its own in
+**Settings**, **Portal**:
+
+- **Portal**: the whole portal.
+- **Knowledge base**: the help center.
+
+Everyone can read your **Public** articles, and customers
+who sign in can also read the **Customers only** articles.
+
+The fixed texts of the help center, for example the buttons, the messages, the error pages,
+the sign-in and the forms, show in the language of the page: English, German, French,
+Spanish, Italian, Dutch or Portuguese. A page in another language shows these texts in
+English. The sign-in email uses the same languages. You cannot change these texts. You
+translate your articles, your collections and the texts of the home page yourself (see
+**Translate an article** below).
+
+On the tab **Branding**, an admin sets the logo, the favicon, the fonts, the header links, the
+footer columns and their links, and the social links. Each font in the font menus shows a short
+sample in that font. The logo is a PNG, JPEG or WebP file of up to 2 MB, at least 32 px high,
+and from half as wide as it is high to 8 times as wide as it is high. When you pick a logo, Aloy
+opens a crop window: drag the box to move it, or drag an edge or a corner to change its size. The
+box stays inside these limits. The favicon (the small icon in the browser tab) is a square PNG,
+JPEG or WebP file of at least 32 × 32 px and up to 1 MB; Aloy opens a crop window when the
+picture is not square. The logo and the favicon each have a light and a dark image. The switch
+**Light** / **Dark** at the top right of the **Brand** card selects which images the **Logo** and
+**Favicon** rows show and change. The dark logo shows when the help center is in dark mode. The
+favicon follows the colour setting of the visitor's browser or device, not the theme button of
+the help center: a browser in light mode shows the light favicon, and a browser in dark mode
+shows the dark favicon. The dark images are optional and
+have the same limits. Until you upload one, **Dark** shows the light image with the note **Uses
+the light logo** or **Uses the light favicon**, and the help center shows the light image in dark
+mode too. To
+change the order, drag a row to a new place. You can also open the
+**⋯** menu of a row and select **Move up** or **Move down**.
+
+## Use your own domain
+
+An admin can show the help center on a subdomain of your company, for example
+`help.yourcompany.com`, instead of the default address. A custom domain is free in a trial and on
+the paid plan. Each workspace can have one custom domain.
+
+You can use a subdomain only, such as `help.yourcompany.com`. Aloy refuses a domain without a
+subdomain, such as `yourcompany.com`.
+
+1. Open **Settings**, **Portal**, tab **General**. In **Address**, find **Custom domain** and
+   select **Manage**.
+2. Type your subdomain and select **Add domain**. Aloy shows two CNAME records.
+3. With your DNS provider, add the two records:
+   - **Record 1** points the domain to Aloy and proves that you own it.
+   - **Record 2** lets Google issue the certificate for the domain. Its value shows a few minutes
+     after you add the domain. Until then the page says "Being prepared. Check again in a few
+     minutes."
+4. Wait until the status is **Verified**. Aloy checks the records every few minutes. To check
+   at once, select **Check again**.
+
+:::tip
+To move an existing help center with no downtime, add record 2 first. Wait for **Certificate
+ready**. Then change record 1. The change can take up to 10 minutes.
+:::
+
+When the domain is verified, every link that a customer sees uses it. The default address then
+redirects to your custom domain.
+
+The statuses of a custom domain:
+
+- **Pending DNS**: Aloy does not see the records yet.
+- **Issuing certificate**: Google is issuing the certificate for the domain.
+- **Certificate ready**: the certificate is ready. Now change record 1.
+- **Verified**: the domain works, and customers see the help center on it. Google renews the
+  certificate by itself while record 2 stays. Do not remove record 2.
+- **Certificate problem**: Aloy shows the reason, for example that record 1 no longer points to
+  Aloy, or that record 2 is missing and Google cannot renew the certificate. Fix the records,
+  then select **Check again**.
+- **Inactive**: the domain does not show the help center, and links use the default address.
+
+When you add a domain, you have 7 days to set record 1. After 7 days without proof, the claim
+ends, and you can add the domain again.
+
+Aloy checks a verified domain every day. When the check fails 3 days in a row, the domain
+becomes **Inactive**, and the admins get an email. When a later check passes, the domain comes
+back. After 30 days inactive, Aloy releases the domain, and the admins get an email.
+
+When your organization pauses, for example when the trial ends with no subscription or a payment
+fails, the domain becomes **Inactive**. When the organization is active again within 30 days, the
+domain comes back with no DNS step.
+
+To remove the domain, open **Manage** and select **Remove domain**. Aloy releases the domain at
+once, and the help center shows on the default address again. If you add the same domain later,
+Aloy shows a new record 1.
+
+## Who can sign in to the help center
+
+Customers sign in with a link or a code that Aloy sends by email. Each Contact has the
+property **Portal access**:
+
+- **Not set**: the Contact has no account and cannot sign in.
+- **Enabled**: the Contact can sign in.
+- **Disabled**: the Contact cannot sign in. When you set **Disabled**, Aloy signs the Contact
+  out at once.
+
+A teammate can set **Enabled** on any Contact, also on a Contact with no account or with a
+free email address. That Contact can then sign in.
+
+To change the value, open the Contact and set **Portal access**. Each change shows on the
+**Timeline** of the Contact.
+
+When you link a Contact to an account, Aloy sets **Enabled** at once, so the Contact can sign
+in. This is also true when Aloy links the Contact, for example by the domain of its email. A
+value that a teammate set stays. When a Contact moves to another account, the value stays.
+
+When a Contact leaves its account, an **Enabled** that Aloy set goes back to **Not set**, and
+Aloy signs the Contact out. An **Enabled** that a teammate set stays. To keep a Contact on an
+account out of the help center, set **Disabled**.
+
+If a teammate sets **Not set** on a Contact on an account, the Contact can still sign in, and
+Aloy then sets **Enabled** again.
+
+On the **Contacts** page, add the column **Portal access** with the column picker, or filter
+the list by **Portal access**.
+
+## Collections
+
+A collection groups articles. A collection can contain other collections.
+
+1. Open the **Collections** tab and select **New collection**.
+2. Type a name. Optional: set the **Parent**, the **Visibility**, an icon and a description.
+3. To put a collection into another collection, drag it onto that collection. Drag it between
+   two collections to change the order.
+
+Select a collection to see its articles and its translations on the right. Select **Add
+article** to write a new article in it. A collection with the visibility **Customers only**
+makes each article and collection in it **Customers only**, unless one of them sets its own
+visibility.
+
+To delete a collection, open the **⋯** menu of the collection and select **Delete…**. When the
+collection or its sub-collections contain articles, the dialog has two actions:
+
+- **Delete**: deletes the collection and its sub-collections. The articles stay, with no
+  collection. To keep them in a collection, move them to another collection first. An article
+  that was **Customers only** because of the collection stays **Customers only**.
+- **Delete the collection and its 12 articles** (the number shows how many articles): deletes
+  the collection, its sub-collections and all their articles, also the archived articles. The
+  dialog shows how many of the articles are published and how many are archived.
+
+You cannot undo a delete. A deleted article does not go to a trash.
+
+## Translate an article
+
+An admin adds the languages in **Settings**, **Portal**, on the tab **Languages**, under
+**More languages**. The **Default language** on the same tab is the language that you write
+your articles in. You can change it only while the knowledge base has no article and no
+collection.
+
+1. Open an article and select the language at the top, or select **Translate** next to a
+   language in **Properties**.
+2. The original shows on the left and the translation on the right. Select **Translate with
+   Donna** for a draft that Donna writes, or **Write it yourself**.
+3. Publish the translation in the same way as an article.
+
+When you publish the original again, each translation shows **Outdated**. Open the
+translation and select **Update with Donna**, or select **Mark as up to date** when it needs
+no change. To translate an article into every language at once, select **Translate all** in
+**Properties**.
+
+Donna writes a translation only when Donna is on for your workspace.
+
+## Gaps
+
+A gap is a question that customers asked and that no article answers. Aloy finds gaps in your
+issues and groups issues that ask the same thing. The **Gaps** tab has three groups:
+
+- **New article**: no article answers the question.
+- **Update an article**: an article is there, but it does not answer the question fully.
+- **Drafted**: Donna wrote a draft for the gap.
+
+Select a gap to see **What customers asked**. Then select one of these:
+
+- **Draft with Donna**: Donna writes a draft from the issues of the gap. This needs Donna to be
+  on for your workspace.
+- **Link an article**: select the article that answers the question.
+- **Dismiss**: remove the gap from the list.
+
+You can also set this in an issue. In the side panel of the issue, under **Knowledge base**,
+set **Article status** to **Has article**, **Needs new article**, **Needs article update** or
+**No article needed**, or select **Link an article**.
+
+## Performance
+
+The **Performance** tab shows how the knowledge base does in the period that you select at the
+top right.
+
+- **Top articles** lists the articles with their views and their rating. A low rating has a
+  warning mark.
+- **Searches with no good answer** lists what people searched for and did not find.
+
+The views, the ratings and the searches come from the help center.
+
+## Archive or delete an article
+
+Open the article, then open the **⋯** menu.
+
+- **Archive** takes the article away from customers and keeps it. Select **Restore as a draft**
+  to bring it back.
+- **Delete…** removes the article for good.

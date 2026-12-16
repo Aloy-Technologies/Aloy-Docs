@@ -1,0 +1,303 @@
+---
+title: Artikel für die Knowledge Base schreiben
+description: Schreibe, prüfe, veröffentliche und übersetze die Artikel, die die Fragen deiner Kunden beantworten.
+---
+
+Die Knowledge Base enthält die Artikel, die die Fragen deiner Kunden beantworten. Du schreibst
+einen Artikel einmal, und Donna nutzt ihn, wenn Donna eine Antwort an einen Kunden entwirft.
+
+Öffne **Knowledge base** in der Seitenleiste. Die Seite hat vier Tabs: **Articles**,
+**Collections**, **Gaps** und **Performance**. Die Zeile unter dem Titel zeigt, wie viele
+Artikel veröffentlicht und in Prüfung sind, wie viele auf dich warten und wie viele Lücken aus
+Issues kommen.
+
+{/* screenshot needed: the Knowledge base page with the Articles table */}
+
+## Die Artikel
+
+Der Tab **Articles** listet jeden Artikel mit seiner Collection, seinem Status und seinem Autor.
+
+- Ein Artikel hat einen dieser Status: **Draft**, **In review**, **Published**,
+  **Published · changes in draft** oder **Archived**.
+- Mit **Status**, **Collection**, **Author** und **Translation** filterst du die Liste. Mit
+  **Group** gruppierst du sie.
+- Ein Schloss hinter einem Titel zeigt einen Artikel, der **Customers only** ist. Ein Punkt
+  zeigt einen Artikel, der auf deine Prüfung wartet.
+- Wähle einen Artikel, um ihn zu öffnen. Um viele Artikel auf einmal zu ändern, wählst du sie
+  aus und nutzt die Leiste unten.
+
+## Einen Artikel schreiben
+
+1. Wähle auf **Knowledge base** **New article** (oder drücke **C**).
+2. Gib einen Titel und eine kurze Zusammenfassung ein.
+3. Schreibe den Text. Tippe **/** für Überschriften, Listen, Code, Hinweise und Bilder.
+
+Aloy speichert den Artikel, während du schreibst. Oben auf der Seite steht **Saved**.
+
+Wähle oben rechts die Schaltfläche für das Panel (oder drücke **⌘.**), um **Properties** zu
+öffnen. Dort legst du die **Collection**, die **Visibility** und den **Link** des Artikels
+fest, und unter **SEO** die Texte für Suchmaschinen. **Versions** listet die veröffentlichten
+Versionen; wähle **Restore**, um zu einer davon zurückzugehen.
+
+{/* screenshot needed: the article editor with the Properties panel */}
+
+## Einen Artikel veröffentlichen
+
+Was du zum Veröffentlichen wählst, hängt von der Einstellung **Review before publishing** ab.
+
+**Wenn die Prüfung an ist**, gibt ein Teammitglied jeden Artikel frei, bevor Kunden ihn lesen
+können.
+
+1. Wähle im Artikel **Request review**. Der Status wechselt zu **In review**. Du kannst weiter
+   schreiben; wer prüft, sieht deine neueste Version.
+2. Ein Teammitglied öffnet den Artikel und wählt **Approve and publish**.
+3. Wenn sich etwas ändern muss, wählt das Teammitglied **Request changes**, schreibt, was sich
+   ändern soll, und wählt **Send back**. Der Artikel ist wieder ein **Draft** und zeigt den
+   Kommentar oben.
+
+Der Autor eines Artikels und das Teammitglied, das um die Prüfung gebeten hat, können ihn nicht
+freigeben. Um eine Anfrage zurückzunehmen, öffnest du das Menü **⋯** und wählst **Cancel the
+request**. Ein Admin kann das Menü **⋯** öffnen und **Publish without review** wählen.
+
+**Wenn die Prüfung aus ist**, wählst du **Publish**.
+
+Wenn du einen veröffentlichten Artikel bearbeitest, behalten Kunden die veröffentlichte Version.
+Der Status zeigt **Published · changes in draft**, bis du wieder veröffentlichst.
+
+Ein Admin stellt die Prüfung unter **Settings**, **Portal** auf dem Tab **Knowledge base** ein:
+**Review before publishing**.
+
+## Wer einen Artikel lesen kann
+
+Die **Visibility** eines Artikels legt fest, wer ihn lesen kann, wenn er veröffentlicht ist.
+
+- **Public**: alle.
+- **Customers only**: Kunden, die sich im Help Center angemeldet haben.
+- **Same as its collection**: Der Artikel nutzt die Visibility seiner Collection.
+
+Ein Entwurf ist nie öffentlich. Kunden lesen nur die veröffentlichte Version eines Artikels.
+
+Ein Admin legt unter **Settings**, **Portal** auf dem Tab **Knowledge base** fest, welche
+Visibility ein neuer Artikel bekommt: **Visibility of new articles**.
+
+Donna nutzt in einer Antwort an einen Kunden nur Artikel, die **Public** sind.
+
+## Das Help Center
+
+Das Help Center ist ein Teil des Portals deines Workspace. Seine Adresse ist
+`{workspace}.portal.usealoy.com`; statt `{workspace}` steht dort die Adresse deines Workspace.
+Die vollständige Adresse findest du unter **Settings**, **Portal** bei **Default address**.
+
+Das Portal jedes Workspace ist eingeschaltet. Ein Admin kann unter **Settings**, **Portal**
+jeden Teil einzeln ausschalten:
+
+- **Portal**: das ganze Portal.
+- **Knowledge base**: das Help Center.
+
+Jeder kann deine **Public**-Artikel lesen. Kunden, die
+sich anmelden, lesen auch die Artikel, die **Customers only** sind.
+
+Die festen Texte des Help Centers, zum Beispiel Schaltflächen, Meldungen, Fehlerseiten, die
+Anmeldung und die Formulare, erscheinen in der Sprache der Seite: Englisch, Deutsch,
+Französisch, Spanisch, Italienisch, Niederländisch oder Portugiesisch. Eine Seite in einer
+anderen Sprache zeigt diese Texte auf Englisch. Die E-Mail zur Anmeldung gibt es in denselben
+Sprachen. Diese Texte kannst du nicht ändern. Deine Artikel, deine Collections und die Texte
+der Startseite übersetzt du selbst (siehe **Einen Artikel übersetzen** weiter unten).
+
+Auf dem Tab **Branding** legt ein Admin das Logo, das Favicon, die Schriften, die Links im
+Header, die Spalten im Footer mit ihren Links und die Social-Media-Links fest. Jede Schrift in den
+Schriftmenüs zeigt ein kurzes Beispiel in dieser Schrift. Das Logo ist eine PNG-, JPEG- oder
+WebP-Datei bis 2 MB, mindestens 32 px hoch und mindestens halb so breit, höchstens 8-mal so breit
+wie hoch. Wählst du ein Logo, öffnet Aloy ein Fenster zum Zuschneiden: Ziehe den Rahmen, um ihn
+zu verschieben, oder ziehe eine Kante oder eine Ecke, um seine Größe zu ändern. Der Rahmen bleibt
+in diesen Grenzen. Das Favicon (das kleine Symbol im Browser-Tab) ist eine quadratische PNG-,
+JPEG- oder WebP-Datei mit mindestens 32 × 32 px und bis 1 MB; ist das Bild nicht quadratisch,
+öffnet Aloy ein Fenster zum Zuschneiden. Das Logo und das Favicon haben je ein helles und ein
+dunkles Bild. Der Schalter **Light** / **Dark** oben rechts in der Karte **Brand** legt fest,
+welche Bilder die Zeilen **Logo** und **Favicon** zeigen und ändern. Das dunkle Logo erscheint,
+wenn das Help Center im dunklen Modus ist. Das Favicon folgt der Farbeinstellung des Browsers
+oder Geräts des Besuchers, nicht dem Theme-Button des Help Centers: Ein Browser im hellen Modus
+zeigt das helle Favicon, ein Browser im dunklen Modus das dunkle. Die dunklen Bilder sind
+optional und haben dieselben Grenzen.
+Bis du eines hochlädst, zeigt **Dark** das helle Bild mit dem Hinweis **Uses the light logo**
+oder **Uses the light favicon**, und das Help Center zeigt auch im dunklen Modus das helle Bild. Um die Reihenfolge zu ändern, ziehst du eine Zeile an
+eine neue Stelle. Du kannst auch das Menü **⋯** einer Zeile öffnen und **Move up** oder
+**Move down** wählen.
+
+## Deine eigene Domain verwenden
+
+Ein Admin kann das Help Center auf einer Subdomain deiner Firma zeigen, zum Beispiel
+`help.deinefirma.com`, statt auf der Standardadresse. Eine eigene Domain ist in der Testphase
+und im bezahlten Plan kostenlos. Jeder Workspace kann eine eigene Domain haben.
+
+Du kannst nur eine Subdomain verwenden, zum Beispiel `help.deinefirma.com`. Aloy lehnt eine
+Domain ohne Subdomain ab, zum Beispiel `deinefirma.com`.
+
+1. Öffne **Settings**, **Portal**, Tab **General**. Suche unter **Address** die Zeile
+   **Custom domain** und wähle **Manage**.
+2. Gib deine Subdomain ein und wähle **Add domain**. Aloy zeigt zwei CNAME-Einträge.
+3. Lege die beiden Einträge bei deinem DNS-Anbieter an:
+   - **Record 1** leitet die Domain zu Aloy und beweist, dass sie dir gehört.
+   - **Record 2** erlaubt Google, das Zertifikat für die Domain auszustellen. Sein Wert
+     erscheint einige Minuten, nachdem du die Domain hinzugefügt hast. Bis dahin steht dort
+     "Being prepared. Check again in a few minutes."
+4. Warte, bis der Status **Verified** ist. Aloy prüft die Einträge alle paar Minuten. Um sofort
+   zu prüfen, wähle **Check again**.
+
+:::tip
+Um ein bestehendes Help Center ohne Ausfall umzuziehen, lege zuerst **Record 2** an. Warte auf
+**Certificate ready**. Ändere dann **Record 1**. Die Änderung kann bis zu 10 Minuten dauern.
+:::
+
+Sobald die Domain verifiziert ist, nutzt jeder Link, den ein Kunde sieht, diese Domain. Die
+Standardadresse leitet dann auf deine eigene Domain weiter.
+
+Die Status einer eigenen Domain:
+
+- **Pending DNS**: Aloy sieht die Einträge noch nicht.
+- **Issuing certificate**: Google stellt das Zertifikat für die Domain aus.
+- **Certificate ready**: Das Zertifikat ist bereit. Ändere jetzt **Record 1**.
+- **Verified**: Die Domain funktioniert, und Kunden sehen das Help Center darauf. Google erneuert
+  das Zertifikat automatisch, solange **Record 2** bestehen bleibt. Entferne **Record 2** nicht.
+- **Certificate problem**: Aloy zeigt den Grund, zum Beispiel, dass **Record 1** nicht mehr zu Aloy
+  zeigt oder dass **Record 2** fehlt und Google das Zertifikat nicht erneuern kann. Korrigiere die
+  Einträge und wähle dann **Check again**.
+- **Inactive**: Die Domain zeigt das Help Center nicht, und Links nutzen die Standardadresse.
+
+Nachdem du eine Domain hinzugefügt hast, hast du 7 Tage Zeit, **Record 1** anzulegen. Nach 7 Tagen
+ohne Nachweis endet der Anspruch, und du kannst die Domain neu hinzufügen.
+
+Aloy prüft eine verifizierte Domain jeden Tag. Schlägt die Prüfung 3 Tage hintereinander fehl,
+wird die Domain **Inactive**, und die Admins bekommen eine E-Mail. Besteht eine spätere Prüfung,
+kommt die Domain zurück. Nach 30 Tagen im Status Inactive gibt Aloy die Domain frei, und die
+Admins bekommen eine E-Mail.
+
+Pausiert deine Organisation, zum Beispiel wenn die Testphase ohne Abo endet oder eine Zahlung
+fehlschlägt, wird die Domain **Inactive**. Ist die Organisation innerhalb von 30 Tagen wieder aktiv,
+kommt die Domain ohne DNS-Schritt zurück.
+
+Um die Domain zu entfernen, öffne **Manage** und wähle **Remove domain**. Aloy gibt die Domain
+sofort frei, und das Help Center erscheint wieder unter der Standardadresse. Fügst du dieselbe
+Domain später neu hinzu, zeigt Aloy einen neuen **Record 1**.
+
+## Wer sich im Help Center anmelden kann
+
+Kunden melden sich mit einem Link oder einem Code an, den Aloy per E-Mail schickt. Jeder
+Contact hat die Eigenschaft **Portal access**:
+
+- **Not set**: Der Contact gehört zu keinem Account und kann sich nicht anmelden.
+- **Enabled**: Der Contact kann sich anmelden.
+- **Disabled**: Der Contact kann sich nicht anmelden. Wenn du **Disabled** setzt, meldet Aloy
+  den Contact sofort ab.
+
+Ein Teammitglied kann bei jedem Contact **Enabled** setzen, auch bei einem Contact ohne Account
+oder mit einer Adresse eines kostenlosen E-Mail-Anbieters. Dieser Contact kann sich dann
+anmelden.
+
+Um den Wert zu ändern, öffnest du den Contact und setzt **Portal access**. Jede Änderung
+erscheint in der **Timeline** des Contacts.
+
+Wenn du einen Contact mit einem Account verknüpfst, setzt Aloy sofort **Enabled**, und der
+Contact kann sich anmelden. Das gilt auch, wenn Aloy den Contact verknüpft, zum Beispiel über die
+Domain seiner E-Mail-Adresse. Ein Wert, den ein Teammitglied gesetzt hat, bleibt. Wechselt ein
+Contact zu einem anderen Account, bleibt der Wert.
+
+Wenn ein Contact seinen Account verlässt, wird ein **Enabled**, das Aloy gesetzt hat, wieder zu
+**Not set**, und Aloy meldet den Contact ab. Ein **Enabled**, das ein Teammitglied gesetzt hat,
+bleibt. Um einen Contact eines Accounts vom Help Center fernzuhalten, setzt du **Disabled**.
+
+Setzt ein Teammitglied bei einem Contact mit Account **Not set**, kann sich der Contact trotzdem
+anmelden, und Aloy setzt dann wieder **Enabled**.
+
+Auf der Seite **Contacts** fügst du die Spalte **Portal access** über die Spaltenauswahl hinzu
+oder filterst die Liste nach **Portal access**.
+
+## Collections
+
+Eine Collection fasst Artikel zusammen. Eine Collection kann andere Collections enthalten.
+
+1. Öffne den Tab **Collections** und wähle **New collection**.
+2. Gib einen Namen ein. Optional: Lege **Parent**, **Visibility**, ein Icon und eine
+   Beschreibung fest.
+3. Um eine Collection in eine andere Collection zu legen, ziehst du sie auf diese Collection.
+   Ziehe sie zwischen zwei Collections, um die Reihenfolge zu ändern.
+
+Wähle eine Collection, um rechts ihre Artikel und ihre Übersetzungen zu sehen. Wähle **Add
+article**, um einen neuen Artikel in ihr zu schreiben. Eine Collection mit der Visibility
+**Customers only** macht jeden Artikel und jede Collection in ihr **Customers only**, außer
+wenn einer davon seine eigene Visibility festlegt.
+
+Um eine Collection zu löschen, öffnest du ihr Menü **⋯** und wählst **Delete…**. Wenn die
+Collection oder ihre Unter-Collections Artikel enthalten, bietet der Dialog zwei Aktionen:
+
+- **Delete**: löscht die Collection und ihre Unter-Collections. Die Artikel bleiben, ohne
+  Collection. Wenn sie in einer Collection bleiben sollen, verschiebst du sie vorher in eine
+  andere Collection. Ein Artikel, der wegen der Collection **Customers only** war, bleibt
+  **Customers only**.
+- **Delete the collection and its 12 articles** (die Zahl zeigt, wie viele Artikel es sind):
+  löscht die Collection, ihre Unter-Collections und alle ihre Artikel, auch die archivierten.
+  Der Dialog zeigt, wie viele der Artikel veröffentlicht und wie viele archiviert sind.
+
+Du kannst das Löschen nicht rückgängig machen. Gelöschte Artikel landen nicht in einem
+Papierkorb.
+
+## Einen Artikel übersetzen
+
+Ein Admin fügt die Sprachen unter **Settings**, **Portal** auf dem Tab **Languages** unter
+**More languages** hinzu. Die **Default language** auf demselben Tab ist die Sprache, in der du
+deine Artikel schreibst. Du kannst sie nur ändern, solange die Knowledge Base keinen Artikel
+und keine Collection hat.
+
+1. Öffne einen Artikel und wähle oben die Sprache, oder wähle in **Properties** neben einer
+   Sprache **Translate**.
+2. Links steht das Original, rechts die Übersetzung. Wähle **Translate with Donna** für einen
+   Entwurf, den Donna schreibt, oder **Write it yourself**.
+3. Veröffentliche die Übersetzung auf die gleiche Weise wie einen Artikel.
+
+Wenn du das Original wieder veröffentlichst, zeigt jede Übersetzung **Outdated**. Öffne die
+Übersetzung und wähle **Update with Donna**, oder wähle **Mark as up to date**, wenn sie keine
+Änderung braucht. Um einen Artikel auf einmal in jede Sprache zu übersetzen, wählst du in
+**Properties** **Translate all**.
+
+Donna schreibt eine Übersetzung nur, wenn Donna für deinen Workspace an ist.
+
+## Gaps
+
+Eine Lücke ist eine Frage, die Kunden gestellt haben und die kein Artikel beantwortet. Aloy
+findet Lücken in deinen Issues und fasst Issues zusammen, die das Gleiche fragen. Der Tab
+**Gaps** hat drei Gruppen:
+
+- **New article**: Kein Artikel beantwortet die Frage.
+- **Update an article**: Es gibt einen Artikel, aber er beantwortet die Frage nicht ganz.
+- **Drafted**: Donna hat einen Entwurf für die Lücke geschrieben.
+
+Wähle eine Lücke, um **What customers asked** zu sehen. Wähle dann eine dieser Aktionen:
+
+- **Draft with Donna**: Donna schreibt einen Entwurf aus den Issues der Lücke. Dafür muss Donna
+  für deinen Workspace an sein.
+- **Link an article**: Wähle den Artikel, der die Frage beantwortet.
+- **Dismiss**: Entferne die Lücke aus der Liste.
+
+Du kannst das auch in einem Issue festlegen. Im Seitenpanel des Issues, unter **Knowledge
+base**, stellst du **Article status** auf **Has article**, **Needs new article**, **Needs
+article update** oder **No article needed**, oder du wählst **Link an article**.
+
+## Performance
+
+Der Tab **Performance** zeigt, wie die Knowledge Base in dem Zeitraum abschneidet, den du oben
+rechts wählst.
+
+- **Top articles** listet die Artikel mit ihren Aufrufen und ihrer Bewertung. Eine niedrige
+  Bewertung hat ein Warnzeichen.
+- **Searches with no good answer** listet, wonach Personen gesucht und was sie nicht gefunden
+  haben.
+
+Die Aufrufe, die Bewertungen und die Suchen kommen aus dem Help Center.
+
+## Einen Artikel archivieren oder löschen
+
+Öffne den Artikel und dann das Menü **⋯**.
+
+- **Archive** nimmt den Artikel für Kunden weg und behält ihn. Wähle **Restore as a draft**, um
+  ihn zurückzuholen.
+- **Delete…** entfernt den Artikel endgültig.

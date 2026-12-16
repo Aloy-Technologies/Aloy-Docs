@@ -1,0 +1,172 @@
+---
+title: Mit Feature Requests arbeiten
+description: Sieh, was Kunden sich wünschen, wer gefragt hat und wie groß die Nachfrage nach jedem Feature Request ist.
+---
+
+Ein Feature Request ist etwas, das Kunden sich von dir wünschen. Aloy hält jeden Feature Request
+zusammen mit seinen Nachweisen fest: den Kundennachrichten, die den Wunsch zeigen. So siehst du,
+wer gefragt hat und wie groß die Nachfrage ist.
+
+Öffne **Product** in der Seitenleiste und dann **Feature requests**.
+
+{/* screenshot needed: the Feature requests list with the preview of one request */}
+
+## Die Liste
+
+Jeder Feature Request hat eine Nummer, zum Beispiel **FR-12**, und einen Status: **New**,
+**Backlog**, **In progress**, **Done** oder **Archived**.
+
+- Die Tabs heißen **Open**, **Done** und **Archived**. Der Tab **Open** gruppiert die Requests
+  nach Status.
+- Die Zeile unter dem Titel zeigt, wie viele Requests offen und neu sind, wie viele aus einem
+  Formular kamen und wie viele mögliche Duplikate sind.
+- Wähle einen Request, um rechts seine Vorschau zu sehen: die gewichtete Nachfrage, die
+  Accounts, wer gefragt hat und die neuesten Zitate von Kunden.
+- Um einen Request zu öffnen, wählst du in der Vorschau **Open the request** oder drückst
+  **Enter**.
+- Um den Status zu ändern, wählst du das Status-Zeichen eines Requests oder drückst **S**.
+- Die Suche durchsucht Titel, Beschreibungen, Accounts und die Personen, die gefragt haben.
+- Die Spalte **Owner** zeigt das Teammitglied, dem ein Request gehört.
+
+## Die Liste filtern
+
+Wähle neben der Suche **Filter**. Wähle eine Eigenschaft und dann einen oder mehrere Werte.
+
+- **Owner**: **No owner** oder ein oder mehrere Teammitglieder.
+- **Roadmap item**: **Not linked**, **Linked to any** oder ein oder mehrere Roadmap-Items.
+  Diese Eigenschaft erscheint nur, wenn die Roadmap für deinen Workspace eingeschaltet ist.
+
+Ein Request erscheint, wenn er zu einem der Werte einer Eigenschaft passt. Bei zwei
+Eigenschaften muss ein Request zu beiden passen. Die Filter gelten für alle drei Tabs und
+bleiben, wenn du die Seite verlässt. Die Zahlen auf den Tabs ändern sich nicht. Um alle Filter
+zu entfernen, wählst du **Clear filters**.
+
+Um viele Requests auf einmal zu ändern, wählst du sie aus. Dann wählst du in der Leiste unten
+**Merge**, **Status**, **Archive** oder **Delete**.
+
+## Weighted demand
+
+**Weighted demand** ist eine Zahl, die zeigt, wie groß die Nachfrage nach einem Request ist.
+
+- Jeder Contact, der gefragt hat, zählt einmal, auch wenn der Contact zweimal gefragt hat.
+- Ein Contact zählt mit seinem **Role weight**. Die Rolle eines Contacts bestimmt das Gewicht:
+  Eine Person, die entscheidet, zählt mehr als eine Person, die das Produkt selten nutzt.
+- Nur ein Contact, der zu einem Account gehört, zählt.
+- Ein Request aus einem Formular zeigt das Zeichen **From portal**. Die absendende Person war
+  nicht angemeldet. Sie erscheint deshalb als **Not verified** und zählt nicht mit.
+
+## Einen Feature Request anlegen
+
+1. Wähle auf **Feature requests** den Punkt **New feature request** (oder drücke **C**). Das
+   Panel öffnet sich rechts.
+2. Gib einen Titel ein. Während du tippst, zeigt **Similar requests** Requests, die es schon
+   gibt. Wähle **Open it**, um einen davon zu nutzen.
+3. Optional: Gib eine Beschreibung ein, setze den Status und wähle einen **Owner**.
+4. Optional: Suche unter **Evidence** nach einem Issue und wähle es aus.
+5. Wähle **Create request**.
+
+Auch ein Formular kann Feature Requests anlegen. Siehe
+[Feature Requests mit einem Formular sammeln](/de/docs/integrations/feature-request-forms/).
+
+## Einen Feature Request öffnen
+
+Wähle einen Request und drücke **Enter**, um ihn zu öffnen. Er füllt den Bildschirm. Die Liste
+steht links; mit **Q** blendest du sie ein oder aus.
+
+- Die Zeile unter dem Titel zeigt die gewichtete Nachfrage, die Zahl der Accounts, das Datum
+  der letzten Erwähnung und ein Datum: **Done on**, wenn der Request fertig ist und sich danach
+  nicht geändert hat, sonst **Updated on**, wenn er sich nach dem Anlegen geändert hat, sonst
+  **Created on**.
+- Im Tab **Details** zeigt **Properties** die Felder **Created** und **Updated** und bei einem
+  Request mit dem Status **Done** auch **Done on**.
+- **Owner** ist das Teammitglied, dem der Request gehört. Wähle den Owner oder **Set owner**,
+  um ein Teammitglied zu wählen. Um den Owner zu entfernen, wählst du in der Liste **Clear**.
+  Aloy setzt nie selbst einen Owner. Wenn ein Teammitglied aus dem Workspace entfernt wird,
+  haben seine Requests keinen Owner mehr.
+- Der Tab **Evidence** zeigt die Kundennachrichten, die den Wunsch zeigen, nach Tagen gruppiert.
+  Wähle ein Zitat, um die Unterhaltung darum zu lesen.
+- Das rechte Panel hat die Tabs **Details**, **Accounts** und **Activity** und einen Tab
+  **Donna** mit Fragen, die du zu dem Request stellen kannst.
+- Wähle den Titel oder die Beschreibung, um sie zu ändern.
+- Öffne das Menü **⋯**, um den Request zu bearbeiten, zu archivieren oder zu löschen oder um
+  seinen Link zu kopieren.
+
+Tasten: **J** und **K** gehen zum nächsten und zum vorherigen Request, **S** ändert den Status,
+**E** öffnet das Bearbeiten-Panel, und **Esc** geht zurück zur Liste.
+
+{/* screenshot needed: an open feature request with the Evidence tab and the Details panel */}
+
+## Nachweise verknüpfen
+
+Ein Nachweis ist eine Kundennachricht in einem Issue. Ein Issue kann mehrere Nachweise liefern.
+
+1. Öffne einen Request. Wähle im Tab **Evidence** den Punkt **Add evidence from an issue**.
+2. Suche das Issue und wähle es aus.
+3. Wähle die Kundennachrichten, die den Wunsch zeigen. Eine Antwort eines Teammitglieds kann
+   kein Nachweis sein.
+4. Wähle **Link 1 message** (die Zahl zeigt, wie viele Nachrichten du gewählt hast).
+
+Im Issue zeigt jede dieser Nachrichten jetzt **Evidence for FR-12** mit einem Link zum Request.
+Um einen Nachweis zu entfernen, wählst du in seiner Zeile **Unlink this evidence**. In dem
+Hinweis kannst du **Undo** wählen.
+
+## Feature Requests zusammenführen
+
+Wenn zwei Requests dasselbe wünschen, führe sie zusammen.
+
+1. Wähle in der Liste zwei oder mehr Requests aus.
+2. Wähle in der Leiste unten **Merge**.
+3. Wähle den Request, der bleibt. **After the merge** zeigt seine neue gewichtete Nachfrage.
+4. Wähle **Merge**.
+
+Die Nachweise der anderen Requests gehen in den Request über, der bleibt. Ihre Titel stehen dort
+unter **Also asked as**, und ein Link zu einem zusammengeführten Request öffnet den Request, der
+bleibt. Jeder Contact zählt einmal. Deshalb kann die gewichtete Nachfrage weniger wachsen als
+die Summe. Du kannst 6 Sekunden lang **Undo** wählen.
+
+## Mögliche Duplikate
+
+Aloy vergleicht jeden neuen Request mit den offenen Requests. Wenn zwei Requests in der
+Bedeutung nah beieinander liegen, zeigt der Request die Karte
+**Possible duplicate · caught by Aloy** mit **High match** oder **Medium match**.
+
+- Wähle **Merge into FR-12**, um die zwei Requests zusammenzuführen.
+- Wähle **Not a duplicate**, um die Karte zu entfernen. Aloy schlägt dieses Paar nicht noch
+  einmal vor.
+
+Aloy nutzt dafür Donna. Wenn Donna für deinen Workspace aus ist, schlägt Aloy keine Duplikate
+vor.
+
+## Einen Request mit deinem Team besprechen
+
+Du kannst einen Request in einem deiner internen Slack-Channels besprechen.
+
+1. Öffne den Request. Öffne das Menü **⋯** und wähle **Discuss with a team…**.
+2. Wähle einen Channel. Das Menü zeigt für jedes Team eine Gruppe mit seinen Channels.
+   Channels, die zu keinem Team gehören, stehen unter **No team**. Aloy startet in dem
+   gewählten Channel einen Thread.
+
+Ein Request hat für jeden Channel einen Thread. Ein Channel, der schon einen Thread für den
+Request hat, zeigt **Open**, und du kannst ihn im Menü nicht wählen. Öffne stattdessen den Tab
+des Threads.
+
+Der Request bekommt einen Tab für den Thread. Der Tab zeigt Channel und Team, zum Beispiel
+**#product · Engineering**. Jede Antwort im Thread erscheint in diesem Tab, und ein **Reply**,
+den du in Aloy schreibst, geht in den Thread.
+
+Welche internen Channels zu welchem Team gehören, legt ein Admin fest. Ein Channel kann zu
+mehreren Teams gehören. Nur ein interner Channel ohne Account kann einem Team zugeordnet werden.
+
+- Wähle auf **People** ein Team und dann **Edit team**. Wähle unter **Channels** den Punkt
+  **Add channels**.
+- Oder öffne **Settings**. Wähle unter **Connections** den Punkt **Channels** und dann den Tab
+  **Slack**. Wähle unter **Internal channels** in der Spalte **Teams** die Teams eines Channels.
+
+Um etwas zu schreiben, das in Aloy bleibt, wählst du im Eingabefeld **Internal note**. Tippe
+**@**, um ein Teammitglied zu erwähnen.
+
+## Einen Request archivieren oder löschen
+
+- **Archive** verschiebt einen Request in den Tab **Archived**. **Restore to Backlog** holt ihn
+  zurück.
+- **Delete** entfernt einen Request. In dem Hinweis kannst du **Undo** wählen.
