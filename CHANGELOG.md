@@ -2,6 +2,17 @@
 
 What changed in each Aloy release, newest first.
 
+## v0.7.6 — 2026-12-16
+
+Custom domains are faster to set up.
+
+### Fixed
+
+- **Record 2 of a custom domain shows in about a minute.** After you add a
+  custom domain, Aloy now makes the second CNAME record right away, and it
+  shows by itself on the page. Before, it could take up to 5 minutes and you
+  had to reload the page.
+
 ## v0.7.5 — 2026-12-16
 
 A small fix in Workspace settings.

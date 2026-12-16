@@ -2,6 +2,17 @@
 
 Was sich in jedem Aloy-Release geändert hat, das neueste zuerst.
 
+## v0.7.6 — 2026-12-16
+
+Eigene Domains sind schneller eingerichtet.
+
+### Behoben
+
+- **Record 2 einer eigenen Domain erscheint in etwa einer Minute.** Nachdem du
+  eine eigene Domain hinzugefügt hast, erstellt Aloy den zweiten CNAME-Eintrag
+  jetzt sofort, und er erscheint von selbst auf der Seite. Vorher konnte das
+  bis zu 5 Minuten dauern, und du musstest die Seite neu laden.
+
 ## v0.7.5 — 2026-12-16
 
 Eine kleine Korrektur in den Workspace-Einstellungen.
