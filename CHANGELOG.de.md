@@ -2,6 +2,21 @@
 
 Was sich in jedem Aloy-Release geändert hat, das neueste zuerst.
 
+## v0.7.7 — 2026-12-17
+
+Seiten laden ohne lange Wartezeit, und E-Mails aus einer Google-Gruppe sind sauber.
+
+### Behoben
+
+- **Seiten warten nicht mehr 10 Sekunden, wenn viele Teile gleichzeitig laden.**
+  Manchmal zeigte eine Seite in Aloy einige Teile erst nach 10 Sekunden, und
+  eine Seite im Kundenportal konnte einen Fehler zeigen. Aloy liefert jetzt alle
+  Teile einer Seite sofort.
+- **E-Mails aus einer Google-Gruppe zeigen die Fußzeile der Gruppe nicht mehr.**
+  Wenn deine Support-Adresse eine Google-Gruppe ist, endete jede E-Mail in Aloy
+  mit dem Text „To unsubscribe from this group…“. Deine Kunden sehen diesen Text
+  nie, darum entfernt Aloy ihn jetzt aus neuen E-Mails.
+
 ## v0.7.6 — 2026-12-16
 
 Eigene Domains sind schneller eingerichtet.

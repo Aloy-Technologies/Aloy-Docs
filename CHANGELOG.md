@@ -2,6 +2,20 @@
 
 What changed in each Aloy release, newest first.
 
+## v0.7.7 — 2026-12-17
+
+Pages load without long waits, and Google Group emails are clean.
+
+### Fixed
+
+- **Pages no longer wait 10 seconds when many parts load at once.** Sometimes a
+  page in Aloy showed some parts only after 10 seconds, and a customer portal
+  page could show an error. Aloy now answers all parts of a page at once.
+- **Emails from a Google Group no longer show the group footer.** When your
+  support address is a Google Group, each email in Aloy ended with the group's
+  "To unsubscribe from this group…" text. Your customers never see this text,
+  so Aloy now removes it from new emails.
+
 ## v0.7.6 — 2026-12-16
 
 Custom domains are faster to set up.
