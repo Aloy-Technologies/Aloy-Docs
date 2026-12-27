@@ -20,11 +20,17 @@ team, and **No team**. Select a team to see only its teammates.
 - **Group** groups the list by **Role**, **Availability** or **Timezone**.
 
 Select a teammate to open their profile on the right. To change your own profile, select
-**Edit** (or press **E**), then **Save changes**.
+**Edit** (or press **E**), then **Save changes**. Your photo at the bottom of the sidebar
+shows your status. Select it to set yourself as away, to open **Profile** or
+**Notifications**, or to **Log out**.
 
 Admins also see the tabs **Active**, **Pending** and **Disabled**. They can select **New team**
 to make a team, and **Invite** to add people. **Invite** opens **Settings** → **Workspace** →
 **Members**, with **Add people**.
+
+When Slack is connected, you can also choose people under **Pick from Slack**. The list shows the
+full members of your own Slack workspace. Guests, and people of other companies in shared channels,
+are not in the list. To invite one of them, type their email.
 
 To change a team, an admin selects the team in the **Teams** card, then selects **Edit team**.
 Under **Channels**, select **Add channels** to link internal Slack channels to the team. A
@@ -60,8 +66,13 @@ Availability shows if a teammate can take work now. It shows in the list and as 
 avatar:
 
 - **Available**: in their Working hours.
+- **Away**: not at work for a short time. Each teammate sets this for themselves.
 - **After hours**: outside their Working hours. Aloy sets this from the Working hours.
 - **Unavailable**: on time off, or set as unavailable by an admin.
+
+To show that you are away for a short time, select your photo at the bottom of the sidebar and
+then **Set to away**. You stay **Away** until you select **Back online**. This does not change your
+time off or your Working hours.
 
 To set your Working hours:
 
@@ -90,16 +101,18 @@ Set time off when you are away, for example on vacation or on a day off.
    **For 2 weeks** or **No end date**.
 4. To plan time off from a later day, select the first day and then the last day in the
    calendar. Then select **Done**.
+5. Select **Save changes**.
 
-Aloy saves time off at once. From the first day, People and the assignee pickers show you as
+From the first day, People and the assignee pickers show you as
 **Unavailable**. Your time off ends by itself after the last day. To change it, select
-**Change**. To stop it, select **End time off**, or **Cancel time off** when it has not started.
+**Change**. To stop it, select **End time off**, or **Cancel time off** when it has not started. Then select
+**Save changes**.
 
 ## Assign work to a teammate
 
 When you assign an issue or a task, or choose the owner of a project or an account, the picker
 shows the Availability mark on each avatar. It lists **Available** teammates first, then
-**After hours**, then **Unavailable**.
+**Away**, then **After hours**, then **Unavailable**.
 
 When you choose a teammate who is unavailable, Aloy shows a warning, for example "Priya is
 unavailable until Dec 12." The work is still assigned.

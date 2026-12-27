@@ -21,9 +21,24 @@ und **Closed**. Die Spalte setzt den State des Issues:
 | On hold | On hold |
 | Closed | Closed |
 
+Nutze **On hold**, wenn ein Issue auf eure Entwicklung oder ein anderes Team wartet und gerade niemand
+etwas tun kann. Du oder eine Automation verschieben es dorthin. Eine Frage, die noch niemand
+beantwortet hat, bleibt in **New**.
+
 Automations lesen den State. Um die Spalte zu ändern, ziehst du die Karte in eine andere Spalte
 oder wählst eine Spalte im Issue. Wenn du ein Issue beantwortest, wandert es nach
 **On customer**, außer es ist on hold.
+
+Schreibt der Kunde wieder, geht das Issue zurück nach **On you**. Das gilt für Slack, E-Mail und
+Formulare gleich:
+
+- Ein Issue in **On customer** oder **Closed** geht zurück nach **On you**. Ein geschlossenes Issue
+  öffnet sich wieder, auch wenn es vorher niemand beantwortet hat.
+- Ein Issue in **New** oder **On hold** geht zurück nach **On you**, wenn ein Teammate es schon
+  beantwortet hat. Hat es noch niemand beantwortet, bleibt es, wo es ist.
+- Eine automatische Antwort, zum Beispiel eine Abwesenheitsnotiz, verschiebt nichts.
+- Ein neu gesendetes Formular öffnet ein eigenes Issue in **New**, außer dieselbe Person hat wenige
+  Minuten vorher ein Formular gesendet und dieses Issue ist noch offen.
 
 Die Priorität heißt **P0 Urgent**, **P1 High**, **P2 Normal** und **P3 Low**.
 
@@ -32,8 +47,10 @@ Die Priorität heißt **P0 Urgent**, **P1 High**, **P2 Normal** und **P3 Low**.
 Jede View hat zwei Layouts: **Board** und **Table**. Das Board ist der Standard. Wähle das Layout
 rechts neben den View-Tabs; jede View behält ihr eigenes Layout. Mit den Werkzeugen daneben
 sortierst und gruppierst du und wählst die Properties, die sichtbar sind. Zum Filtern wählst du
-**+ Filter** unter den View-Tabs, dann eine Property und ihre Werte. Im Suchfeld findest du eine
-Property oder einen Wert, zum Beispiel den Namen eines Accounts.
+**+ Filter** neben den View-Tabs, in derselben Zeile, dann eine Property und ihre Werte. Im
+Suchfeld findest du eine Property oder einen Wert, zum Beispiel den Namen eines Accounts. Mit
+**Filters** rechts in der Leiste blendest du die Filter aus und wieder ein. Ausgeblendete Filter bleiben
+aktiv, und die Zahl zeigt, wie viele es sind.
 
 Auf dem Board zeigt **Group** eine Zeile für jeden Wert, zum Beispiel für jede zugewiesene Person,
 jede Priorität oder jede Account Health. Zieh eine Karte in eine andere Zeile, um die zugewiesene
@@ -45,13 +62,34 @@ Um viele Issues auf einmal zu ändern, wählst du sie aus. In der Tabelle wähls
 Zeile. Im Board wählst du das Kästchen oben rechts auf der Karte, oder du hältst **Cmd** (**Strg**
 unter Windows) und wählst die Karten. Mit **Shift** wählst du einen Bereich, oder du zeigst auf eine
 Karte und drückst **X**. Dann änderst du in der Leiste unten die zugewiesene Person, die Spalte oder
-die Priorität. Mit **Esc** hebst du die Auswahl auf. Wenn du Issues löschst, kannst
-du für ein paar Sekunden **Undo** wählen.
+die Priorität. Dieselbe Leiste hat **Archive**. Mit **Esc** hebst du die Auswahl auf.
+
+## Ein Issue archivieren und wiederherstellen
+
+Um ein Issue aus deiner Arbeit zu nehmen, archivierst du es. In der Tabelle oder auf dem Board
+wählst du das Issue und dann **Archive** in der Leiste unten. Im Fokusmodus nutzt du **Archive
+issue** im Menü **•••**. Ein archiviertes Issue verlässt das Board und die Listen. Es behält seine
+Nachrichten und Verknüpfungen, und nichts wird entfernt. Für ein paar Sekunden kannst du **Undo**
+wählen.
+
+Um es wiederzufinden, wählst du den Tab **Archived** neben den View-Tabs. Die Liste zeigt, wer
+jedes Issue archiviert hat und wann. Wähle **Restore** in der Zeile des Issues, oder hake mehrere
+Issues an und wähle **Restore** in der Leiste unten. Das Issue kommt zurück auf das Board. Ein
+archiviertes Issue hat kein Ende: Es wird nie durch Zeitablauf gelöscht, und die Spalte **Removal
+date** bleibt leer.
+
+Geschlossene Issues archiviert Aloy auch selbst, einmal am Tag. Ein Issue kommt zu **Archived**, wenn
+es länger geschlossen ist als die Zeit unter **Settings** → **Workspace** → **General** →
+**Auto-archive closed issues**. Die Zeit ist 60 Tage, bis ein Admin sie ändert. Wähle **Never**, damit
+geschlossene Issues in deinen Listen bleiben.
 
 ## Ein Issue im Fokusmodus beantworten
 
-Wähle ein Issue, um es im Fokusmodus zu öffnen. Links steht deine Queue: die offenen Issues in
-**New** und **On you**, die niemandem oder dir zugewiesen sind.
+Wähle ein Issue, um es im Fokusmodus zu öffnen. Eine Titelleiste oben zeigt den Titel sowie
+Spalte, Priorität und zugewiesene Person, darunter steht eine Account-Zeile, und die Channel-Tabs
+sind in einem Streifen über der Unterhaltung. Das Panel rechts zeigt die Properties des Issues; du
+kannst seine Breite ändern. Links steht deine Queue. In der View **Unassigned and mine** zeigt sie
+die offenen Issues in **New** und **On you**, die niemandem oder dir zugewiesen sind.
 
 - **Reply** schickt deine Nachricht in deinem Namen in den Channel des offenen Tabs.
 - **Internal note** bleibt in Aloy. Sie geht an keinen Channel. Tippe `@`, um eine Teamkollegin
@@ -63,8 +101,15 @@ Wenn du als Erste oder Erster auf ein Issue antwortest, das niemandem zugewiesen
 es dir zu. Text, den du noch nicht gesendet hast, bleibt stehen, wenn du zu einem anderen Tab oder
 Issue wechselst.
 
+Mit der View-Auswahl über der Queue arbeitest du eine deiner gespeicherten Views ab. Mit
+**Filter** zeigst du nur bestimmte Prioritäten oder Quellen.
+
 Tasten: **J** und **K** gehen zum nächsten und vorigen Issue, **R** startet eine Antwort, **N**
-eine Internal note, **Shift+C** schließt das Issue, und **Esc** führt zurück zum Board.
+eine Internal note, **Shift+C** schließt das Issue, und **Esc** führt zurück zum Board. Das Menü
+**•••** rechts enthält **Close issue** und **Archive issue**.
+
+Ein archiviertes Issue öffnet sich schreibgeschützt. Ein Hinweis zeigt, wer es wann archiviert hat.
+Mit **Restore** arbeitest du wieder daran.
 
 ## Ein Issue von Hand anlegen
 

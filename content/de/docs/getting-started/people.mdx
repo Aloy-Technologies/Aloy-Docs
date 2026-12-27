@@ -20,11 +20,17 @@ und **No team**. Wähle ein Team, um nur seine Teammates zu sehen.
 - **Group** gruppiert die Liste nach **Role**, **Availability** oder **Timezone**.
 
 Wähle einen Teammate, um rechts sein Profil zu öffnen. Um dein eigenes Profil zu ändern, wählst
-du **Edit** (oder drückst **E**) und dann **Save changes**.
+du **Edit** (oder drückst **E**) und dann **Save changes**. Dein Foto unten in der Seitenleiste
+zeigt deinen Status. Wähle es, um dich als abwesend zu zeigen, um **Profile** oder
+**Notifications** zu öffnen oder um dich mit **Log out** abzumelden.
 
 Admins sehen auch die Tabs **Active**, **Pending** und **Disabled**. Sie legen mit **New team**
 ein Team an und fügen mit **Invite** Personen hinzu. **Invite** öffnet **Settings** →
 **Workspace** → **Members** mit **Add people**.
+
+Wenn Slack verbunden ist, kannst du Personen auch unter **Pick from Slack** wählen. Die Liste zeigt
+die Vollmitglieder deines eigenen Slack-Workspace. Gäste und Personen anderer Firmen in geteilten
+Channels stehen nicht in der Liste. Um eine von ihnen einzuladen, gib ihre E-Mail-Adresse ein.
 
 Um ein Team zu ändern, wählt ein Admin das Team in der Karte **Teams** und dann **Edit team**.
 Unter **Channels** verknüpfst du mit **Add channels** interne Slack-Channels mit dem Team. Ein
@@ -61,8 +67,13 @@ Availability zeigt, ob ein Teammate gerade Arbeit übernehmen kann. Sie erschein
 und als Zeichen an jedem Avatar:
 
 - **Available**: in seinen Working hours.
+- **Away**: für kurze Zeit nicht am Platz. Das setzt jeder Teammate selbst.
 - **After hours**: außerhalb seiner Working hours. Aloy setzt das aus den Working hours.
 - **Unavailable**: abwesend, oder von einem Admin als nicht verfügbar gesetzt.
+
+Um zu zeigen, dass du kurz nicht da bist, wählst du dein Foto unten in der Seitenleiste und dann
+**Set to away**. Du bleibst **Away**, bis du **Back online** wählst. Das ändert weder deine
+Abwesenheit unter **Time off** noch deine Working hours.
 
 So setzt du deine Working hours:
 
@@ -93,8 +104,9 @@ Tag.
    **For 1 week**, **For 2 weeks** oder **No end date**.
 4. Um eine Abwesenheit ab einem späteren Tag zu planen, wählst du im Kalender den ersten und
    dann den letzten Tag. Dann wählst du **Done**.
+5. Wähle **Save changes**.
 
-Aloy speichert die Abwesenheit sofort. Ab dem ersten Tag zeigen People und die Auswahl der
+Ab dem ersten Tag zeigen People und die Auswahl der
 zugewiesenen Person dich als **Unavailable**. Deine Abwesenheit endet von selbst nach dem
 letzten Tag. Um sie zu ändern, wählst du **Change**. Um sie zu beenden, wählst du **End time
 off**, oder **Cancel time off**, wenn sie noch nicht begonnen hat.
@@ -103,7 +115,7 @@ off**, oder **Cancel time off**, wenn sie noch nicht begonnen hat.
 
 Wenn du ein Issue oder einen Task zuweist oder die verantwortliche Person eines Projects oder
 eines Accounts wählst, zeigt die Auswahl das Availability-Zeichen an jedem Avatar. Sie zeigt
-zuerst die Teammates mit **Available**, dann **After hours**, dann **Unavailable**.
+zuerst die Teammates mit **Available**, dann **Away**, dann **After hours**, dann **Unavailable**.
 
 Wenn du einen Teammate wählst, der nicht verfügbar ist, zeigt Aloy einen Hinweis, zum Beispiel
 „Priya is unavailable until Dec 12.“ Die Arbeit wird trotzdem zugewiesen.

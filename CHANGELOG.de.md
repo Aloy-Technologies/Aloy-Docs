@@ -2,6 +2,85 @@
 
 Was sich in jedem Aloy-Release geändert hat, das neueste zuerst.
 
+## v0.8.0 — 2026-12-27
+
+Eine Ansicht für jeden Eintrag, klare Farben und Settings, die auf dich warten.
+
+Issues, Tasks, Projects, Feature requests und Artikel öffnen sich jetzt in derselben Ansicht über
+den ganzen Bildschirm. Farbe hat in der ganzen App eine feste Bedeutung, und Donna hat ein Panel,
+das neben deiner Arbeit bleibt.
+
+### Neu
+
+- **Eine Fokusansicht für alle Einträge.** Ein Issue, ein Task, ein Project, ein Feature request
+  und ein Artikel öffnen sich im selben Layout: die wichtigsten Felder in der Titelzeile, die
+  Liste oder Queue links, rechts ein Panel, dessen Breite du änderst, und die Aktionen im Menü
+  **•••**.
+- **Ein Archiv ohne Ablauf.** Wenn du ein Issue entfernst, archiviert Aloy es. Es verschwindet
+  vom Board und aus den Listen, behält seine Nachrichten und Links, und du findest es unter
+  **Archived**. Es wird nie durch Zeitablauf gelöscht. Stelle es wieder her, um zu antworten oder
+  eine Notiz zu schreiben. Einmal am Tag archiviert Aloy auch die Issues, die länger geschlossen
+  sind als die Zeit unter **Settings › General**: 60 Tage, bis du sie änderst.
+- **Dein Status.** Unten in der Sidebar siehst du dein Foto und deinen Status. Wähle **Set to
+  away**, wenn du kurz weg bist; dein Team sieht das, bis du **Back online** wählst. Dasselbe
+  Menü öffnet dein Profil und deine Benachrichtigungen.
+- **Fehler und Wünsche direkt aus der Sidebar.** **Report a Bug** und **Request a Feature**
+  öffnen unsere Formulare, und das Buch-Symbol öffnet die Dokumentation auf Deutsch oder
+  Englisch.
+- **Sieh, an wen eine E-Mail ging.** Eine neue Kunden-E-Mail in einem Issue zeigt die Adressen,
+  an die sie gesendet wurde.
+- **Attio beim Einrichten.** Du kannst Attio wählen, wenn wir nach deinem CRM fragen.
+
+### Geändert
+
+- **Eine Kundennachricht bringt ein Issue zurück zu On you, in jedem Kanal.** Slack, E-Mail und
+  Formulare verhalten sich jetzt gleich. Eine Antwort auf ein geschlossenes Issue öffnet es
+  wieder, auch per E-Mail. Ein Issue in New oder On hold kommt zurück, wenn jemand aus deinem
+  Team schon geantwortet hat. Eine automatische Antwort, zum Beispiel eine Abwesenheitsnotiz,
+  verschiebt nichts.
+- **Settings ändern sich nur, wenn du speicherst.** Eine Leiste mit **Save changes** und
+  **Discard** erscheint, solange etwas nicht gespeichert ist, und Aloy fragt nach, bevor du die
+  Seite verlässt. Das gilt auch für Schalter, Rollen, Bilder und Slack-Channels. Ein Tool
+  trennst du in der **Danger zone** am Ende seiner Seite.
+- **Farbe hat eine feste Bedeutung.** Sie zeigt einen Status, die Art eines Eintrags oder das
+  Logo eines Tools, und ein Status hat auf jeder Seite dieselbe Farbe. Ein Account oder eine
+  Person behält in jeder Liste dieselbe Farbe. Hinweisboxen in Artikeln sind auch im Dark Mode
+  gut lesbar.
+- **Views und Filter stehen in einer Zeile.** Das ist bei Issues, Accounts, Contacts, Tasks,
+  Projects und Segments gleich. Die neue Issue-Karte auf dem Board zeigt den Account, den
+  Contact, die SLA-Zeit, das Alter und die Quelle. Wähle Karten mit einer Checkbox aus und
+  ändere sie zusammen.
+- **Das Donna-Panel bleibt neben der Seite.** Es verdeckt nie deine Arbeit und bleibt offen oder
+  geschlossen, so wie du es verlassen hast. Öffne oder schließe es mit seinem Button oder der
+  Taste **]**.
+- **Donna nennt einen Link nur, wenn er aus einer Quelle kommt.** Jeder Link und jede
+  E-Mail-Adresse stammt aus einer Unterhaltung, einem Artikel oder einer Seite, die sie gelesen
+  hat. Ohne Quelle lässt sie die Angabe weg.
+- **Integrations zeigt jedes Tool als Karte** mit seinem Logo und seinem Status.
+- **Die Einrichtung sagt, wann ein Workspace genügt.** Nutze einen Workspace, wenn dasselbe Team
+  dieselben Kunden betreut.
+- **Der Browser-Tab zeigt das Aloy-Icon ohne Hintergrund,** in Schwarz oder Weiß passend zu
+  deinem Browser.
+
+### Behoben
+
+- **Keine Nachricht geht verloren, wenn kurz etwas schiefgeht.** Wenn Aloy eine E-Mail oder
+  Slack-Nachricht eines Kunden nicht sofort speichern konnte, konnte sie fehlen. Aloy nimmt sie
+  jetzt beim nächsten Versuch an, und sie erscheint genau einmal. Ein Broadcast zeigt jetzt immer
+  die neueste Antwort einer Person.
+- **Kundenworte bleiben in deinen eigenen Channels.** Wenn du ein Issue oder eine Anfrage in
+  Slack besprichst, bietet und nutzt Aloy jetzt nur Channels, die allein deine Firma lesen kann.
+- **Ein Issue, das du schließt, hat eine Schließzeit.** Einem Issue, das auf dem Board oder in
+  der Fokusansicht geschlossen wurde, fehlte sie, deshalb war seine Lösungszeit leer. Ein
+  älteres geschlossenes Issue bekommt den Zeitpunkt seiner letzten Änderung.
+- **Pick from Slack zeigt nur dein eigenes Team.** Gäste und Personen anderer Firmen in geteilten
+  Channels sind nicht mehr in der Liste, so lädst du keinen Kunden aus Versehen ein.
+- **Ein Problem auf einer Seite leert nicht mehr die ganze App.** Die Seite oder das Panel zeigt
+  eine kurze Meldung mit einem Button für einen neuen Versuch, und der Rest von Aloy bleibt
+  nutzbar.
+- **Ein zweiter Klick auf eine Property schließt ihre Liste.** Vorher ging die Liste sofort
+  wieder auf.
+
 ## v0.7.7 — 2026-12-17
 
 Seiten laden ohne lange Wartezeit, und E-Mails aus einer Google-Gruppe sind sauber.

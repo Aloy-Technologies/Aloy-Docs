@@ -21,8 +21,22 @@ Each issue is in one of five columns: **New**, **On you**, **On customer**, **On
 | On hold | On hold |
 | Closed | Closed |
 
+Use **On hold** when an issue waits for your engineers or another team, and nobody can act on it now.
+You or an automation put it there. A question that nobody answered yet stays in **New**.
+
 Automations read the state. To change the column, drag the card to another column, or pick a
 column in the issue. When you answer an issue, it moves to **On customer**, unless it is on hold.
+
+When the customer writes again, the issue goes back to **On you**. This is the same for Slack,
+email and forms:
+
+- An issue in **On customer** or **Closed** goes back to **On you**. A closed issue opens again,
+  also when nobody answered it before.
+- An issue in **New** or **On hold** goes back to **On you** when a teammate answered it before.
+  When nobody answered it yet, it stays where it is.
+- An automatic reply, for example an out-of-office message, moves nothing.
+- A new form submission opens its own issue in **New**, unless the same person sent a form a few
+  minutes before and that issue is still open.
 
 Priority shows as **P0 Urgent**, **P1 High**, **P2 Normal** and **P3 Low**.
 
@@ -30,9 +44,10 @@ Priority shows as **P0 Urgent**, **P1 High**, **P2 Normal** and **P3 Low**.
 
 Each view has two layouts: **Board** and **Table**. The board is the default. Select the
 layout at the right of the view tabs; each view keeps its own layout. Use the tools next to it to
-sort, group and choose the properties that show. To filter, select **+ Filter** under the view
-tabs, then select a property and its values. Type in the search field to find a property or a value,
-for example the name of an account.
+sort, group and choose the properties that show. To filter, select **+ Filter** next to the view
+tabs, in the same row, then select a property and its values. Type in the search field to find a
+property or a value, for example the name of an account. Select **Filters** at the right of the bar to
+hide the filters or show them again. Hidden filters stay active, and the number shows how many there are.
 
 On the board, **Group** shows one row for each value, for example each assignee, each priority
 or each account health. Drag a card into another row to change its assignee or priority. Each
@@ -42,13 +57,33 @@ for example **Account health** or **Account owner**.
 To change many issues at once, select them. In the table, select the box of each row. On the board,
 select the box at the top right of each card, or hold **Cmd** (**Ctrl** on Windows) and select the
 cards. Hold **Shift** to select a range, or point to a card and press **X**. Then change the
-assignee, the column or the priority in the bar at the bottom. Press **Esc** to clear the selection. When you delete issues, you can select **Undo** for a few
-seconds.
+assignee, the column or the priority in the bar at the bottom. The same bar has **Archive**. Press
+**Esc** to clear the selection.
+
+## Archive and restore an issue
+
+To remove an issue from your work, archive it. In the table or on the board, select the issue and
+then **Archive** in the bar at the bottom. In focus mode, use **Archive issue** in the **•••** menu.
+An archived issue leaves the board and the lists. It keeps its messages and links, and nothing
+is removed. You can select **Undo** for a few seconds.
+
+To find it again, select the **Archived** tab next to the view tabs. The list shows who archived
+each issue and when. Select **Restore** in the row of the issue, or tick several issues and select
+**Restore** in the bar at the bottom. The issue comes back to the board. An archived issue has no
+end: time never deletes it, and the column **Removal date** stays empty.
+
+Aloy also archives closed issues for you, once a day. An issue goes to **Archived** when it was closed
+for longer than the time in **Settings** → **Workspace** → **General** → **Auto-archive closed
+issues**. The time is 60 days until an admin changes it. Choose **Never** to keep closed issues in your
+lists.
 
 ## Answer an issue in focus mode
 
-Select an issue to open it in focus mode. Your queue is on the left: the open issues in **New**
-and **On you** that are not assigned, or that are assigned to you.
+Select an issue to open it in focus mode. A title bar at the top has the title and the column,
+priority and assignee, an account line sits under it, and the channel tabs are in a strip above the
+conversation. The panel on the right shows the properties of the issue, and you can change its
+width. Your queue is on the left. In the view **Unassigned and mine**, it shows the open issues in
+**New** and **On you** that are not assigned, or that are assigned to you.
 
 - **Reply** sends your message, in your name, to the channel of the open tab.
 - **Internal note** stays in Aloy. It is not sent to a channel. Type `@` to mention a teammate.
@@ -58,8 +93,15 @@ and **On you** that are not assigned, or that are assigned to you.
 When you are the first person to answer an issue that is not assigned, Aloy assigns it to you.
 Text that you did not send stays in place when you go to another tab or issue.
 
+Use the view picker above the queue to work through one of your saved views. Use **Filter** to
+show only some priorities or sources.
+
 Keys: **J** and **K** go to the next and the previous issue, **R** starts a reply, **N** starts
-an internal note, **Shift+C** closes the issue, and **Esc** goes back to the board.
+an internal note, **Shift+C** closes the issue, and **Esc** goes back to the board. The **•••**
+menu on the right has **Close issue** and **Archive issue**.
+
+An archived issue opens read-only. A notice shows who archived it and when. Select **Restore** to
+work on it again.
 
 ## Create an issue by hand
 
