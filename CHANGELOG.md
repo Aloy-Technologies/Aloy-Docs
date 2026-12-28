@@ -2,6 +2,38 @@
 
 What changed in each Aloy release, newest first.
 
+## v0.8.2 — 2026-12-28
+
+Donna understands the Slack messages that you send her.
+
+Use **Send to Donna** on a Slack message, and Donna puts it on the right account and notes what to do
+next. Only the messages that you choose come into Aloy, as before.
+
+### Added
+
+- **Donna finds the account.** She looks in the message, at the person who wrote it and in your context.
+  When it is not clear which customer it is about, she asks you.
+- **Context for internal messages.** The window of **Send to Donna** has a new optional field, **Context**.
+  Use it when a message does not name the customer, for example "Acme, renewal in March".
+- **Tasks from a message.** When the message asks for something, Donna makes up to three tasks for it. An
+  admin chooses if she makes them at once, asks first or never makes them. It costs 1 credit for each
+  message that she reads for tasks. Warnings stay free.
+
+### Changed
+
+- **Add to Aloy has two lists.** Choose the kind of place, then the record. The search is now in the second
+  list: open it and type a part of the name. When Donna asks you for the account, her list works the same,
+  and your choice counts when you click **Confirm**.
+
+### Fixed
+
+- **A bad connection no longer shows the setup page.** When Aloy cannot connect at the start, it says so and
+  offers **Try again**. It goes on by itself when you are online again.
+- **A restored issue stays.** A closed issue that you brought back from the archive went away again in the
+  next night. Now the time for the automatic archive starts again when you restore it.
+- **Requests stay inside your company.** Aloy no longer posts the thread of a feature request in a Slack
+  channel that another company can read, also when that company joined the channel later.
+
 ## v0.8.1 — 2026-12-28
 
 Aloy tells you when a customer needs you, and why.

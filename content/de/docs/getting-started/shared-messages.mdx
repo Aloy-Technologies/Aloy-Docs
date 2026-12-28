@@ -23,20 +23,31 @@ Nutze das, wenn Donna herausfinden soll, was die Nachricht bedeutet.
 1. Öffne in Slack das Menü der Nachricht und wähle **Send to Donna**. Ist das Menü lang, öffne zuerst
    die weiteren Shortcuts für Nachrichten.
 2. Lies die Nachricht und wer sie lesen können wird.
-3. Wähle **Send**.
+3. Sagt die Nachricht nicht, um welchen Kunden es geht, schreib es in **Context**, zum Beispiel "Acme, Verlängerung im
+   März". Du kannst auch schreiben, was erledigt werden soll. Das Feld ist freiwillig, und alle in deinem Workspace
+   können es später lesen.
+4. Wähle **Send**.
 
-Donna fragt dich in einer privaten Antwort in Slack, um welchen Account es geht. Nur du siehst sie. Du kannst
-den Account auch später wählen, in deiner Tagesnachricht von Donna oder unter **Settings**, **AI & agents**,
-**Shared messages**. Bis du wählst, ändert sich an keinem Account etwas. Eine Kundennachricht, die Aloy schon hat,
-geht ohne Frage an ihren Account.
+Donna sucht den Account in deinem Kontext, in der Nachricht und bei der Person, die sie geschrieben hat. Eine
+Kundennachricht, die Aloy schon hat, geht an ihren Account. Ist es nicht klar, zum Beispiel weil der Name zu zwei Kunden
+passt, fragt sie dich in einer privaten Antwort in Slack. Nur du siehst sie. Du kannst den Account auch später wählen, in
+deiner Tagesnachricht von Donna oder unter **Settings**, **AI & agents**, **Shared messages**. Bis du wählst, ändert sich
+an keinem Account etwas.
 
-Dann legt Donna die Nachricht am Account ab und prüft, was sie bedeutet. Sie fügt eine **Warnung** hinzu, wenn
-die Nachricht eine meldet, zum Beispiel dass der Kunde unzufrieden ist. Die Warnung steht dort als Bericht der
-Person, die die Nachricht geschrieben hat, mit ihren genauen Worten. Wenn sie nicht sicher ist, fragt sie am
-Account **Please check**, und vor deiner Antwort zählt nichts.
+Dann legt Donna die Nachricht am Account ab und tut zwei Dinge:
 
-Du kannst den Account auch in der Antwort in Slack wählen. Wenn die Liste dort ihn nicht enthält, wähle **Search
-accounts**.
+- **Warnungen**: Sie fügt eine **Warnung** hinzu, wenn die Nachricht eine meldet, zum Beispiel dass der Kunde
+  unzufrieden ist. Die Warnung steht dort als Bericht der Person, die die Nachricht geschrieben hat, mit ihren genauen
+  Worten. Wenn sie nicht sicher ist, fragt sie am Account **Please check**, und vor deiner Antwort zählt nichts.
+- **Nächste Schritte**: Bittet die Nachricht um etwas, erstellt sie dafür bis zu drei **Tasks**, zum Beispiel "Sarah das
+  Angebot für 200 Plätze senden". Braucht die Nachricht keine Arbeit, erstellt sie keine.
+
+Donna liest eine Nachricht für **1 Credit** auf nächste Schritte, auch wenn sie keine findet. Warnungen kosten nichts.
+Ohne Credits legt sie die Nachricht trotzdem am Account ab und sucht nach Warnungen. Die Namen von Personen und Firmen
+sieht das KI-Modell nicht.
+
+Wenn Donna fragt, öffne die Liste in ihrer Antwort in Slack, wähle den Account und dann **Confirm**. Die Accounts, an
+die sie denkt, stehen oben. Tippe einen Teil des Namens, um alle Accounts zu durchsuchen.
 
 Donna muss in deinem Workspace eingeschaltet sein. Ist sie ausgeschaltet, nutze **Add to Aloy**.
 
@@ -47,7 +58,8 @@ Nutze das, wenn du weißt, wohin die Nachricht gehört.
 1. Öffne in Slack das Menü der Nachricht und wähle **Add to Aloy**.
 2. Wähle bei **Add to** einen Ort: **Account**, **Contact**, **Issue**, **Feature request** oder
    **Workspace knowledge**.
-3. Suche den Eintrag und wähle ihn aus. **Workspace knowledge** braucht keinen Eintrag.
+3. Öffne die zweite Liste und wähle den Eintrag. Tippe in der Liste einen Teil des Namens, um zu suchen.
+   **Workspace knowledge** braucht keinen Eintrag.
 4. Wähle **Add**.
 
 Eine Nachricht über die ganze Firma und nicht über einen Kunden gehört in **Workspace knowledge**. Sie
@@ -87,15 +99,15 @@ Aloy, wie sie ist.
 Ein Admin entscheidet, was Donna mit einer Nachricht macht, die ein Teammate an sie sendet.
 
 1. Öffne **Settings**, dann **AI & agents**, dann **Shared messages**.
-2. Wähle bei **What Donna may do** für **Add warnings**:
+2. Wähle bei **What Donna may do** für **Add warnings** und für **Create tasks**:
    - **Automatically**: Donna tut es sofort.
    - **Ask first**: Donna schlägt es vor, und ein Teammate entscheidet. Der Teammate, der ihr die
      Nachricht gesendet hat, sieht den Vorschlag auch in Donnas Nachricht.
    - **Never**: Donna tut es nicht und schlägt es nicht vor.
 3. Wähle **Save**.
 
-Die Wahl gilt für Nachrichten, die Teammates ab dann senden. Donna erstellt aus einer Nachricht noch keine Tasks,
-deshalb ändert **Create tasks** heute nichts.
+Die Wahl gilt für Nachrichten, die Teammates ab dann senden. Steht **Create tasks** auf **Never**, liest Donna eine
+Nachricht nicht auf nächste Schritte, und es kostet keinen Credit.
 
 ## Grenzen
 
@@ -105,4 +117,6 @@ deshalb ändert **Create tasks** heute nichts.
   Nachricht nicht, und du wählst sie in Slack noch einmal aus. Bevor du bestätigst, kann niemand in
   Aloy sie lesen.
 - Eine Nachricht kann höchstens 40.000 Zeichen haben.
+- Donna liest eine Nachricht nicht auf nächste Schritte, wenn sie die Sicherheitsprüfung nicht besteht, zum Beispiel
+  weil sie einer KI Befehle gibt. Die Antwort in Slack sagt es dir.
 - Donna sendet wegen einer geteilten Nachricht nie eine Nachricht an einen Kunden und löscht nie etwas.

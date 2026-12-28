@@ -23,20 +23,30 @@ Use this when Donna should find out what the message means.
 1. In Slack, open the menu of the message and select **Send to Donna**. In a long menu, open
    **More message shortcuts** first.
 2. Read the message and who will be able to read it.
-3. Select **Send**.
+3. When the message does not say which customer it is about, write it in **Context**, for example "Acme, renewal
+   in March". You can also write what you want done. The field is optional, and everyone in your Workspace can read
+   it later.
+4. Select **Send**.
 
-Donna asks you in a private answer in Slack which Account the message is about. Only you can see it. You can
-also choose the Account later, in your daily message of Donna or in **Settings**, **AI & agents**, **Shared
-messages**. Until you choose, nothing changes on any Account. A customer message that Aloy has already goes to its
-Account with no question.
+Donna looks for the Account in your context, in the message and in who wrote it. A customer message that Aloy has
+already goes to its Account. When it is not clear, for example because the name fits two customers, she asks you in a
+private answer in Slack. Only you can see it. You can also choose the Account later, in your daily message of Donna or
+in **Settings**, **AI & agents**, **Shared messages**. Until you choose, nothing changes on any Account.
 
-Then Donna puts the message on the Account and works out what it means. She adds a **warning** when the
-message reports one, for example that the customer is unhappy. The warning shows as a report by the person who
-wrote the message, with their exact words. When she is not certain, she asks **Please check** on the Account, and
-nothing counts before your answer.
+Then Donna puts the message on the Account and does two things:
 
-You can also choose the Account in the answer in Slack. When the list there does not have it, select **Search
-accounts**.
+- **Warnings**: she adds a **warning** when the message reports one, for example that the customer is unhappy. The
+  warning shows as a report by the person who wrote the message, with their exact words. When she is not certain, she
+  asks **Please check** on the Account, and nothing counts before your answer.
+- **Next steps**: when the message asks for something, she makes up to three **Tasks** for it, for example "Send
+  Sarah the offer for 200 seats". For a message that needs no work, she makes none.
+
+Donna reads a message for next steps for **1 Credit**, also when she finds none. Warnings cost nothing. Without
+Credits she still puts the message on the Account and looks for warnings. The names of people and companies are hidden
+from the AI model.
+
+When Donna asks, open the list in her answer in Slack, choose the Account and select **Confirm**. The Accounts that
+she thinks of are first. Type a part of the name to search all Accounts.
 
 Donna must be turned on in your Workspace. When she is off, use **Add to Aloy**.
 
@@ -46,7 +56,8 @@ Use this when you know where the message belongs.
 
 1. In Slack, open the menu of the message and select **Add to Aloy**.
 2. In **Add to**, choose **Account**, **Contact**, **Issue**, **Feature request** or **Workspace knowledge**.
-3. Search for the record and choose it. **Workspace knowledge** needs no record.
+3. Open the second list and choose the record. Type a part of the name in the list to search.
+   **Workspace knowledge** needs no record.
 4. Select **Add**.
 
 A message about the whole company, not one customer, belongs in **Workspace knowledge**. It gives no
@@ -84,15 +95,15 @@ as it is.
 An Admin decides what Donna does with a message that a Teammate sends to her.
 
 1. Open **Settings**, then **AI & agents**, then **Shared messages**.
-2. In **What Donna may do**, choose for **Add warnings**:
+2. In **What Donna may do**, choose for **Add warnings** and for **Create tasks**:
    - **Automatically**: Donna does it at once.
    - **Ask first**: Donna suggests it, and a Teammate decides. The suggestion is also in Donna's message to the
      Teammate who sent the message to her.
    - **Never**: Donna does not do it and does not suggest it.
 3. Select **Save**.
 
-The choice counts for messages that Teammates send from then on. Donna creates no Tasks from a message yet, so
-**Create tasks** changes nothing today.
+The choice counts for messages that Teammates send from then on. With **Never** for **Create tasks**, Donna does not
+read a message for next steps, and it costs no Credit.
 
 ## Limits
 
@@ -101,4 +112,6 @@ The choice counts for messages that Teammates send from then on. Donna creates n
   takes all of the message. Confirm in the next 30 minutes. After that, Aloy does not keep the
   message, and you select it in Slack again. Before you confirm, nobody in Aloy can read it.
 - A message can have 40,000 characters at most.
+- Donna does not read a message for next steps when it does not pass the safety check, for example because it gives
+  orders to an AI. The answer in Slack tells you.
 - Donna never sends a message to a customer and never deletes anything because of a shared message.
