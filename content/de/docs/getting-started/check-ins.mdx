@@ -1,0 +1,124 @@
+---
+title: Einen Check-in mit einem Kunden hinzufügen
+description: "Lade das Transkript eines Gesprächs hoch oder beantworte drei Fragen. Aloy findet die Warnungen und die Zusagen. Benenne eine Person, korrigiere den Account, lösche ein Meeting und stelle es wieder her."
+releaseFlag: atlas_meetings
+---
+
+Bring ein Gespräch oder einen Besuch bei einem Kunden danach nach Aloy. Lade die Textdatei deines
+Notetakers hoch, oder beantworte drei Fragen, wenn du keine Datei hast. Aloy zeigt das Gespräch dann am
+Account als **Meeting**, neben den Conversations. Ein Meeting ist keine Conversation: Es öffnet kein
+Issue, und der Kunde sieht nichts davon.
+
+## Vor dem Hochladen
+
+- Lade nur Gespräche hoch, bei denen alle von der Aufzeichnung wussten.
+- Alle in deinem Aloy Workspace können das Transkript lesen.
+- Aloy liest Textdateien: `.vtt`, `.srt`, `.txt` und `.md`, bis 2 MB. Audio, Video, PDF und
+  Word-Dateien nimmt Aloy nicht. Die meisten Notetaker können das Transkript als Textdatei exportieren.
+- Die Datei braucht die Namen der Personen, die sprechen. Ohne sie weiß Aloy nicht, wer was gesagt hat.
+
+Aloy liest die Datei einmal und behält sie nicht. Nur das Transkript bleibt.
+
+## Das Transkript eines Gesprächs hochladen
+
+1. Öffne den Account und suche **Meetings** in der **Overview**.
+2. Wähle **Add a check-in**, dann **Upload the transcript**.
+3. Wähle die Datei aus, oder zieh sie in das Feld.
+4. Gib an, wann das Gespräch war. Ein Datum wie „bis Freitag“ richtet sich nach diesem Tag.
+5. Wähle **Upload**.
+
+{/* screenshot needed: Account, tab Overview, dialog Add a check-in with a chosen file */}
+
+Du kannst die Datei auch Donna geben. Wähle in einer Session mit Donna **Add a check-in** unter dem
+Textfeld. Sie fragt dich, zu welchem Account das Gespräch gehört, und bis du wählst, ändert sich nichts.
+
+## Das Ergebnis lesen
+
+Jedes Meeting hat ein kurzes Ergebnis, zum Beispiel „2 warnings, 1 promise. Check 1.“ Wähle es
+aus und sieh:
+
+- **Needs you**: die Fragen, die Aloy nicht allein entscheidet. Sie stehen ganz oben, jede mit ihren
+  Antworten. Siehe [Eine Frage beantworten](#eine-frage-beantworten).
+- **Warnings**: die genauen Worte, wer sie gesagt hat und wann im Gespräch. Erzählt jemand, was eine
+  andere Person beim Kunden denkt, steht bei der Warnung **Reported by**. Wenn Aloy nicht sicher ist oder
+  nicht weiß, wer gesprochen hat, fragt dich der Account **Please check**.
+- **Promises**: was deine Teammates zugesagt haben, mit dem Datum.
+- **Transcript**: das ganze Gespräch, mit der Zeit.
+
+Die Warnungen und die Zusagen stehen auch in **Warnings** und **Promises** des Accounts, und das Gespräch
+in seiner **Timeline** unter dem Filter **Meetings**.
+
+Konnte Aloy ein Gespräch nicht oder nur zum Teil lesen, sagt das Ergebnis das. Das Transkript ist
+gespeichert, und Aloy versucht es von selbst noch einmal, wenn das Ergebnis das sagt. Was Aloy im ersten
+Teil gefunden hat, zählt schon. Du kannst inzwischen die drei Fragen beantworten.
+
+Manchmal lässt sich ein Teil eines langen Gesprächs nicht lesen, zum Beispiel weil die Prüfung, die Namen
+verbirgt, bei ihm nicht funktioniert. Nach drei Fehlversuchen oder nach einem Tag Warten lässt Aloy diesen
+Teil weg und liest den Rest. Das Ergebnis nennt dann die Minuten, die fehlen, und die drei Fragen sind für sie da.
+
+## Eine Frage beantworten
+
+Ein Meeting mit der Markierung **Needs you** wartet auf dich, in der Liste und wenn du es öffnest. Die
+Vorschläge von Donna und ihre Frage nach dem Account haben dieselbe Markierung. Eine beantwortete Frage
+verschwindet sofort und hinterlässt ihr Ergebnis mit **Undo**.
+
+Der Teammate, der das Gespräch hinzugefügt hat, bekommt jede Frage auch in Donnas Nachricht, 14 Tage
+lang. Arbeitet er nicht mehr bei euch, bekommt sie der Owner des Accounts. Eine Antwort beendet sie an beiden
+Stellen.
+
+| Aloy fragt | Was du tun kannst |
+|---|---|
+| Wer eine Person im Gespräch ist | Wähle den Namen, den Aloy vorschlägt, oder **Say who it is**. |
+| Ein Teammate hat ein Problem oder eine Zusage gemeldet, und das Transkript enthält sie nicht | **Keep it**, wenn es stimmt. Hast du es gemeldet, wähle **Change my answers**. Wenn nicht, entfernt **No, it is not right** die Zusage, oder das gemeldete Problem zählt nicht mehr. Die Warnung verschwindet dann, außer eine andere Quelle nennt sie auch. Schreibt der Teammate später etwas anderes, fragt Aloy wieder. |
+| Zwei Zusagen haben denselben Tag | **Yes, one promise** entfernt die aus diesem Gespräch. **No, two promises** behält beide. |
+| Jemand nannte ein neues Datum, und Aloy weiß nicht, für welche Zusage | **Choose the promise** gibt ihr das neue Datum. Du kannst auch mit **Another promise** eine Zusage mit eigenem Namen hinzufügen. Sie gehört dann wie die anderen zu diesem Gespräch. **No promise** ändert nichts. |
+
+## Eine Person benennen
+
+Aloy verbindet einen Namen in der Datei nur dann mit einem Contact oder einem Teammate, wenn es eindeutig
+ist. Jede andere Person ist ein **unknown speaker**, und Aloy fügt über sie als Person keine Warnung
+hinzu.
+
+1. Öffne das Meeting.
+2. Wähle unter **Needs you** den Namen, den Aloy vorschlägt, oder **Say who it is**. Du kannst auch einen
+   Namen im Transkript wählen.
+3. Wähle einen Contact, einen Teammate oder **Nobody that we know** und dann **Save**.
+
+Aloy prüft noch einmal, was diese Person gesagt hat. Kein Satz zählt doppelt.
+
+Löscht ein Admin die Daten einer Person, entfernt Aloy ihre Worte aus jedem Meeting. Hat ein unbekannter
+Sprecher nur einen Teil des Namens, zum Beispiel "Sarah", kann es auch jemand anderes sein. Aloy behält
+diese Worte und zeigt das Meeting unter **Check these by hand**.
+
+## Stattdessen drei Fragen beantworten
+
+1. Wähle **Add a check-in**, dann **Answer three questions**.
+2. Gib an, wann das Gespräch war und wer vom Kunden dabei war.
+3. Beantworte, wie die Beziehung war, ob der Kunde ein Problem oder einen Plan genannt hat, und ob ihr
+   etwas zugesagt habt. Du kannst jede Frage überspringen.
+4. Wähle **Save**.
+
+Deine Antworten zählen als dein Bericht und nicht als die Worte des Kunden. Lass Krankheit, Familie und
+andere private Themen weg.
+
+Bekommst du die Datei später, lade sie für dasselbe Gespräch hoch. Aloy vergleicht sie mit deinen
+Antworten und zählt nichts doppelt. Fehlt im Transkript etwas, das du berichtet hast, fragt Aloy, ob es
+stimmt. Jeder Teammate kann antworten.
+
+## Korrigieren, löschen und wiederherstellen
+
+Alles lässt sich rückgängig machen. Jeder Teammate kann das im Menü des Meetings tun:
+
+- **Edit title and time**, wenn das Datum falsch ist. Die Daten der Zusagen folgen ihm.
+- **Move to another account**, wenn das Gespräch zu einem anderen Kunden gehört. Seine Warnungen
+  und Zusagen gehen mit.
+- **Delete** verschiebt das Meeting in den Trash. Seine Warnungen und Zusagen zählen nicht mehr, außer
+  sie stehen auch in einer Nachricht des Kunden oder eines Teammates. Du kannst es 90 Tage lang unter
+  **Settings**, **AI & agents**, **Shared messages** wiederherstellen. Danach wird es für immer gelöscht.
+
+## Festlegen, was Donna tun darf
+
+Ein Admin entscheidet unter **Settings**, **AI & agents**, **Shared messages**, **What Donna may do**, ob
+Donna Warnungen und Zusagen hinzufügt: **Automatically**, nach **Ask first** oder **Never**. Das gilt für eine
+Datei, die du Donna gibst. In einer Datei, die du auf der Seite des Accounts hochlädst, sucht Aloy immer nach
+beidem. Donna erstellt aus einem Gespräch noch keine Tasks, deshalb ändert **Create tasks** heute nichts.

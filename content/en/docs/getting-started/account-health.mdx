@@ -1,0 +1,121 @@
+---
+title: How Aloy calculates the Health of an Account
+description: "The Health of an Account comes from its people and its warnings. Read who counts, what limits the number, and what Aloy says when it does not know enough."
+releaseFlag: atlas_scores
+---
+
+The card **Health** on an Account answers one question: how is this customer? It has three numbers from
+0 to 100.
+
+- **Vibe**: how good your relationships with its people are.
+- **Risk**: how serious the active warnings are. High is bad.
+- **Health**: Vibe and Risk together.
+
+Aloy calculates them. Nobody types them in, and no message goes to the customer.
+
+## Where you see it
+
+Open an Account. The card **Health** is at the top of the tab **Overview**. The header shows the Health on
+every tab. While the Health is unknown and there is a Risk, the header shows the Risk.
+
+{/* screenshot needed: Account, tab Overview, card Health with the three numbers and the line of the last 90 days */}
+
+## See how it changed over time
+
+The card shows the numbers as lines over time. Select **Health**, **Vibe** or **Risk** to see the line of that number in
+the colors of its words. The two others stay as grey lines. Select **30d**, **90d** or **12M** for the period.
+
+- A sign above the line marks a day on which a number changed by 10 or more. A warning sign is bad news, a check is good
+  news.
+- Point at a day to read the three numbers and what happened: the words that changed a number. Select
+  the day to keep it open, and press **Esc** to close it. With the keyboard, go to the chart and use the arrow keys.
+- When a warning is marked incorrect, or its source is deleted, its text leaves the line. The change of the number
+  stays.
+- Where Aloy did not know the number, the line has a gap.
+- When no number changed in the period, the card shows the numbers without a line.
+
+## See why
+
+Rest the pointer on a number, or select the number again when its line shows. A small window says why the number is what
+it is. It also has **Who gives the numbers**, **How it changed** and **How this works**.
+
+The words and colors are the same as for a Contact. See
+[What Vibe and Health mean](/en/docs/getting-started/vibe/) and
+[What Risk means](/en/docs/getting-started/risk/).
+
+## Who counts
+
+Every person of the Account with a number of their own counts, by their **Buying role**. You set it on the tab
+**Humans**, beside the [Relationship map](/en/docs/getting-started/relationship-map/):
+
+| Buying role | Counts |
+|---|---|
+| **Decision maker**, **Executive sponsor** | 2 times |
+| **Champion**, **Influencer**, **Technical owner** | 1.5 times |
+| **User**, **Procurement**, no role | 1 time |
+
+- The Decision makers together are at least 30% of the Vibe and at least 50% of the Risk.
+- Somebody who said nothing yet does not count. Aloy does not guess a number for them.
+- A shared mailbox, a person who left, a Contact in the Trash and a person of another company have no share.
+- The role of now counts. When you change it, the numbers change at once.
+
+**Who gives the numbers** shows each person with their Buying role and their number. The percent beside a number says how
+much this person counts.
+
+## How the Risk is made
+
+The window of the Risk shows it as a short sum. Read it from the top to the bottom: it ends in the Risk. For example:
+
+| Line | |
+|---|---|
+| 3 people, by their Buying role | 14 |
+| **Never lower than the plain average of the 3 people** | **17** |
+
+All amounts are whole numbers that add up. A line that changes nothing is not there. These lines are possible:
+
+- **The people, by their Buying role.** This is the start of the sum.
+- **Never lower than the plain average.** The plain average counts each person once, whatever their role. The Risk
+  does not go below it, so one happy Decision maker cannot hide that many people are unhappy. This works up to 40.
+- **A warning about the Account.** When it is higher than the sum of the people, it is the Risk, and the window says why
+  the sum does not count. This is a serious warning of a **Decision maker** or of **Procurement**, a
+  promise that you missed, or something that a colleague reports.
+- **Concerns about an add-on.** They add 5 in total.
+- **Never higher than 95** until somebody who can decide says that they leave.
+
+Select **How this works** below the sum for the rules behind the lines of this Account.
+
+### When a serious warning does not count for the whole Account
+
+When a person without the right Buying role gives a serious warning, it counts only in their own Risk. The window
+names this person. If they can decide, set their Buying role to **Decision maker** or **Procurement**.
+
+## How the Health is made
+
+Health needs a Vibe and a Risk. It starts at 100. The Risk takes its own number away. The Vibe takes up to half of the
+rest: nothing when it is 100, and half when it is 0.
+
+For example, a Risk of 20 takes 20 away and leaves 80. A Vibe of 70 takes 12 of these 80 away, so the Health is 68. As
+a formula: (100 − Risk) × (0.5 + Vibe ÷ 200). It is not the average of the Health of its people.
+
+## When Aloy does not know enough
+
+- **No known concerns, limited data.** There is no active warning, and Aloy knows too little for a Health. The
+  window of the Health says what is missing. This does not mean that everything is fine.
+- **An active warning always shows**, also when the Vibe or the Health is unknown.
+- **When a Decision maker leaves**, or their last words get too old, and the number would look better only because
+  of that, it is unknown. It comes back when that person or another Decision maker
+  says something new.
+
+Unknown shows **–**. Aloy never shows 0 for a number that it does not know.
+
+## Customers only
+
+A Lead and a former customer have no Risk and no Health, and the window of the number says why. Their Vibe stays.
+
+## Use it in Segments and lists
+
+The names are **Vibe from words**, **Risk from warnings** and **Health from words and warnings**. You can add them as
+a column or a filter in **Accounts**, and as a condition of a Segment. An unknown number is empty there.
+
+Select **Ask Donna why** in the window of the Risk when you want to know more. Donna answers with the same numbers and the same
+reasons.

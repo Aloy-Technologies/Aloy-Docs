@@ -1,0 +1,65 @@
+---
+title: Tell Donna about your company with Agent context
+description: "Agent context is the background that Donna reads before she answers you. Write what your company sells for the whole Workspace, or how you like to work for yourself, and see who can change it."
+---
+
+import { Steps } from '@astrojs/starlight/components';
+
+Donna knows your Accounts and Issues, but not what you sell, which words you use or what your team never promises. Write it one
+time in **Agent context**. Donna reads it before she answers a request, and you do not have to repeat it.
+
+You find it in **Settings**, **AI & agents**, **Agent context**. It has two tabs:
+
+| Tab | What belongs here | Who sees it | Who changes it |
+|---|---|---|---|
+| **Workspace** | What is true for the whole team: your product, your customers, your support policies. | Every Teammate in the Workspace. | Admins. Other Teammates suggest new context. |
+| **Personal** | How you like to work, for example "Answer in short lists." | Only you. An Admin does not see it. | Only you. |
+
+## Add context
+
+<Steps>
+
+1. Open **Settings**, **AI & agents**, **Agent context** and select **Add context**.
+2. Give it a name, for example "Support policies".
+3. Write the text. To begin with an outline, select one of the starters: **Company information**, **Ideal customer profile**,
+   **Email writing style** or **Support policies**.
+4. Turn on **Only for me** when it is about how you work. Leave it off when the whole team shares it.
+5. Select **Save context**.
+
+</Steps>
+
+{/* screenshot needed: Settings › Agent context, tab Workspace with three contexts, and the panel Add context open */}
+
+Donna uses the new text from the next request on.
+
+## Suggest context for the Workspace
+
+You are not an Admin and want to add something for the whole team? Leave **Only for me** off and select **Send to the Admins**.
+Donna does not read a suggestion before an Admin approves it.
+
+Donna suggests context too, for example when you ask her to remember a rule of your team. She never saves it by herself.
+
+An Admin finds both on the tab **Workspace** in the card **Waiting for approval**. The Admin can change the text first, and then
+selects **Approve** or **Reject**. A suggestion that nobody answers ends after 14 days.
+
+## Change or delete context
+
+Open a context, change it and select **Save changes**. To remove it, select **Delete**. For a few seconds, **Undo** brings it back.
+
+A Teammate who is not an Admin can open the context of the Workspace and read it, but not change it.
+
+## Who reads it
+
+- **Donna reads the tab Workspace** in the requests of every Teammate.
+- **Donna reads the tab Personal** only in your own requests, never in those of another Teammate.
+- **Customers never see it.** When Donna writes the draft of a reply to a customer, she uses only the conversation of the Issue and
+  your published Knowledge Base articles, not Agent context. When you ask Donna for a draft, say how it must be, for example "shorter".
+
+## Write context that helps
+
+- **Put the most important sentence first.** Donna reads the first 600 characters of each text. Aloy says so below the text when
+  it is longer.
+- **One subject for each context.** Three short ones help more than one long one.
+- **Write facts and rules**, for example "We never promise a delivery date" and not "Be careful with dates".
+- **Leave out one customer.** A fact about one customer belongs on the tab **Memory** of the Account, and how to work with one
+  person on the tab **Memory** of the Contact. Donna reads it when your request is about them.

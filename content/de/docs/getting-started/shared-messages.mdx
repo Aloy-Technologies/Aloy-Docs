@@ -1,0 +1,108 @@
+---
+title: Eine private Slack-Nachricht nach Aloy bringen
+description: "Nutze Send to Donna oder Add to Aloy bei einer einzelnen Slack-Nachricht, auch in einem privaten Chat. Wähle, wohin sie gehört, sieh, was Donna damit gemacht hat, und verschiebe, lösche oder stelle die Nachricht wieder her."
+releaseFlag: atlas_shared_messages
+---
+
+Wichtige Neuigkeiten über einen Kunden stehen oft in einem privaten Chat. Deine Geschäftsführung war
+mit einem Kunden essen und schreibt dir, dass er unzufrieden ist. Mit zwei Shortcuts in Slack bringst
+du genau diese Nachricht nach Aloy, damit alle Teammates sie am richtigen Account sehen.
+
+Aloy nimmt nur die Nachricht, die du auswählst. Aloy liest den Rest des Chats nicht und schreibt dort
+nichts.
+
+## Wer sie lesen kann
+
+Alle in deinem Aloy Workspace können die Nachricht lesen, sobald du sie nach Aloy gebracht hast. Der
+Kunde sieht sie nicht. Slack zeigt dir das, bevor du bestätigst. Bis dahin speichert Aloy nichts.
+
+## Eine Nachricht an Donna senden
+
+Nutze das, wenn Donna herausfinden soll, was die Nachricht bedeutet.
+
+1. Öffne in Slack das Menü der Nachricht und wähle **Send to Donna**. Ist das Menü lang, öffne zuerst
+   die weiteren Shortcuts für Nachrichten.
+2. Lies die Nachricht und wer sie lesen können wird.
+3. Wähle **Send**.
+
+Donna fragt dich in einer privaten Antwort in Slack, um welchen Account es geht. Nur du siehst sie. Du kannst
+den Account auch später wählen, in deiner Tagesnachricht von Donna oder unter **Settings**, **AI & agents**,
+**Shared messages**. Bis du wählst, ändert sich an keinem Account etwas. Eine Kundennachricht, die Aloy schon hat,
+geht ohne Frage an ihren Account.
+
+Dann legt Donna die Nachricht am Account ab und prüft, was sie bedeutet. Sie fügt eine **Warnung** hinzu, wenn
+die Nachricht eine meldet, zum Beispiel dass der Kunde unzufrieden ist. Die Warnung steht dort als Bericht der
+Person, die die Nachricht geschrieben hat, mit ihren genauen Worten. Wenn sie nicht sicher ist, fragt sie am
+Account **Please check**, und vor deiner Antwort zählt nichts.
+
+Du kannst den Account auch in der Antwort in Slack wählen. Wenn die Liste dort ihn nicht enthält, wähle **Search
+accounts**.
+
+Donna muss in deinem Workspace eingeschaltet sein. Ist sie ausgeschaltet, nutze **Add to Aloy**.
+
+## Eine Nachricht selbst hinzufügen
+
+Nutze das, wenn du weißt, wohin die Nachricht gehört.
+
+1. Öffne in Slack das Menü der Nachricht und wähle **Add to Aloy**.
+2. Wähle bei **Add to** einen Ort: **Account**, **Contact**, **Issue**, **Feature request** oder
+   **Workspace knowledge**.
+3. Suche den Eintrag und wähle ihn aus. **Workspace knowledge** braucht keinen Eintrag.
+4. Wähle **Add**.
+
+Eine Nachricht über die ganze Firma und nicht über einen Kunden gehört in **Workspace knowledge**. Sie
+erzeugt keine Warnungen, und Donna nutzt sie noch nicht in ihren Antworten.
+
+## Wo du sie in Aloy findest
+
+Der Account, der Contact, das Issue und der Feature Request zeigen die Nachricht unter
+**Shared messages**, mit der Person, die sie geschrieben hat, der Zeit und der Person, die sie geteilt
+hat. Der Account zeigt auch die Nachrichten an seinen Issues und Contacts. Wähle in der
+**Timeline** des Accounts den Filter **Shared messages**.
+
+{/* screenshot needed: Account, tab Overview, card Shared messages with one message and what Donna did */}
+
+Kennt Aloy die Person nicht, die die Nachricht geschrieben hat, zeigt es ihren Namen aus Slack. Wird
+diese Person später ein Contact und hat Aloy eine bestätigte Zuordnung aus demselben Slack-Workspace,
+zeigt die Nachricht den Contact, und die Seite des Contacts führt sie auf.
+
+Eine Nachricht an einem Issue gehört nicht zur Conversation. Der Kunde bekommt sie nie.
+
+## Etwas korrigieren
+
+Alles lässt sich rückgängig machen. Jeder Teammate kann das tun:
+
+- **Undo** neben einer Warnung von Donna nimmt sie zurück. Du kannst sie wieder
+  hinzufügen.
+- **Move** im Menü der Nachricht legt sie an einem anderen Eintrag ab. Ihre Warnungen gehen mit.
+- **Delete** im Menü der Nachricht verschiebt sie in den **Trash** in **Shared messages**. Ihre
+  Warnungen zählen nicht mehr. Du kannst sie 90 Tage lang wiederherstellen. Danach wird sie für immer
+  gelöscht.
+
+Aloy behält eine eigene Kopie. Ändert oder löscht jemand die Nachricht in Slack, bleibt die Kopie in
+Aloy, wie sie ist.
+
+## Festlegen, was Donna tun darf
+
+Ein Admin entscheidet, was Donna mit einer Nachricht macht, die ein Teammate an sie sendet.
+
+1. Öffne **Settings**, dann **AI & agents**, dann **Shared messages**.
+2. Wähle bei **What Donna may do** für **Add warnings**:
+   - **Automatically**: Donna tut es sofort.
+   - **Ask first**: Donna schlägt es vor, und ein Teammate entscheidet. Der Teammate, der ihr die
+     Nachricht gesendet hat, sieht den Vorschlag auch in Donnas Nachricht.
+   - **Never**: Donna tut es nicht und schlägt es nicht vor.
+3. Wähle **Save**.
+
+Die Wahl gilt für Nachrichten, die Teammates ab dann senden. Donna erstellt aus einer Nachricht noch keine Tasks,
+deshalb ändert **Create tasks** heute nichts.
+
+## Grenzen
+
+- Aloy nimmt den Text einer Nachricht. Dateien und Bilder nimmt Aloy nicht.
+- Eine lange Nachricht passt nicht in das Slack-Fenster. Das Fenster zeigt dann den Anfang, und Aloy
+  übernimmt die ganze Nachricht. Bestätige in den nächsten 30 Minuten. Danach behält Aloy die
+  Nachricht nicht, und du wählst sie in Slack noch einmal aus. Bevor du bestätigst, kann niemand in
+  Aloy sie lesen.
+- Eine Nachricht kann höchstens 40.000 Zeichen haben.
+- Donna sendet wegen einer geteilten Nachricht nie eine Nachricht an einen Kunden und löscht nie etwas.

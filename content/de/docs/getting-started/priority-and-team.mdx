@@ -1,0 +1,113 @@
+---
+title: Aloy die Priorität und das Team setzen lassen
+description: "Aloy liest ein neues Issue und setzt Priorität, Issue-Typ und Team, wenn die Worte des Kunden klar sind. Sieh den Grund, korrigiere ihn mit einem Klick und übernimm ein Issue, das niemandem gehört."
+releaseFlag: atlas_issue_triage
+---
+
+Ein neues Issue beginnt mit **No priority**. Aloy liest die Worte des Kunden und setzt Priorität, Issue-Typ
+und Team, wenn die Worte klar genug sind. Sonst lässt Aloy den Wert leer und sagt, warum. Deine
+Wahl zählt immer mehr als die von Aloy.
+
+## Wie Aloy die Priorität wählt
+
+Aloy achtet in den Worten des Kunden auf zwei Dinge: **wie bald** jemand handeln muss und **wie groß die
+Auswirkung** ist. Zusammen ergeben sie die Priorität:
+
+| Der Kunde sagt | Priorität |
+|---|---|
+| Die Arbeit steht still oder es eilt heute, und die Auswirkung ist groß | **P0 Urgent** |
+| Die Auswirkung ist groß, und es bleibt etwas Zeit | **P1 High** |
+| Es wird bald gebraucht, und eine oder wenige Personen können nicht gut arbeiten | **P2 Normal** |
+| Die Auswirkung ist klein, und es kann warten | **P3 Low** |
+
+Aloy setzt eine Priorität nur, wenn es sicher ist. Für **P0** und **P1** genügt eines von beiden: "The payroll
+run is tomorrow at 10" ist dringend, auch wenn niemand sagt, wie groß die Auswirkung ist. **P2** und **P3**
+brauchen beides, damit ein ernstes Problem nie klein aussieht. "The sync does not work." sagt weder, wie bald, noch, wie
+groß. Das Issue bleibt dann bei **No priority**. Das ist kein Alarm. In einer Liste nach Priorität steht
+**No priority** nach P1 und vor P2. So siehst du diese Issues vor denen, die warten können.
+
+Ein Issue, das ein Teammate von Hand anlegt, behält, was der Teammate gewählt hat. Dort setzt Aloy nichts.
+
+## Den Grund sehen
+
+1. Öffne das Issue.
+2. Sieh in **Details** hinter dem Wert von **Priority**, **Issue type** oder **Team** nach. Ein kleines Icon
+   zeigt, dass kein Teammate ihn gesetzt hat.
+3. Bleib mit dem Mauszeiger auf dem Icon, oder wähle es.
+
+| Icon | Was seine Karte zeigt |
+|---|---|
+| Sterne | **Set by Aloy**: der Grund, wie sicher Aloy war, die Worte des Kunden und ein Link zur Message. Ohne Priorität steht dort, was die Messages nicht zeigen. |
+| Sterne mit Punkt | **Aloy suggests**: ein anderer Wert, mit dem Grund. |
+| Kein Icon | Ein Teammate hat den Wert gesetzt, oder er ist älter als die Aufzeichnung von Aloy. |
+
+Mit der Tastatur kommst du mit **Tab** zum Icon. **Enter** geht in die Karte, **Escape** schließt sie. Du
+kannst auch oben in der Leiste mit dem Mauszeiger auf der Priorität bleiben.
+
+{/* screenshot needed: Issue, Details, Priority with the open card "Set by Aloy", the reason and the words of the customer */}
+
+## Den Wert korrigieren
+
+Wähle den Wert und nimm einen anderen. Mehr ist nicht nötig: Das Icon verschwindet, und Aloy ändert
+deine Wahl nie wieder.
+
+**Undo** stellt den Wert wieder her, wie er war. Hatte Aloy ihn gesetzt, kann Aloy ihn wieder ändern.
+
+Wenn der Kunde etwas Neues schreibt und Aloy anders wählen würde, bleibt dein Wert und bekommt das Icon mit
+dem Punkt. Öffne es, um den Grund zu sehen, und wähle **Use it**, um den Vorschlag zu übernehmen, oder lass
+ihn stehen.
+
+## Wenn der Kunde noch einmal schreibt
+
+- Aloy erhöht die eigene Priorität sofort, wenn eine neue Message sagt, dass es schlimmer ist.
+- Aloy senkt sie erst, nachdem es das ganze Issue noch einmal gelesen hat. Ein kleiner Wunsch im selben
+  Verlauf verdeckt kein ernstes Problem.
+- Ein Danke ändert nichts.
+
+## Wenn es ein kritischer Vorfall sein kann
+
+Manchmal sagen die Worte, dass etwas Kritisches möglich ist, aber sie sind nicht klar. Das Issue trägt dann
+die Markierung **May be critical**, auch wenn es keine Priorität hat. Öffne es: Die Karte fragt dich nach der
+Priorität. Die Kanäle für **Emergencies** bekommen eine Benachrichtigung. Ohne so einen Kanal bekommen
+die Admins eine E-Mail. Wenn 30 Minuten lang niemand das Issue übernimmt, dem Kunden antwortet oder eine
+Priorität wählt, bekommen die Admins eine E-Mail.
+
+Bis jemand eine Priorität wählt, steht die Frage auch in Donnas Nachricht, für den Assignee des Issues
+oder sonst für den Owner des Accounts. Gibt es beide nicht, hat sie jedes Mitglied des Teams des Issues, bis jemand
+von ihnen das Issue übernimmt. Sie steht dort auch, wenn diese Personen Donnas Nachricht ausgeschaltet haben. Ein Issue
+ohne Team steht in keiner Nachricht: Die Benachrichtigung oder die E-Mail von oben und die Markierung am Issue zeigen es.
+
+Deine Wahl gilt für die Messages, die da sind. Meldet der Kunde später im selben Issue einen anderen Notfall,
+bekommen die Kanäle eine neue Benachrichtigung. Teilst du das Issue, geht es in der E-Mail um das Issue mit
+der kritischen Message. Ein Admin legt die Kanäle unter **Settings** → **Workspace** → **Internal alerts** fest.
+
+## Aloy sagen, was jedes Team macht (Admin)
+
+1. Öffne **People** und wähle das Team in der Karte **Teams**.
+2. Wähle **Edit team**.
+3. Schreibe unter **Issues for this team**, wofür das Team zuständig ist, zum Beispiel "Invoices, payments
+   and contracts".
+4. Für das Team, das alles bekommt, was zu keinem Team passt, schalte **Default team** ein. Ein Team hat
+   diese Rolle.
+5. Wähle **Save changes**.
+
+Ein neuer Workspace beginnt mit dem Team **Support** als Default Team. Es hat keine Mitglieder, bis du sie
+hinzufügst. Du kannst es umbenennen. Um das Default Team zu löschen, mach zuerst ein anderes Team dazu.
+
+Wenn Aloy ein Issue nicht lesen kann, zum Beispiel weil der Kunde nur ein Bild geschickt hat, bekommt es nach
+10 Minuten das Default Team. Wenn der Kunde mehr schreibt, kann Aloy noch ein besseres Team finden.
+
+## Ein Issue übernehmen, das niemandem gehört
+
+Wenn ein Team ein Issue bekommt, das niemandem gehört, fragt Aloy die Personen in Slack. Die Frage geht an
+die Kanäle, die ein Admin mit dem Team verbunden und für **Triage** bestätigt hat. Ohne so einen Kanal, oder
+wenn niemand aus dem Team verfügbar ist, bekommen sie alle bestätigten Team-Kanäle.
+
+Wähle **Claim** in der Nachricht, oder weise dir das Issue in Aloy selbst zu. Die erste Person bekommt es.
+Die nächste liest, wer es hat. Aloy weist ein Issue nie von sich aus einer Person zu, und es fragt niemanden
+nach einem Issue, das schon jemandem gehört.
+
+## Was gleich bleibt
+
+Aloy schließt wegen einer Priorität nie ein Issue, verschiebt es nie nach **On hold** und antwortet nie dem
+Kunden.

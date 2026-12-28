@@ -1,0 +1,77 @@
+---
+title: Einträge prüfen, die Aloy nicht zuordnen konnte
+description: Entscheide, zu welchem Account oder Contact ein Slack-Workspace, eine Person in Slack oder ein E-Mail-Absender gehört.
+releaseFlag: atlas_identity
+---
+
+Wenn ein Slack-Workspace, eine Person in Slack oder ein E-Mail-Absender neu ist, sucht Aloy den
+passenden Account oder Contact. Wenn Aloy nicht sicher ist, wartet der Eintrag auf einen Teammate.
+Der Support läuft dabei weiter: Du kannst jede Nachricht lesen und beantworten.
+
+Aloy verknüpft zwei Einträge nie nur deshalb, weil ihre Namen gleich sind.
+
+## Die Einträge öffnen
+
+1. Öffne **Settings** → **Connections** → **Records to check**. Jeder Teammate kann die Seite
+   öffnen. Die Liste zeigt jede Connection mit ihrem State, der Zahl unter **To check** und der
+   Zahl der Einträge.
+2. Wähle die Connection mit einer Zahl unter **To check**. Ihre Seite öffnet sich im Tab **Records
+   to check**.
+
+Die Seite einer Connection hat weitere Tabs, zum Beispiel **Overview**.
+Die Karte **Records to check** hat diese Tabs:
+
+- **Waiting**: alle Einträge, die auf eine Entscheidung warten.
+- **Suggested**: die wartenden Einträge, für die Aloy einen Vorschlag hat.
+- **Duplicates**: zwei Accounts oder zwei Contacts, die derselbe sein könnten.
+- **Left out**: Einträge, die ein Teammate ausgelassen hat.
+- **Rejected**: Verknüpfungen, die ein Teammate als falsch abgelehnt hat.
+- **Linked**: Einträge mit einem Account oder Contact.
+
+Ein Admin bekommt außerdem in Donnas Nachricht eine Zeile für jedes Tool, das Einträge zum Prüfen hat:
+die Zahl und einen Link zur Liste. Sie kommt nur wieder, wenn es mehr geworden sind.
+
+Ein Eintrag mit mehreren Vorschlägen steht nur einmal in der Liste. Wähle in einer langen Liste
+**Show more**.
+
+## Warum ein Eintrag wartet
+
+Jeder Eintrag zeigt seinen Grund. Das sind die häufigsten:
+
+- Nichts im Eintrag nennt einen Account oder Contact.
+- Mehrere Accounts haben dieselbe Domain.
+- Mehrere Personen oder Firmen nutzen dieselbe Kennung, zum Beispiel eine E-Mail-Adresse.
+- Die Kennung gehörte früher jemand anderem.
+- Der Name ist derselbe wie bei einem Account oder Contact. Das ist nur ein Vorschlag.
+
+## Über einen Eintrag entscheiden
+
+- **This is it**: verknüpft den Eintrag mit dem vorgeschlagenen Account oder Contact.
+- **Not this one**: lehnt den Vorschlag ab. Aloy schlägt diese Verknüpfung nie wieder vor.
+  Der Eintrag wartet weiter auf den richtigen Account oder Contact.
+- **Link to an Account…** oder **Link to a Contact…**: Du wählst selbst den richtigen Eintrag.
+- **Make a new Account** oder **Make a new Contact**: In Aloy passt noch nichts.
+- **Leave out**: Der Eintrag ist für dich nicht wichtig. Um ihn zurückzuholen, wähle **Include
+  again** im Tab **Left out**.
+
+Eine Entscheidung kann auch andere Einträge klären. Eine Meldung sagt dir dann, wie viele.
+
+Wenn du einen Slack-Workspace mit einem Account verknüpfst, bekommen seine Kanäle und Personen ohne
+Account diesen Account. Ihre offenen Issues bekommen ihn auch.
+
+Wenn du einen Account oder Contact korrigiert hast, wähle im Tab **Waiting** den Button
+**Look again**. Aloy prüft die wartenden Einträge dann noch einmal.
+
+## Eine Verknüpfung korrigieren
+
+1. Öffne den Tab **Linked** und finde den Eintrag.
+2. Wähle **Unlink**. Aloy legt diese Verknüpfung nicht von selbst noch einmal an.
+3. Finde den Eintrag im Tab **Waiting** und verknüpfe ihn mit dem richtigen Account oder Contact.
+   Wenn er dort nicht steht, hat Aloy einen anderen Treffer gefunden. Prüfe ihn im Tab **Linked**.
+
+## Accounts oder Contacts, die gleich aussehen
+
+Wähle im Tab **Duplicates** einen Namen, um den Account oder Contact zu öffnen. Wähle **Not the
+same**, wenn die beiden verschieden sind. Aloy führt sie nie von selbst zusammen. Wenn sie derselbe
+sind, führe sie zusammen. Siehe
+[Accounts und Contacts korrekt halten](/de/docs/getting-started/account-family-and-merge/).

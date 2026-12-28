@@ -1,0 +1,138 @@
+---
+title: What Risk means
+description: "Risk is a level from 0 to 100 that comes from the active warnings of a customer. Read where it shows, how Aloy calculates it, and why unknown is not the same as low."
+releaseFlag: atlas_scores
+---
+
+**Risk** shows how serious the active warnings of a customer are, as a level from 0 to 100. It is
+not a chance that the customer leaves, and it is not a forecast. It tells you where to look first.
+
+## Where you see it
+
+Open an Account or a Contact and find the card **Health** on the tab **Overview**. It has the **Risk** beside the
+Health and the Vibe, and a line of how it changed. Rest the pointer on the number to read why it is what it is: on an
+Account this is a short sum that ends in the number. The words behind it are in the card **Warnings** below. An Account
+and its Contacts each have their own Risk.
+
+This page is about the warnings and the Risk of a person. How the people and the warnings make the
+Risk of an Account is on [How Aloy calculates the Health of an Account](/en/docs/getting-started/account-health/).
+How good the relationship with a person is, is another number:
+[What Vibe and Health mean](/en/docs/getting-started/vibe/).
+
+{/* screenshot needed: Contact, tab Overview, card Health with Risk 85 and its explanation */}
+
+## Low, Medium and High
+
+Risk always shows its word and its color:
+
+| Risk | Word | Color |
+|---|---|---|
+| 0 to 19 | **Low** | Green |
+| 20 to 59 | **Medium** | Amber |
+| 60 to 100 | **High** | Red |
+
+The color gets stronger with the number, so 95 looks more serious than 85.
+
+## How Aloy calculates it
+
+Each kind of warning has a lowest level:
+
+| Warning | Risk at least |
+|---|---|
+| **Decided to leave** | 100 |
+| **Reported decision to leave** | 95 |
+| **Testing a competitor** | 90 |
+| **Considering alternatives** | 85 |
+| **Reconsidering the subscription** | 75 |
+| **Preparing to leave** | 70 |
+| **May switch if nothing changes** | 60, and 75 when what they named happened |
+| **Threatens to stop payments or take legal steps** | 60 |
+| **Lost trust in us** | 60 |
+| **Very unhappy** | 40 |
+| **Frustrated**, **Disappointed** | 20 |
+| **Stays only because a change is too hard** | 20 |
+| **Missed promise**, **Says that we missed a promise** | 20 |
+
+- For one person, the highest warning sets the Risk. Warnings that say almost the same are not added.
+- A second bad experience of the same person adds 10, and so does each one after it, up to 50. The same
+  problem again is not a second experience.
+- Each missed promise adds 5 to the bad experience that it belongs to, 10 at most.
+- When a customer says again on another day that they may leave, it adds 5, two times at most.
+- In an Account, each person counts by their Buying role. A serious warning of somebody who can decide sets the
+  lowest Risk of the whole Account.
+- Changes such as **Wants fewer seats** do not move Risk.
+- When the customer decided to stay, Risk is 5. When a person speaks for you inside their company, it is 10.
+  A warning counts more than a good sign.
+- The same warnings always give the same Risk.
+
+## See how it changed
+
+The card **Health** shows the Risk as a line over time. For the steps in words, open the window of the number and select
+**How it changed**. Each step has its number, its date and one sentence that
+says why, for example "What they warned about happened."
+
+## Ask Donna why
+
+The reason of the number is always there and is free. When you want to know more, and your
+Workspace uses Donna, select **Ask Donna why** in the window of the Risk. The Donna panel opens with a new AI Session that is linked to the
+Account or the Contact, and the question is sent, for example "Why is the Risk of Acme 85?" Her answer uses Credits, like every
+other answer. Text in the panel that you did not send yet stays there as a draft.
+
+When you select **Ask Donna why** again while Donna works, you see the same AI Session. After her answer, it is a new question
+that uses Credits again.
+
+Donna tells you:
+
+- which warning decides the Risk, with the exact words, the person and the day
+- what changed recently
+- what ends each warning
+- what Aloy does not know, for example that it has no numbers about usage or no renewal date
+- for a Contact, when you ask about them, also the [Vibe and the Health](/en/docs/getting-started/vibe/), with what this person said
+
+Open the line with the sources at the top of the AI Session to go to the original Message or call. When a Message is
+deleted, its source says **No longer available**. When a Contact is erased, Donna's answers about warnings that have
+the words or the name of that person are deleted too.
+
+There are three things that Donna does not do. She gives no chance in percent that a customer leaves. She does not
+guess what somebody thinks when nobody said it. And she does not change the Risk or a warning: use **Mark incorrect** or
+**It is over** in the card, and the Risk follows.
+
+Without the number, for example when your Workspace shows no Risk, you can still ask Donna about the warnings of an
+Account.
+
+{/* screenshot needed: Donna panel beside an Account, with the answer to "Why is the Risk of Acme 85?" */}
+
+## Unknown is not low
+
+When Aloy has no active warning, Risk shows **–** and the word **Unknown**. Aloy does not
+show 0, because no warning does not mean that the customer is safe.
+
+A warning that got too old no longer counts, and then Risk is unknown again. It does not go down, because
+silence does not mean that things are better.
+
+A question with **Please check** never changes Risk before somebody answers **Yes, real**.
+
+## Use Risk in Segments and lists
+
+There, the name is **Risk from warnings**, and it has the words Low, Medium and High.
+
+- **Segments**: add the condition **Risk from warnings** is **High** to see every Account that needs
+  attention first.
+- **Lists**: add the column or the filter **Risk from warnings** in **Accounts** and in **Contacts**.
+
+An Account with an unknown Risk is empty there. It is never in a Segment for **Low**. A new Risk can
+need a few minutes to show in a Segment or a list.
+
+## When Risk changes
+
+- When you mark a warning incorrect, Aloy calculates Risk again at once. With no other active
+  warning, Risk is unknown again. **Undo** brings the level back.
+- When a warning ends because the customer says that they stay, or because you select **It is over**, Risk
+  is calculated again too.
+- When a Message is deleted or a Contact is erased, the warning from it no longer counts.
+
+## Customers only
+
+Risk is for your customers. An Account that is a former customer, or one that is not a customer yet,
+has no current Risk, and the window of the number says why. Its warnings stay with their date. When the Account
+becomes a customer again, only new warnings and promises that are missed after that count.

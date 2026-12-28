@@ -1,0 +1,124 @@
+---
+title: Sehen, wann es Zeit für ein Gespräch mit einem Kunden ist
+description: "Aloy erinnert den Owner eines Accounts an einen Check-in, ein strategisches Gespräch oder eine Entscheidung über die Verlängerung. Lege fest, wie oft, gib einem Segment einen eigenen Rhythmus und beantworte eine Erinnerung."
+releaseFlag: atlas_check_ins
+---
+
+Aloy erinnert dich, wenn es Zeit ist, persönlich mit einem Kunden zu sprechen. Dafür gibt es drei
+Gründe:
+
+| Erinnerung | Wann sie kommt |
+|---|---|
+| **Regular check-in** | Jeden Monat, gezählt ab dem letzten persönlichen Kontakt |
+| **Strategic review** | Alle 3 Monate, gezählt ab dem letzten Meeting mit einem Decision maker oder Executive sponsor |
+| **Renewal decision** | 90 Tage, bevor der Kunde über die Verlängerung entscheidet |
+
+Jeder Kunde hat sie von Anfang an. Aloy schickt dem Kunden nichts und bucht kein Meeting.
+
+## Was als Kontakt zählt
+
+- Ein Meeting mit einer Person des Kunden, das in Aloy steht.
+- Ein persönlicher Austausch von Nachrichten: Du hast geschrieben, und der Kunde hat geantwortet.
+
+Eine automatische Nachricht, ein Broadcast und eine Nachricht ohne Antwort zählen nicht.
+
+Kennt Aloy keinen Kontakt mit einem Account, kommt die erste Erinnerung nicht heute. Sie kommt frühestens
+nach 7 Tagen und spätestens nach einem Intervall. So kommen nicht alle auf einmal.
+
+## Wer die Erinnerung bekommt
+
+Der Owner des Accounts bekommt sie. Ist der Owner **Unavailable**, bekommt sie die Vertretung, danach der
+Co-owner. Eine Entscheidung über die Verlängerung geht auch an den Sales tandem. Jede Person bekommt jede
+Erinnerung einmal.
+
+- **In Donnas Nachricht:** höchstens drei am Tag, je eine Zeile, mit dem nächsten Schritt.
+- **Als Benachrichtigung:** nur eine Entscheidung über die Verlängerung, im bestätigten Triage-Kanal der
+  Person. Wer keinen Kanal hat, findet sie in Donnas Nachricht.
+- **In der Liste:** Öffne **Tasks** → **Check-ins**, um alles zu sehen, was fällig ist, das Älteste zuerst.
+  Wähle eine Zeile, um den Account zu öffnen und dort zu antworten. Die Ansicht **Nobody to remind** zeigt die
+  Accounts, bei denen niemand eine Erinnerung bekommt: Der Account hat keinen Owner, oder der Owner ist
+  abwesend und niemand vertritt ihn.
+
+Ein Check-in ist kein Task. Er steht nicht in der Liste deiner Tasks, und Aloy zählt ihn dort nicht mit.
+
+Sind ein Check-in und ein strategisches Gespräch innerhalb von 14 Tagen fällig, bekommst du eine
+Erinnerung für beide.
+
+{/* screenshot needed: Tasks, Check-ins, view Your Accounts, with a check-in, a review and a renewal decision */}
+
+## Eine Erinnerung beantworten
+
+Öffne den Account. Die Karte **Check-ins** in der **Overview** zeigt die beiden Rhythmen, jede Verlängerung
+und den nächsten Schritt:
+
+- **Plan a meeting**: Schreibe den Tag. Die Erinnerung wartet auf dieses Meeting. Die anderen
+  Erinnerungen laufen weiter.
+- **Add a check-in**: Lade das Transkript hoch oder beantworte drei Fragen zum Gespräch. Ohne diese
+  Funktion nutzt du **We met…** und schreibst den Tag.
+- **Not needed now…**: Wähle den Tag, an dem Aloy wieder fragt. War der Tag falsch, öffnest du das Menü und
+  wählst **Change the day of the reminder…**.
+- **It is decided**: für eine Verlängerung. Aloy fragt zu dieser Verlängerung nicht mehr. Um das zurückzunehmen, öffnest du
+  beim Account das Menü der Verlängerung und wählst **It is not decided yet**.
+
+Du kannst auch in Donnas Nachricht antworten. Wähle **We met**, **Not needed now** oder
+**It is decided**. Damit ist die Antwort nur markiert, und **Apply** unten speichert sie. **Plan a meeting…**
+öffnet sich sofort.
+
+**Not needed now** verschiebt die Erinnerung für alle. **Not now** blendet nur die Zeile für dich aus: Die
+Erinnerung bleibt am Account und in der Liste.
+
+Nach dem Tag eines geplanten Meetings fragt Aloy dich einmal, ob es stattgefunden hat. Wurde es abgesagt
+oder verpasst, kommt die Erinnerung zurück. War **It took place** oder **We met…** falsch, öffnest du das
+Menü und wählst **Undo “It took place”**.
+
+{/* screenshot needed: Account, tab Overview, card Check-ins with a due check-in, a planned review and a renewal */}
+
+## Welcher Tag bei einer Verlängerung zählt
+
+Aloy nutzt den ersten dieser Tage, den es kennt:
+
+1. Die geplante Entscheidung des Kunden (**planned renewal decision**) oder die Kündigungsfrist (**notice
+   deadline**), je nachdem, was früher kommt. Die Kündigungsfrist ist der letzte Tag, an dem der Kunde
+   kündigen kann. Ihre Property role ist **Cancellation notice deadline**.
+2. Das Datum der Verlängerung (**renewal date**).
+3. Das Vertragsende (**contract end**), nur wenn kein anderes Datum bekannt ist und der Account jetzt ein
+   Kunde ist. Das ist die Property role **Contract end date**. Aloy nennt es
+   „contract end“, denn das Ende eines Vertrags ist nicht immer eine Verlängerung.
+
+Ein Account bekommt für einen Vertrag eine Erinnerung, auch wenn das Datum der Verlängerung erst nach dem
+Vertragsende dazukommt. Eine monatliche Verlängerung bekommt keine Erinnerung.
+
+Die Tage kommen aus Properties des Accounts. Ein Admin gibt einer Property ihre Rolle in **Settings** →
+**Workspace** → **Property roles**.
+
+## Accounts, die keine Kunden sind
+
+Ein früherer Kunde, ein Lead und ein Interessent bekommen keine Erinnerung.
+
+## Festlegen, wie oft (Admin)
+
+1. Öffne **Settings** → **Workspace** → **Check-ins**.
+2. Wähle ein Intervall für **Regular check-in** und **Strategic review**, oder **Off**.
+3. Wähle **Save changes**.
+
+Die Karte **Renewals** darunter ändert nur etwas, wenn ein Billing-Tool oder ein CRM verbunden ist.
+
+Ein neues Intervall schickt keine Erinnerungen für die Zeit davor. Warnungen über einen Kunden erreichen den
+Owner auch, wenn beide aus sind.
+
+## Einem Segment einen eigenen Rhythmus geben (Admin)
+
+Deine größten Kunden können alle 2 Wochen einen Check-in haben und kleine keinen.
+
+1. Wähle in **Settings** → **Workspace** → **Check-ins** die Aktion **Add exception**.
+2. Schreibe den Namen eines Account-Segments und wähle es aus.
+3. Stelle nur ein, was anders ist. **Not changed here** überlässt es dem nächsten Segment oder dem
+   Workspace.
+4. Ordne die Ausnahmen mit **Move up** und **Move down**. Das erste Segment, das zu einem Account passt,
+   entscheidet.
+5. Wähle **Save changes**.
+
+Ein Account, der in ein Segment kommt oder es verlässt, folgt ihm ab dann. Löschst du ein Segment, das die
+Einstellungen nutzen, fragt Aloy dich zuerst. Danach entscheidet die nächste Ausnahme, die passt.
+
+{/* screenshot needed: Settings, Check-ins, with two exceptions for Segments */}

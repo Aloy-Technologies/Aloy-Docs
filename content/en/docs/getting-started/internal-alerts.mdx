@@ -1,0 +1,140 @@
+---
+title: Set up internal alerts
+description: "Set the Slack channels for the notifications of your team: Issues that need an owner, warnings about customers and emergencies. Confirm channels, set backups and see who was told."
+releaseFlag: atlas_alerts
+---
+
+Internal alerts decide where the notifications for your team go. There are three purposes:
+
+- **Triage**: the question who takes an Issue that nobody owns, and a notification when an SLA of an Issue is
+  nearly missed or missed.
+- **Alerts**: each serious warning about a customer.
+- **Emergencies**: an Issue that may be a critical incident and needs a person now.
+
+A destination is one of your connected internal Slack channels. Aloy never offers a channel that
+people outside your company can read.
+
+Every Teammate can read the page. Only an Admin changes it. Setting channels is optional: the warnings
+stay in Aloy in every case, and nothing goes to a channel before an Admin confirms it. A notification
+never changes the assignee of an Issue or the owner of an Account.
+
+## How a new Issue gets an owner
+
+When a new Issue has a Team and nobody owns it, Aloy asks in Slack who takes it. You need two things:
+
+- **A Team.** Aloy gives a new Issue to the Team that fits. With one Team, this Team gets every new Issue of a
+  customer. You add a Team in **People**, in the card **Teams**. Read
+  [Work with your team on People](/en/docs/getting-started/people/).
+- **A confirmed team channel for Triage.** The question goes to the channels that are linked to the Team. When
+  the Team has no such channel, or when nobody of the Team is available, each confirmed team channel gets it.
+
+The first Teammate who selects **Claim** in the message gets the Issue. The message has the number of the
+Issue and a link to Aloy, and no words of the customer.
+
+Aloy sends no message for each new Issue. An Issue that has an owner, or that has no Team, asks nobody. While
+no team channel is confirmed, Aloy asks nobody in Slack, and the page says so.
+
+### The own channel of a Teammate
+
+A Teammate can also have an **own channel** for triage. It gets the notifications about their work: an SLA of
+an Issue that they are assigned to, a serious warning about an Account that they own, and a renewal decision
+that comes near. When the person is unavailable, their backup's own channel gets it. The question who takes an
+Issue goes only to team channels.
+
+{/* screenshot needed: Settings, Internal alerts, tab Channels with the cards Triage, Alerts and Emergencies */}
+
+## Add and confirm a destination (Admin)
+
+1. Open **Settings** → **Workspace** → **Internal alerts**. The tab **Channels** is open.
+2. Find the card for the purpose: **Triage**, **Alerts** or **Emergencies**. In **Triage**, select
+   **Add team channel**, or **Add own channel** for the channel of one Teammate. In the other cards,
+   select **Add channel**.
+3. In the panel **Add destination**, choose a channel (and for an own channel, the Teammate), then
+   select **Add destination**.
+4. Select **Confirm** in the row of the channel.
+5. Read the dialog and select **Confirm destination**.
+
+Each row shows its state: **Confirmed**, **Waits for confirmation**, **Problem** or **Ended**.
+Adding a channel posts nothing. A destination gets nothing until you confirm it. The panel shows only
+your connected internal channels. If there is none yet, connect Slack first and set a channel to
+Internal or Triage in **Settings** → **Connections** → **Channels**.
+
+One purpose can have several channels, and one channel can have several purposes.
+
+For **Alerts** and **Emergencies**, the dialog asks one more question: may the people in this channel
+see how many Accounts an incident affects. This is about problems with your Connections. Aloy sends no such
+notification yet, so you can leave it off.
+
+## End a destination (Admin)
+
+1. Select the **···** menu of the channel and then **End**.
+2. Read the warning, if there is one, and select **End destination**.
+
+Nothing more goes to the channel for this purpose. Its past deliveries stay in the history, and the
+channel itself does not change. To use it again, add it and confirm it again.
+
+## Set backups (Admin)
+
+Backups matter for own channels. When the selected Teammate is unavailable, the notification for
+their own channel goes to their backup. This is one step only: a backup does not pass it on. Aloy
+checks at the time of the send that the person can still get it. Team channels need no backup.
+
+1. Open the tab **Backups**.
+2. In the card **Teammates**, choose a backup for each Teammate.
+
+The card **Issues with no owner** has the **Teammate for Issues with no owner**. The tab **Who gets it** shows
+this person for an Issue with no assignee and no Account owner. Aloy sends them nothing about such an Issue yet.
+
+If nobody can get a notification, nothing goes to a channel, and the reason shows in Aloy. The tab
+warns you when a Teammate has no backup, or when two Teammates cover each other.
+
+## The tab Severity
+
+The tab **Severity** is about problems with your Connections, for example **Access lost** or **Sync fails**.
+Aloy sends no notification about these problems yet. You can leave each row on **Default**.
+
+## What happens with an emergency
+
+- An Issue can be an emergency when the words of the customer say that something critical is possible. The
+  Issue then has the mark **May be critical**.
+- The notification goes to each confirmed Emergency channel.
+- Aloy tries a failed channel again by itself, only that channel. A channel that got the notification
+  gets no second one.
+- When Slack gives no answer, Aloy cannot know if the notification arrived. Aloy does not post it
+  again, so no channel gets the same notification twice. The delivery shows as failed in Aloy.
+- The Admins get an email at once when no Emergency channel works. They also get one when nobody takes the
+  Issue, answers the customer or chooses a priority in 30 minutes.
+- When the email provider gives no answer, Aloy sends the same email again. If the address or the
+  reason changed in between, or if more than 12 hours passed, Aloy sends no second email,
+  because the first one can be in the inbox. The delivery then shows as failed in Aloy.
+- A message in the Slack channel is not an answer. Take the Issue in Aloy.
+
+An alert with failed channels sends no email. Aloy tries again a few times, and then the failure stays
+visible. After a try with no answer from Slack, a channel can miss the notification of an alert. The
+warning in Aloy stays.
+
+## Read the delivery history
+
+Aloy keeps who was selected, who got the notification and each try.
+
+- **An Issue.** Open the Issue. In its details, the row **Triage** shows where Aloy asked who takes it, and the
+  row **Warnings** shows the notifications about its SLAs.
+- **A warning about a customer.** Open the Account. Each warning in the card **Warnings** shows who was
+  notified.
+- **The channels.** The tab **Channels** shows the last delivery of each channel. The card
+  **History** lists the past versions of the setup, also the setups chosen before, and the ended
+  channels.
+
+## Check who gets a notification
+
+The tab **Who gets it** shows which Teammate and which channels your setup selects for one Issue, now. It
+sends nothing.
+
+1. Open the tab **Who gets it** and select **Choose an Issue**.
+2. Search for an Issue and select it.
+3. Read which Teammate and which channels are selected, and why.
+
+The question who takes an Issue goes to the channels of its Team first, as written above.
+
+The check sends and stores nothing. Aloy checks the membership, the Availability and the destinations
+again at each delivery.

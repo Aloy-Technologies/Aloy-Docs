@@ -1,0 +1,142 @@
+---
+title: Eine Zusage an einen Kunden im Blick behalten
+description: "Aloy hält fest, was du einem Kunden zusagst, mit den genauen Worten und dem Datum. Lies, wo die Zusagen stehen, wie du eine einträgst oder korrigierst und wie Aloy fragt, ob der Kunde eine Antwort bekommen hat."
+releaseFlag: atlas_commitments
+---
+
+Du schreibst einem Kunden "We'll fix it by Friday." Das ist eine **Zusage** (in der App: promise): Der
+Kunde wartet jetzt auf dich. Aloy hält sie fest, wenn du die Message sendest, mit den genauen Worten,
+dem Datum und deinem Namen. Du musst nichts tun. Später stellt Aloy dir eine Frage: Hat der Kunde
+eine Antwort bekommen?
+
+Aloy schreibt dem Kunden nie von selbst. Aloy hält fest, zeigt an und fragt dich.
+
+## Was Aloy festhält
+
+Aloy liest eine Message nur, wenn ein Teammate sie an einen Kunden gesendet hat, in einem Issue oder
+direkt im Slack-Kanal des Kunden. Aus so einer Message hält Aloy eine klare Zusage fest: wer zugesagt
+hat, was, wem, und das Datum, wenn eines genannt wurde. Aus "by Friday" wird das Datum dieses
+Freitags in deiner Personal timezone.
+
+Aloy hält nichts fest aus:
+
+- einer internen Notiz, einer Donna Session, einem Broadcast oder einer automatischen Antwort;
+- einem Import alter Messages oder einer weitergeleiteten Kopie;
+- derselben Antwort, die du innerhalb von sieben Tagen noch einmal sendest, oder Worten, die du aus
+  einer früheren Message zitierst: Die erste Zusage bleibt die einzige;
+- einer zweiten neuen Zusage in einer Antwort: Aloy hält die erste fest, trage die andere darum von
+  Hand ein. Ein neues Datum für eine frühere Zusage und eine neue Zusage mit eigenem Tag in einer
+  Antwort zählen beide;
+- einer vagen Absicht, zum Beispiel "We'll look into it.", oder einer Antwort, die nicht sicher ist.
+
+So eine Message wird nur genutzt, um Zusagen zu finden. Sie erzeugt nie eine Warnung und ändert nie
+das Risk.
+
+## Wo du Zusagen siehst
+
+- **In einem Issue:** Öffne rechts die Details und suche **Promises**.
+- **An einem Account oder einem Contact:** Der Tab **Overview** hat die Karte **Promises**.
+
+Offene Zusagen stehen zuerst. Jede zeigt ihren Status, das Datum, die Worte, wer zugesagt hat und
+wem. **Caught by Aloy** bedeutet, dass Aloy sie aus einer Message festgehalten hat. **Open message**
+öffnet diese Message in ihrem Verlauf.
+
+{/* screenshot needed: Account, tab Overview, card Promises with one promise past its date and one open promise */}
+
+| Status | Bedeutung |
+|---|---|
+| **Open** | Die Zusage gilt. |
+| **Past its date** | Das Datum ist vorbei und niemand hat gesagt, was passiert ist. |
+| **Customer not told** | Das Issue ist geschlossen, oder seine verknüpfte Arbeit oder der Task ist erledigt, und der Kunde hat noch keine Antwort bekommen. |
+| **Kept** | Der Kunde hat eine Antwort bekommen. |
+| **Missed** | Ein Teammate hat bestätigt, dass die Zusage nicht gehalten wurde. |
+| **Withdrawn** | Die Zusage gilt nicht mehr. |
+
+## Eine Zusage von Hand eintragen
+
+Nutze das für eine Zusage aus einem Anruf oder einem Meeting.
+
+1. Wähle in der Karte oder im Block **Promises** die Aktion **Record a promise**.
+2. Schreibe in **What was promised**, was zugesagt wurde.
+3. Optional: Setze **Due date**, **Owner** und den Contact in **Promised to**.
+4. Wähle **Record promise**.
+
+Der Kunde bekommt keine Nachricht.
+
+## Eine Zusage korrigieren
+
+Aloy kann sich irren, und Pläne ändern sich. Öffne das Menü rechts neben der Zusage.
+
+- **Edit**: Ändere die Worte, das Datum, den Owner oder den Contact.
+- **New date**: Wenn sich das alte Datum ändert, fragt Aloy, warum. **The customer knows the new
+  date** verschiebt die Zusage, und sie gilt nicht als verpasst. **The date was wrong** ist eine
+  Korrektur. Die Zusage behält ihr erstes Datum in ihrem Verlauf.
+- **Withdrawn**: Die Zusage gilt nicht mehr, zum Beispiel weil der Kunde sie nicht mehr braucht.
+- **Remove, not a promise**: Aloy entfernt sie und hält sie aus derselben Message nicht noch einmal
+  fest. Steht dieselbe Zusage in einem Anruf und in einer E-Mail, kommt sie auch aus der anderen
+  Quelle nicht zurück.
+
+Ein neuer Status und das Entfernen haben **Undo**. Wenn du dem Kunden in einer Antwort ein neues
+Datum nennst, zum Beispiel "It now comes Tuesday.", verschiebt Aloy das Datum für dich.
+
+## Eine Zusage ist gehalten, wenn der Kunde eine Antwort bekommt
+
+Die Arbeit kann erledigt sein, während der Kunde noch auf deine Antwort wartet. Darum hält das
+Schließen eines Issues keine Zusage. Nachdem du ein Issue geschlossen oder einen Task erledigt hast,
+der eine offene Zusage hat, fragt Aloy:
+
+- **Reply to Sarah**: Das Antwortfeld öffnet sich. Wenn du die Antwort sendest, ist die Zusage
+  **Kept**, und die Antwort ist der Nachweis. Das Issue bleibt geschlossen. Wenn der Kunde
+  antwortet, öffnet sich das Issue wieder.
+- **Already told them**: Die Zusage ist **Kept**, mit heute als Tag deiner Meldung.
+- **Later**: Nichts ändert sich. Die Zusage zeigt **Customer not told** und kommt in
+  [Donnas Nachricht](/de/docs/getting-started/daily-message/).
+
+Das Issue ist in jedem Fall geschlossen. Die Frage hält dich nie auf. Wenn ein Issue auf einem
+anderen Weg geschlossen wird, zum Beispiel aus Slack, fragt Aloy in diesem
+Moment nicht: Die Zusage kommt in Donnas Nachricht.
+
+{/* screenshot needed: the dialog after closing an Issue with one open promise, with Later, Already told them and Reply to Sarah */}
+
+## In Donnas Nachricht antworten
+
+Donna schreibt dir, was auf deine Antwort wartet, einmal am Tag oder zu den Zeiten, die du wählst. Lies
+[In Donnas Nachrichten beantworten, was auf dich wartet](/de/docs/getting-started/daily-message/), um sie zu
+öffnen, zu antworten und einen Eintrag auszublenden.
+
+Eine Zusage steht in der Nachricht, wenn ihr Datum vorbei ist oder wenn die Arbeit erledigt ist und
+der Kunde noch keine Antwort bekommen hat. Sie kommt jeden Tag wieder, bis du antwortest. Solange der Owner
+einer Zusage Unavailable ist, bekommt auch seine Vertretung die Frage.
+
+Wenn das Datum vorbei ist, markiere eine Antwort:
+
+- **Kept**: Der Kunde hat eine Antwort bekommen.
+- **New date**: Setze das neue Datum und sage, ob der Kunde es kennt.
+- **Missed**: Die Zusage wurde nicht gehalten.
+- **Withdrawn**: Die Zusage gilt nicht mehr.
+
+Wenn die Arbeit erledigt ist, markiere **Already told them**, oder wähle **Reply to Sarah**, um das
+Antwortfeld zu öffnen.
+
+{/* screenshot needed: the session page of the daily message: one promise past its date with a marked answer, one that is answered, and the button Apply 1 answer */}
+
+Aloy fragt zuerst. Ein Datum, das vorbei ist, ist keine verpasste
+Zusage, und ein überfälliger Task auch nicht. Wenn ein Teammate geht, wandern seine offenen Zusagen
+mit seiner anderen Arbeit mit.
+
+## Eine verpasste Zusage und Risk
+
+Eine verpasste Zusage zählt, wenn ein Teammate sie bestätigt oder wenn der Kunde sagt, dass sie nicht
+gehalten wurde. Im zweiten Fall setzt Aloy die Zusage auf **Missed**, mit der Message des Kunden als Grund.
+
+Wenn dein Workspace die Karte **Warnings** hat, zeigen der Account und der Contact dann die Warnung
+**Missed promise** mit den Worten der Zusage. Sie ergibt ein Risk von mindestens 20. Wenn der Kunde auch
+eine schlechte Erfahrung mit euch hatte, erhöht jede verpasste Zusage deren Stufe um 5, höchstens um 10. Um
+das zu ändern, ändere die Zusage: **Open again** in ihrem Menü nimmt das Verpassen zurück, und Risk wird
+neu berechnet.
+
+## Die Timeline
+
+Der Tab **Timeline** des Accounts zeigt, wann eine Zusage festgehalten, geändert, gehalten, verpasst
+oder zurückgezogen wurde und wann ihr Datum vorbei war. Wähle den Filter **Promises**, um nur diese
+Einträge zu sehen.

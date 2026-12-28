@@ -1,0 +1,75 @@
+---
+title: Check records that Aloy could not match
+description: Decide which account or contact a Slack workspace, Slack person or email sender belongs to when Aloy is not sure.
+releaseFlag: atlas_identity
+---
+
+When a Slack workspace, a Slack person or an email sender is new, Aloy looks for the account or
+contact it belongs to. When Aloy is not sure, the record waits for a teammate. Support continues
+while a record waits: you can read and answer every message.
+
+Aloy never links two records only because their names are the same.
+
+## Open the records
+
+1. Open **Settings** → **Connections** → **Records to check**. Every teammate can open it. The
+   list shows each Connection with its state, the number under **To check** and the number of
+   records.
+2. Select the Connection with a number under **To check**. Its page opens on the tab **Records to
+   check**.
+
+A Connection page has more tabs, for example **Overview**. The card
+**Records to check** has these tabs:
+
+- **Waiting**: all records that wait for a decision.
+- **Suggested**: the waiting records for which Aloy has a suggestion.
+- **Duplicates**: two accounts or two contacts that may be the same.
+- **Left out**: records a teammate left out.
+- **Rejected**: links that a teammate rejected as wrong.
+- **Linked**: records with an account or a contact.
+
+An Admin also gets one line in Donna's message for each tool that has records to check: the number, and
+a link to the list. It comes again only when there are more of them.
+
+A record with several suggestions is one entry in the list. In a long list, select **Show more**.
+
+## Why a record waits
+
+Each record shows its reason. These are the most common:
+
+- Nothing in the record names an account or a contact.
+- Several accounts have the same domain.
+- Several people or companies use the same identifier, for example an email address.
+- The identifier belonged to somebody else before.
+- The name is the same as the name of an account or a contact. This is only a suggestion.
+
+## Decide about a record
+
+- **This is it**: link the record to the suggested account or contact.
+- **Not this one**: reject the suggestion. Aloy never suggests this link again. The record still waits
+  for the right account or contact.
+- **Link to an Account…** or **Link to a Contact…**: choose the right one yourself.
+- **Make a new Account** or **Make a new Contact**: nothing in Aloy fits yet.
+- **Leave out**: this record does not matter to you. To bring it back, select **Include again** in
+  the tab **Left out**.
+
+One decision can answer other records too. A message then tells you how many.
+
+When you link a Slack workspace to an account, its channels and people without an account get that
+account. Their open issues get it too.
+
+If you corrected an account or a contact, select **Look again** in the tab **Waiting**. Aloy then
+checks the waiting records once more.
+
+## Correct a link
+
+1. Open the tab **Linked** and find the record.
+2. Select **Unlink**. Aloy does not make this link again by itself.
+3. Find the record in the tab **Waiting** and link it to the right account or contact. If it is not
+   there, Aloy found another match. Check it in the tab **Linked**.
+
+## Accounts or contacts that look the same
+
+In the tab **Duplicates**, select a name to open the account or contact. Select **Not the same** when
+the two are different. Aloy never merges them by itself. If they are the same, merge them. See
+[Keep accounts and contacts correct](/en/docs/getting-started/account-family-and-merge/).

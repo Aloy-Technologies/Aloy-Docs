@@ -1,0 +1,96 @@
+---
+title: Set SLA targets
+description: "Set how long a customer may wait for a reply or a solution, see the four SLAs of an issue, and get a warning in time."
+releaseFlag: atlas_slas
+---
+
+An SLA target says how long a customer may wait. Aloy measures four SLAs for each issue, in the
+**Business hours** of your workspace, and warns your team before a target is over.
+
+## The four SLAs
+
+| SLA | What it measures |
+|---|---|
+| **First response** | From the first message of the customer to your first reply |
+| **Next response** | From a later message of the customer to your next reply |
+| **Follow-up** | From your last reply to your next one, while the customer is silent |
+| **Resolution** | From the first message of the customer to your last reply before you close the issue |
+
+- Only a reply that a teammate sends to the customer counts. An automatic reply and an internal note
+  do not count.
+- **On hold** pauses all four: the issue waits for your engineers or another team. A question that nobody
+  answered yet belongs in **New**, where the first response counts. **On customer** pauses the first response, and ends the next response.
+  So a "Thanks!" needs no reply: move the issue to **On customer**, or close it.
+- When the customer writes again on an issue that you answered or closed, the issue goes back to
+  **On you**, and after a reply of yours the next response starts. This does not depend on your SLA
+  targets: see [Work with issues](/en/docs/getting-started/issues/).
+- When an issue opens again, the resolution goes on without the time that it was closed.
+
+## Set the targets of the workspace (Admin)
+
+Every teammate can read the targets. Only an Admin changes them.
+
+1. Open **Settings** → **Workspace** → **SLA targets**.
+2. Turn on the SLAs that you want to measure.
+3. Write a time in **Target**, for example `4h`, `30m` or `1h 30m`.
+4. Optional: write another time for **P0**, **P1**, **P2** or **P3**. An empty field uses **Target**.
+   An issue with no priority uses **Target** too.
+5. Select **Save changes**.
+
+New targets count for new issues. An open issue gets them when its priority or its account changes.
+Results of the past do not change.
+
+{/* screenshot needed: Settings, SLA targets, with the four SLAs and a shorter First response for P0 */}
+
+A new workspace starts with 4 hours for the first and the next response, 8 hours for the follow-up
+and 16 hours for the resolution. A workspace that you had before starts with the first response only,
+and each account keeps the target that it had.
+
+## Give an account its own targets (Admin)
+
+1. Open the account. **SLA targets** is at the right of the **Overview** tab.
+2. Select **Edit**.
+3. For each SLA, choose **Workspace** to use the target of the workspace, **Own** to set a time for
+   this account, or **Off** to measure nothing.
+4. Select **Save changes**.
+
+## Give a Segment its own targets (Admin)
+
+1. Open **Settings** → **Workspace** → **SLA targets**.
+2. Under **Exceptions for Segments**, select **Add exception**. Write the name of an Account Segment and
+   choose it.
+3. Set only the targets that are different.
+4. Put the exceptions in order with **Move up** and **Move down**.
+5. Select **Save changes**.
+
+For each SLA, the own target of the account comes first, then the first Segment in the list that matches
+the account, then the workspace. An open issue keeps its targets when its account joins or leaves a
+Segment.
+
+{/* screenshot needed: Settings, SLA targets, Exceptions for Segments with one Segment */}
+
+## See the SLAs of an issue
+
+A card in **New** shows the time that is left for the first response. In the other columns it shows
+the resolution. Open the issue to see all four under **Response**:
+
+| State | Meaning |
+|---|---|
+| Time left, or time over | The customer waits. The color changes when the target is near and when it is over |
+| **Paused** | The time does not count now, and shows how much is left |
+| **Met** or **Missed** | You replied in time, or too late |
+| **Ended without a reply** | No reply was needed, so it is neither met nor missed |
+| **Not started** | Nobody waits for this yet |
+| **Not measured yet** | The issue is older than the measurement |
+| **Off** | This SLA has no target |
+
+## Get a warning in time
+
+Aloy warns 1 hour before a target is over, and tells you again when it is over. An Admin can change
+the hour in **Warn before the target**. A warning never comes before half of a target is gone: for a
+target of 1 hour, it comes after 30 minutes.
+
+A warning goes to the confirmed triage channel of the team that has the issue, and to the assignee.
+If the team has no channel, it goes to the confirmed triage channels of the workspace. An Admin sets
+these channels in **Settings** → **Workspace** → **Internal alerts**. It has the number of the issue
+and a link, and never the words of the customer. The row **Warnings** in the issue shows where it went.

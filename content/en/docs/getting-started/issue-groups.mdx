@@ -1,0 +1,127 @@
+---
+title: Group issues and reply to every customer at once
+description: Put issues with one cause under one Issue Group, discuss the problem in one place, and send one bulk reply into each customer's own Slack or email thread.
+releaseFlag: atlas_conversations
+---
+
+When several customers report the same problem, put their issues into one **Issue Group**. The
+group is a parent issue: it has its own number, status, assignee, notes and internal threads. The
+issues of the customers are its **child issues**. Each child issue keeps its own customer, thread
+and status.
+
+From the group you send one **bulk reply** to all customers. Each customer gets it in their own
+thread and never sees the other customers. A teammate makes each group. Aloy only suggests
+similar issues; it never puts an issue into a group by itself.
+
+Every teammate can work with groups.
+
+## Find a group
+
+The Issues page shows the group in place of its child issues.
+
+- **Board:** a group looks like a pile of cards with a blue head, **Issue Group**. **+3** means that it has three child issues. The
+  card also shows how many accounts it has, how many child issues are open, and the time left for
+  the customer who must get a first reply next.
+- **List:** a group is one row with the same number.
+
+If you search or filter for one of its customers, the group shows too.
+
+Select a group to open it. The page has the same layout as any other issue. To open a child issue,
+select it under **Child Issues** in the panel on the right. In a child issue, **Parent Issue** at
+the top of the panel takes you back to the group.
+
+## Make a group
+
+**From the Issues page:**
+
+1. Tick the issues with the same cause.
+2. In the bar at the bottom, select **Group**, then **New group from … Issues**.
+3. Give the group a name, choose its **Column** and create it.
+
+**From an issue:**
+
+1. Open the issue and find **Parent Issue** in the panel on the right.
+2. Select **New group from this Issue**, give the group a name and choose its **Column**.
+3. Under **Add similar Issues**, tick the issues with the same cause.
+4. Create the group.
+
+## Add, move and remove child issues
+
+An issue is in one group at a time, and a group cannot be in another group.
+
+- **Add:** open the group and select **Add child Issue** under **Child Issues**. Or tick issues on
+  the Issues page, select **Group** in the bar at the bottom, then **Add to a group**. Or, in an
+  issue, select **Add to group**.
+- **Move:** in the issue, select **Move to another group**, pick the group and select **Move
+  here**. If you add an issue that is already in another group, Aloy tells you first.
+- **Remove:** in the issue, select **Remove from group**. Or use the remove button in the list of
+  child issues. The issue stays as it is.
+
+Grouping never sends anything to a customer.
+
+## Work on the problem with your team
+
+A group works as every issue does. Assign it, set its priority, add tags, write internal notes and
+start internal threads. Customers never see these.
+
+## Send a bulk reply
+
+1. Open the group. In the reply box, **Reply to all customers** is selected.
+2. Write the reply and select **Review and send**. Nothing is sent yet.
+3. Check the list:
+   - **Gets the reply** lists each customer thread. Untick one to leave it out.
+   - **Does not get it** lists the others with the reason.
+   - **No customer thread** lists child issues without a conversation.
+   - Under the text you see the signature that goes out with the emails, when your workspace uses
+     one. A Slack thread gets no signature.
+4. Select **Send to** with the number of customer threads. To go back to the text, select **Not
+   yet**.
+
+The reply goes out in each customer's Slack or email thread, in your name. It also shows in each
+child issue that got it, with **Bulk reply from** and the number of the group. If the group changed
+while you looked at the list, Aloy sends nothing and shows you the new list first.
+
+:::caution[You cannot take a bulk reply back]
+After you select **Send to**, Aloy sends the reply. Read the text once more before you do.
+:::
+
+## Check the result
+
+The tab **Bulk replies** shows each reply with its result. Select **Delivery details** to see each
+customer:
+
+- **Sent**: the reply arrived in the thread.
+- **Failed**: the reply did not go out. Select **Retry** with the number of failed threads. Aloy
+  sends only to those, never again to a customer who has the reply.
+- **Not sent**: the thread could not get the reply. The row shows why.
+- **Result unknown**: Aloy does not know if the reply arrived, and never sends it again by itself.
+  Look in the thread, then select **It arrived** or **It did not arrive**. After **It did not
+  arrive** you can retry.
+
+In the same window, you can close the child issues that got the reply.
+
+## Close a group
+
+Close the group as you close any issue. If child issues are open, Aloy asks what to do:
+
+- **Close the group only** leaves the child issues open.
+- **Close all** closes the group and its open child issues.
+
+No customer gets a message. You can select **Undo** for a few seconds. If you drag the card of a
+group on the board, only the group moves.
+
+## Use suggestions
+
+Aloy compares the wording of issues and suggests a group when the wording is close. You see the
+suggestion in the issue as **Aloy suggests this group**, and in the group under **Similar Issues**.
+The suggestion in the issue names the accounts that are already in the group. A teammate decides on
+each suggestion.
+
+Aloy also compares an issue that a teammate creates by hand. It uses the title and the description.
+
+- **Add to group** (in the issue) or **Add** (in the group) accepts it. If the issue is in another
+  group, you see **Move here** instead.
+- **Not similar** removes the suggestion. Aloy does not suggest the same pair again.
+
+An admin can turn the suggestions on or off. Open **Settings** → **Workspace** → **General** and
+find the switch **Similar Issues**.

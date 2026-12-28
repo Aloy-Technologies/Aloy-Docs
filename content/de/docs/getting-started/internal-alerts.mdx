@@ -1,0 +1,150 @@
+---
+title: Interne Alerts einrichten
+description: "Lege die Slack-Kanäle für die Benachrichtigungen deines Teams fest: Issues ohne zuständige Person, Warnungen über Kunden und Notfälle. Bestätige Kanäle, setze Vertretungen und sieh, wer benachrichtigt wurde."
+releaseFlag: atlas_alerts
+---
+
+Interne Alerts legen fest, wohin die Benachrichtigungen für dein Team gehen. Es gibt drei Zwecke:
+
+- **Triage**: die Frage, wer ein Issue übernimmt, das niemandem gehört, und eine Benachrichtigung, wenn ein SLA
+  eines Issues fast oder ganz verpasst ist.
+- **Alerts**: jede ernste Warnung über einen Kunden.
+- **Emergencies**: ein Issue, das ein kritischer Vorfall sein kann und sofort einen Menschen braucht.
+
+Ein Ziel ist einer deiner verbundenen internen Slack-Kanäle. Aloy bietet nie einen Kanal an, den
+Personen außerhalb deiner Firma lesen können.
+
+Jeder Teammate kann die Seite lesen. Nur ein Admin ändert sie. Kanäle festzulegen ist optional: Die
+Warnungen bleiben in jedem Fall in Aloy, und nichts geht an einen Kanal, bevor ein Admin ihn bestätigt.
+Eine Benachrichtigung ändert nie den Assignee eines Issues oder den Owner eines Accounts.
+
+## Wie ein neues Issue eine zuständige Person bekommt
+
+Wenn ein neues Issue ein Team hat und niemandem gehört, fragt Aloy in Slack, wer es übernimmt. Du brauchst
+zwei Dinge:
+
+- **Ein Team.** Aloy gibt ein neues Issue dem Team, das passt. Gibt es nur ein Team, bekommt dieses Team jedes
+  neue Issue eines Kunden. Du legst ein Team in **People** an, in der Karte **Teams**. Lies
+  [Mit deinem Team auf People arbeiten](/de/docs/getting-started/people/).
+- **Einen bestätigten Team-Kanal für Triage.** Die Frage geht an die Kanäle, die mit dem Team verbunden sind.
+  Hat das Team keinen solchen Kanal, oder ist niemand aus dem Team verfügbar, bekommt sie jeder bestätigte
+  Team-Kanal.
+
+Der erste Teammate, der in der Nachricht **Claim** wählt, bekommt das Issue. Die Nachricht enthält die Nummer
+des Issues und einen Link zu Aloy, aber nicht die Worte des Kunden.
+
+Aloy schickt nicht für jedes neue Issue eine Nachricht. Bei einem Issue, das schon jemandem gehört oder kein
+Team hat, fragt Aloy niemanden. Solange kein Team-Kanal bestätigt ist, fragt Aloy niemanden in Slack, und die
+Seite sagt das.
+
+### Der eigene Kanal eines Teammates
+
+Ein Teammate kann zusätzlich einen **eigenen Kanal** für Triage haben. Er bekommt die Benachrichtigungen über
+die eigene Arbeit: ein SLA eines Issues, dem die Person zugewiesen ist, eine ernste Warnung über einen Account,
+dessen Owner sie ist, und eine Entscheidung über eine Verlängerung, die näher kommt. Ist die Person nicht
+verfügbar, bekommt es der eigene Kanal ihrer Vertretung. Die Frage, wer ein Issue übernimmt, geht nur an
+Team-Kanäle.
+
+{/* screenshot needed: Settings, Internal alerts, tab Channels with the cards Triage, Alerts and Emergencies */}
+
+## Ein Ziel hinzufügen und bestätigen (Admin)
+
+1. Öffne **Settings** → **Workspace** → **Internal alerts**. Der Tab **Channels** ist offen.
+2. Suche die Karte für den Zweck: **Triage**, **Alerts** oder **Emergencies**. Wähle in **Triage**
+   **Add team channel** oder **Add own channel** für den Kanal eines Teammates. Wähle in den anderen
+   Karten **Add channel**.
+3. Wähle im Bereich **Add destination** einen Kanal (und für einen eigenen Kanal den Teammate) und
+   wähle dann **Add destination**.
+4. Wähle **Confirm** in der Zeile des Kanals.
+5. Lies den Dialog und wähle **Confirm destination**.
+
+Jede Zeile zeigt ihren Zustand: **Confirmed**, **Waits for confirmation**, **Problem** oder **Ended**.
+Einen Kanal hinzuzufügen postet nichts. Ein Ziel bekommt nichts, bis du es bestätigst. Der Bereich
+zeigt nur deine verbundenen internen Kanäle. Gibt es noch keinen, verbinde zuerst Slack und setze einen
+Kanal in **Settings** → **Connections** → **Channels** auf Internal oder Triage.
+
+Ein Zweck kann mehrere Kanäle haben, und ein Kanal kann mehrere Zwecke haben.
+
+Bei **Alerts** und **Emergencies** stellt der Dialog eine weitere Frage: Dürfen die Personen in diesem
+Kanal sehen, wie viele Accounts ein Incident betrifft? Dabei geht es um Probleme mit deinen Connections. Aloy
+schickt dazu noch keine Benachrichtigung, du kannst die Einstellung also aus lassen.
+
+## Ein Ziel beenden (Admin)
+
+1. Öffne das Menü **···** des Kanals und wähle **End**.
+2. Lies die Warnung, falls es eine gibt, und wähle **End destination**.
+
+Für diesen Zweck geht nichts mehr an den Kanal. Seine bisherigen Zustellungen bleiben im Verlauf, und
+der Kanal selbst ändert sich nicht. Um ihn wieder zu nutzen, füge ihn hinzu und bestätige ihn neu.
+
+## Vertretungen setzen (Admin)
+
+Vertretungen zählen für eigene Kanäle. Ist der ausgewählte Teammate nicht verfügbar, geht die
+Benachrichtigung für seinen eigenen Kanal an seine Vertretung. Das ist nur ein Schritt: Eine Vertretung
+gibt sie nicht weiter. Aloy prüft beim Senden, ob die Person sie noch bekommen kann. Team-Kanäle
+brauchen keine Vertretung.
+
+1. Öffne den Tab **Backups**.
+2. Wähle in der Karte **Teammates** für jeden Teammate eine Vertretung.
+
+Die Karte **Issues with no owner** hat den **Teammate for Issues with no owner**. Der Tab **Who gets it** zeigt
+diese Person bei einem Issue ohne Assignee und ohne Account-Owner. Aloy schickt ihr zu so einem Issue noch
+nichts.
+
+Kann niemand eine Benachrichtigung bekommen, geht nichts an einen Kanal, und der Grund erscheint in
+Aloy. Der Tab warnt dich, wenn ein Teammate keine Vertretung hat oder zwei Teammates sich gegenseitig
+vertreten.
+
+## Der Tab Severity
+
+Im Tab **Severity** geht es um Probleme mit deinen Connections, zum Beispiel **Access lost** oder
+**Sync fails**. Aloy schickt zu diesen Problemen noch keine Benachrichtigung. Du kannst jede Zeile auf
+**Default** lassen.
+
+## Was bei einem Notfall passiert
+
+- Ein Issue kann ein Notfall sein, wenn die Worte des Kunden sagen, dass etwas Kritisches möglich ist. Das
+  Issue trägt dann die Markierung **May be critical**.
+- Die Benachrichtigung geht an jeden bestätigten Notfall-Kanal.
+- Aloy versucht einen fehlgeschlagenen Kanal selbst noch einmal, nur diesen Kanal. Ein Kanal, der die
+  Benachrichtigung bekam, bekommt keine zweite.
+- Wenn Slack keine Antwort gibt, kann Aloy nicht wissen, ob die Benachrichtigung ankam. Aloy sendet
+  sie nicht noch einmal, damit kein Kanal dieselbe Benachrichtigung zweimal bekommt. Die Zustellung
+  steht in Aloy als fehlgeschlagen.
+- Die Admins bekommen sofort eine E-Mail, wenn kein Notfall-Kanal funktioniert. Sie bekommen auch eine, wenn
+  30 Minuten lang niemand das Issue übernimmt, dem Kunden antwortet oder eine Priorität wählt.
+- Wenn der E-Mail-Anbieter keine Antwort gibt, sendet Aloy dieselbe E-Mail noch einmal. Wenn sich
+  inzwischen die Adresse oder der Grund geändert hat oder mehr als 12 Stunden vergangen
+  sind, sendet Aloy keine zweite E-Mail, weil die erste im Postfach sein kann. Die Zustellung steht
+  dann in Aloy als fehlgeschlagen.
+- Eine Nachricht im Slack-Kanal ist keine Antwort. Übernimm das Issue in Aloy.
+
+Ein Alert mit fehlgeschlagenen Kanälen sendet keine E-Mail. Aloy versucht es noch einige Male, danach
+bleibt der Fehler sichtbar. Nach einem Versuch ohne Antwort von Slack kann einem Kanal die
+Benachrichtigung eines Alerts fehlen. Die Warnung in Aloy bleibt.
+
+## Den Zustellungsverlauf lesen
+
+Aloy hält fest, wer ausgewählt wurde, wer die Benachrichtigung bekam und jeden Versuch.
+
+- **Ein Issue.** Öffne das Issue. In den Details zeigt die Zeile **Triage**, wo Aloy gefragt hat, wer es
+  übernimmt, und die Zeile **Warnings** zeigt die Benachrichtigungen über seine SLAs.
+- **Eine Warnung über einen Kunden.** Öffne den Account. Jede Warnung in der Karte **Warnings** zeigt, wer
+  benachrichtigt wurde.
+- **Die Kanäle.** Der Tab **Channels** zeigt die letzte Zustellung jedes Kanals. Die Karte
+  **History** listet die früheren Versionen des Setups, auch früher gewählte Setups, und beendete
+  Kanäle.
+
+## Prüfen, wer eine Benachrichtigung bekommt
+
+Der Tab **Who gets it** zeigt, welchen Teammate und welche Kanäle dein Setup jetzt für ein Issue auswählt. Er
+schickt nichts.
+
+1. Öffne den Tab **Who gets it** und wähle **Choose an Issue**.
+2. Suche ein Issue und wähle es.
+3. Lies, welcher Teammate und welche Kanäle ausgewählt sind, und warum.
+
+Die Frage, wer ein Issue übernimmt, geht zuerst an die Kanäle seines Teams, wie oben beschrieben.
+
+Die Prüfung sendet und speichert nichts. Aloy prüft Mitgliedschaft, Availability und Ziele bei jeder
+Zustellung erneut.

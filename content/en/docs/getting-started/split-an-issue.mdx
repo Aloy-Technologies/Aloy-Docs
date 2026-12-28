@@ -1,0 +1,82 @@
+---
+title: Split an issue and sort messages
+description: Give a second problem its own issue, undo a split, and decide where a message belongs when Aloy cannot tell.
+releaseFlag: atlas_conversations
+---
+
+Sometimes a customer reports a second problem in the same thread. Give it its own issue, so each
+problem has its own owner, priority and status. The customer sees no change: both issues use the
+same Slack or email thread, and the split sends nothing.
+
+## Split an issue
+
+1. Open the issue and point to the customer message with the second problem.
+2. Open the message's **···** menu and select **Split into a new Issue…**.
+3. Tick every message that belongs to the new issue, then select **Preview the split**.
+4. Fill in **Title** and choose an **Owner** and a **Priority**.
+5. Under **Keep on … too**, tick a message that reports both problems. It then counts for both
+   issues.
+6. Check what moves and what stays. Internal notes stay on the old issue.
+7. Select **Split into a new Issue**.
+
+Both issues show that they share a thread. The response times of the new issue start at its first
+customer message.
+
+## Undo a split
+
+1. Open the new issue.
+2. Select **Undo split**, then confirm with **Undo split**.
+
+The messages go back to the old issue, and the new issue is removed.
+
+You can no longer undo a split when the new issue has a reply or a note, when its status changed,
+or when one of the two issues was archived.
+
+## New messages in a thread with several issues
+
+After a split, the next message of the customer shows in each open issue of the thread. It is
+marked **Also in #12** (the number of the other issue). When none of the issues is open, it shows
+in all of them. If the message is not about the issue you are in, open its **···** menu and select
+**Not about this Issue**. The message stays in the other issues.
+
+A reply that you type in Slack in such a thread shows in both issues too.
+
+## Reply in a thread with several issues
+
+When a thread has other open issues, the reply box shows **This reply answers**. The issue you are
+in is ticked. Tick the other issues that your reply also answers. At least one stays ticked.
+
+## Change the issues of one message
+
+Open the **···** menu of a customer message:
+
+- **Link to Issues…**: choose the issues the message is about, then select **Save**. The message
+  counts for the response times of those issues. Choose none when it needs no issue.
+- **Share as context with…**: show the message in another issue as background. It is marked
+  **Shared as context** and does not count for response times.
+
+## Sort messages that still wait
+
+A new customer message never waits for a person. When the thread has no issue, or only archived
+issues, the message opens a new issue. When the thread has one issue, the message joins it, also
+when the issue is closed. When you marked a conversation **No Issue needed** and the customer
+writes again, Aloy opens an issue.
+
+Conversations that were waiting before this change stay until you sort them. On the Issues page,
+the entry **Conversations to place** shows them with their number. The entry shows only while one
+waits. There is no separate page for them.
+
+1. Select **Conversations to place**. The panel **Messages to place** opens beside the issues.
+   Select a conversation.
+2. Tick the messages you want to sort.
+3. Choose what happens to them:
+   - **Create Issue from selected Messages**: makes a new issue.
+   - **Link to an existing Issue**: adds them to one or more issues of the conversation.
+   - **No Issue needed**: takes the whole conversation off the waiting list without an issue. This
+     works only when the conversation has no issue.
+
+These conversations are then in the tab **No Issue needed**. To sort one again, select **Put
+back on the waiting list**.
+
+A conversation can show **No Account yet**. You can still sort it and answer it. Nothing you do in
+this panel sends a message to the customer.

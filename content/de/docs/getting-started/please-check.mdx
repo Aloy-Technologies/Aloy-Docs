@@ -1,0 +1,54 @@
+---
+title: Antworten, wenn Aloy "Please check" fragt
+description: "Wenn Aloy nicht sicher ist, ob ein Kunde etwas Ernstes meint, fragt es dich. Antworte mit Yes, No oder Not sure in Donnas Nachricht oder am Account. Vor deiner Antwort zählt nichts."
+releaseFlag: atlas_warnings
+---
+
+Manchmal sind die Worte eines Kunden nicht klar. "Maybe we should look around at some point" kann ein
+echter Plan sein oder ein Witz. Aloy rät nicht. Es fragt eine Person, die den Kunden kennt:
+**Please check** (bitte prüfen).
+
+Eine Frage ist keine Warnung. Sie ändert keinen Score und benachrichtigt niemanden, bis jemand
+**Yes, real** antwortet.
+
+## Eine Frage beantworten
+
+1. Lies die Worte des Kunden, wer sie gesagt hat und wann. Aloy sagt in einem Satz, warum es fragt.
+2. Öffne die Message oder das Gespräch, wenn du mehr Zusammenhang brauchst.
+3. Wähle eine Antwort. In Donnas Nachricht ist sie damit nur markiert, und **Apply** unten speichert sie:
+
+| Antwort | Was passiert |
+|---|---|
+| **Yes, real** (Ja, echt) | Ab jetzt ist es eine normale Warnung. Sie zählt, und die richtige Person bekommt eine Benachrichtigung, wenn dein Workspace sie verwendet. |
+| **No** (Nein) | Die Frage endet und zählt nirgends. Die Worte und deine Antwort bleiben in der Karte. |
+| **Not sure** (Nicht sicher) | Die Frage bleibt am Account und verlässt Donnas Nachricht. |
+
+In Donnas Nachricht gibt es auch **Not now**. Damit blendest du die Frage nur für dich aus, zum Beispiel
+bis zu einem Tag, den du wählst.
+
+Jede Antwort hat ein **Undo**.
+
+## Wo Aloy dich fragt
+
+- **In Donnas Nachricht.** Der Owner des Accounts bekommt die Frage. Ohne Owner bekommt
+  sie der Co-owner und danach der Assignee des Issues. Solange diese Person Unavailable ist, bekommt ihre
+  Vertretung sie auch. Eine Nachricht hat höchstens drei Fragen, die ernsteste zuerst. Die anderen kommen
+  am nächsten Tag.
+- **Am Account und am Contact**, in der Karte **Warnings** im Tab **Overview**. Dort kann jeder Teammate
+  antworten.
+
+Eine Frage, die 7 Tage lang niemand beantwortet, verlässt Donnas Nachricht. Am Account bleibt sie.
+
+{/* screenshot needed: the session page of the daily message and one question "Please check" with its three answers */}
+
+## Warum Aloy fragt
+
+- Die Worte sind nicht klar genug.
+- Aloy weiß nicht, wer es gesagt hat, zum Beispiel bei einer unbekannten Person in einem Gespräch. Gib ihr
+  im Meeting einen Namen, dann prüft Aloy die Worte noch einmal.
+- Die Person hat es von jemand anderem gehört und ist nicht sicher.
+- Es geht um eine andere Firma der Gruppe, die Aloy nicht kennt.
+- Bei einigen Themen fragt Aloy immer, zum Beispiel wenn ein Kunde nur bleibt, weil ein Wechsel zu schwer
+  ist.
+
+Wenn ein Kollege vor dir geantwortet hat, sagt Aloy dir das und behält die erste Antwort.

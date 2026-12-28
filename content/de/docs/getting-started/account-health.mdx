@@ -1,0 +1,125 @@
+---
+title: Wie Aloy die Health eines Accounts berechnet
+description: "Die Health eines Accounts kommt aus seinen Personen und seinen Warnungen. Lies, wer zählt, was die Zahl begrenzt und was Aloy sagt, wenn es nicht genug weiß."
+releaseFlag: atlas_scores
+---
+
+Die Karte **Health** auf einem Account beantwortet eine Frage: Wie geht es diesem Kunden? Sie hat drei Zahlen von
+0 bis 100.
+
+- **Vibe**: wie gut eure Beziehungen zu seinen Personen sind.
+- **Risk**: wie ernst die aktiven Warnungen sind. Hoch ist schlecht.
+- **Health**: Vibe und Risk zusammen.
+
+Aloy berechnet sie. Niemand trägt sie ein, und der Kunde bekommt keine Nachricht.
+
+## Wo du es siehst
+
+Öffne einen Account. Die Karte **Health** steht oben im Tab **Overview**. Oben auf der Seite siehst du die Health in
+jedem Tab. Solange die Health unbekannt ist und es ein Risk gibt, steht dort das Risk.
+
+{/* screenshot needed: Account, tab Overview, card Health with the three numbers and the line of the last 90 days */}
+
+## Sieh, wie sie sich geändert hat
+
+Die Karte zeigt die Zahlen als Linien über die Zeit. Wähle **Health**, **Vibe** oder **Risk**, um die Linie dieser Zahl in
+den Farben ihrer Wörter zu sehen. Die beiden anderen bleiben als graue Linien. Den Zeitraum wählst du mit **30d**, **90d**
+oder **12M**.
+
+- Ein Zeichen über der Linie markiert einen Tag, an dem sich eine Zahl um 10 oder mehr geändert hat. Ein Warnzeichen ist
+  eine schlechte Nachricht, ein Haken eine gute.
+- Zeig auf einen Tag, um die drei Zahlen und den Grund zu lesen: die Worte, die eine Zahl geändert haben. Wähle den Tag, damit er offen bleibt, und schließ ihn mit **Esc**. Mit der Tastatur gehst du zum Diagramm und
+  nimmst die Pfeiltasten.
+- Wenn eine Warnung als falsch markiert oder ihre Quelle gelöscht wird, verschwindet ihr Text von der Linie. Die
+  Änderung der Zahl bleibt.
+- Wo Aloy die Zahl nicht kannte, hat die Linie eine Lücke.
+- Wenn sich im Zeitraum keine Zahl geändert hat, zeigt die Karte die Zahlen ohne Linie.
+
+## Sieh, warum
+
+Lass den Mauszeiger auf einer Zahl stehen, oder wähle die Zahl noch einmal, wenn ihre Linie schon zu sehen ist. Ein kleines
+Fenster sagt, warum die Zahl so ist. Dort findest du auch **Who gives the numbers**, **How it changed** und **How
+this works**.
+
+Die Wörter und Farben sind dieselben wie bei einem Contact. Lies
+[Was Vibe und Health bedeuten](/de/docs/getting-started/vibe/) und
+[Was Risk bedeutet](/de/docs/getting-started/risk/).
+
+## Wer zählt
+
+Jede Person des Accounts mit einer eigenen Zahl zählt, nach ihrer **Buying role**. Du setzt sie im Tab
+**Humans**, neben der [Relationship map](/de/docs/getting-started/relationship-map/):
+
+| Buying role | Zählt |
+|---|---|
+| **Decision maker**, **Executive sponsor** | 2-fach |
+| **Champion**, **Influencer**, **Technical owner** | 1,5-fach |
+| **User**, **Procurement**, keine Rolle | 1-fach |
+
+- Die Decision maker sind zusammen mindestens 30 % des Vibe und mindestens 50 % des Risk.
+- Wer noch nichts gesagt hat, zählt nicht. Aloy rät keine Zahl.
+- Ein gemeinsames Postfach, eine Person, die gegangen ist, ein Contact im Trash und eine Person einer anderen
+  Firma haben keinen Anteil.
+- Es zählt die Rolle von jetzt. Wenn du sie änderst, ändern sich die Zahlen sofort.
+
+**Who gives the numbers** zeigt jede Person mit ihrer Buying role und ihrer Zahl. Die Prozentzahl daneben sagt, wie
+stark diese Person zählt.
+
+## Wie das Risk entsteht
+
+Das Fenster des Risk zeigt es als kurze Rechnung. Lies sie von oben nach unten: Sie endet mit dem Risk. Zum Beispiel:
+
+| Zeile | |
+|---|---|
+| 3 people, by their Buying role | 14 |
+| **Never lower than the plain average of the 3 people** | **17** |
+
+Alle Beträge sind ganze Zahlen, die zusammenpassen. Eine Zeile, die nichts ändert, fehlt. Diese Zeilen sind möglich:
+
+- **Die Personen, nach ihrer Buying role.** Damit beginnt die Rechnung.
+- **Never lower than the plain average.** Der einfache Durchschnitt zählt jede Person einmal, egal welche Rolle sie hat.
+  Das Risk sinkt nicht darunter. So kann ein zufriedener Decision maker nicht verdecken, dass viele Personen unzufrieden sind. Das
+  gilt bis 40.
+- **Eine Warnung über den Account.** Wenn sie höher ist als die Rechnung der Personen, ist sie das Risk, und das Fenster
+  sagt, warum die Rechnung nicht zählt. Das ist eine ernste Warnung eines **Decision maker** oder von **Procurement**,
+  eine Zusage, die ihr verpasst habt, oder etwas, das ein Kollege berichtet.
+- **Concerns about an add-on.** Bedenken zu Add-ons erhöhen das Risk zusammen um 5.
+- **Never higher than 95**, bis jemand, der entscheiden kann, sagt, dass sie gehen.
+
+Wähle unter der Rechnung **How this works**, wenn du die Regeln hinter den Zeilen dieses Accounts lesen willst.
+
+### Wenn eine ernste Warnung nicht für den ganzen Account zählt
+
+Wenn eine Person ohne passende Buying role eine ernste Warnung gibt, zählt sie nur in ihrem eigenen Risk. Das Fenster
+nennt diese Person. Wenn sie entscheiden kann, setze ihre Buying role auf **Decision maker** oder **Procurement**.
+
+## Wie die Health entsteht
+
+Health braucht ein Vibe und ein Risk. Sie beginnt bei 100. Das Risk zieht seine eigene Zahl ab. Das Vibe zieht bis zur
+Hälfte vom Rest ab: nichts bei 100 und die Hälfte bei 0.
+
+Ein Risk von 20 zieht zum Beispiel 20 ab, und es bleiben 80. Ein Vibe von 70 zieht davon 12 ab, also ist die Health 68.
+Als Formel: (100 − Risk) × (0,5 + Vibe ÷ 200). Es ist nicht der Durchschnitt der Health der Personen.
+
+## Wenn Aloy nicht genug weiß
+
+- **No known concerns, limited data.** Es gibt keine aktive Warnung, und Aloy weiß zu wenig für eine Health. Das
+  Fenster der Health sagt, was fehlt. Das bedeutet nicht, dass alles gut ist.
+- **Eine aktive Warnung ist immer zu sehen**, auch wenn Vibe oder Health unbekannt sind.
+- **Wenn ein Decision maker geht** oder seine letzten Worte zu alt werden und die Zahl nur deshalb besser aussehen
+  würde, ist sie unbekannt. Sie kommt zurück, wenn diese Person oder ein anderer Decision maker
+  etwas Neues sagt.
+
+Unbekannt zeigt **–**. Aloy zeigt nie 0 für eine Zahl, die es nicht kennt.
+
+## Nur für Kunden
+
+Ein Lead und ein ehemaliger Kunde haben kein Risk und keine Health, und das Fenster der Zahl sagt, warum. Ihr Vibe bleibt.
+
+## In Segments und Listen verwenden
+
+Dort heißen sie **Vibe from words**, **Risk from warnings** und **Health from words and warnings**. Du kannst sie als
+Spalte oder Filter in **Accounts** hinzufügen und als Bedingung eines Segments verwenden. Eine unbekannte Zahl ist dort leer.
+
+Wähle **Ask Donna why** im Fenster des Risk, wenn du mehr wissen willst. Donna antwortet mit denselben Zahlen und denselben
+Gründen.

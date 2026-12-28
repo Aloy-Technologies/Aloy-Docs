@@ -1,0 +1,134 @@
+---
+title: Was Vibe und Health bedeuten
+description: "Vibe sagt, wie gut deine Beziehung zu einer Person ist, aus ihren eigenen Worten. Health verbindet Vibe und Risk. Lies, was sie bewegt und wie du etwas korrigierst."
+releaseFlag: atlas_scores
+---
+
+**Vibe** sagt, wie gut deine Beziehung zu einer Person ist, von 0 bis 100. Es kommt nur aus dem, was diese
+Person mit eigenen Worten über euch sagt. **Health** verbindet das Vibe und das
+[Risk](/de/docs/getting-started/risk/) dieser Person.
+
+Vibe ist keine Bewertung eines Teammates. Es sagt auch nicht, dass jemand kaufen will oder dass du öfter
+schreiben darfst.
+
+## Wo du es siehst
+
+Öffne einen Contact. Die Karte **Health** oben im Tab **Overview** zeigt Health, Vibe und Risk dieser Person und eine Linie,
+wie sie sich geändert haben. Was die Person gesagt hat, steht darunter in der Karte **Words behind the Vibe**. Auch ein Account hat ein Vibe und
+eine Health, aus allen seinen Personen: [Wie Aloy die Health eines Accounts berechnet](/de/docs/getting-started/account-health/).
+
+Lass den Mauszeiger auf einer Zahl stehen, um zu lesen, warum sie so ist. Wie du die Linie und die Zeichen darüber liest,
+steht auf der Seite zum Account.
+
+{/* screenshot needed: Contact, tab Overview, card Health with a Vibe of 88 and the card Words behind the Vibe */}
+
+## Was die Zahlen bedeuten
+
+| Vibe | Wort | Farbe |
+|---|---|---|
+| 0 bis 29 | **Weak** | Rot |
+| 30 bis 69 | **Neutral** | Gelb |
+| 70 bis 100 | **Strong** | Grün |
+
+| Health | Wort | Farbe |
+|---|---|---|
+| 0 bis 29 | **Poor** | Rot |
+| 30 bis 69 | **Mixed** | Gelb |
+| 70 bis 100 | **Healthy** | Grün |
+
+## Was das Vibe bewegt
+
+Das Vibe beginnt bei 50, wenn eine Person etwas sagt, das zählt. Dann bewegen ihre Worte es:
+
+| Was sie sagt | Punkte |
+|---|---|
+| **Warm words**, zum Beispiel „Schön, dich wiederzusehen!“ | +1 |
+| **Remembers something personal** | +3 |
+| **Likes the product** | +10 |
+| **Offers to help us** | +10 |
+| **Speaks openly with us** | +15 |
+| **Trusts us** oder **Trusts us again** | +25 |
+| **Frustrated** | −5 |
+| **Disappointed** | −15 |
+| **Very unhappy** | −15 |
+| **Lost trust in us** | Keine Punkte. Das Vibe bleibt bei 25 oder darunter. |
+
+- Freundliche Worte und etwas Persönliches geben zusammen höchstens 5, und nur zu einem Vibe, das es schon
+  gibt. Allein geben sie keine Zahl: Das Vibe bleibt unbekannt. Ein einfaches Hallo oder Danke zählt nicht.
+- Gute Worte über das Produkt geben höchstens 15, und Beschwerden nehmen höchstens 15 weg. So sieht man eine
+  neue Beschwerde auch nach vielen Komplimenten.
+- Ein Angebot, Offenheit, Vertrauen und Enttäuschung zählen je einmal. Wenn jemand es noch einmal sagt, ist
+  das Datum neu und die Punkte bleiben.
+- Nur eigene Worte zählen. Was andere über die Person sagen und was ein Teammate schreibt, bewegt kein Vibe.
+- Krankheit, Familie, Religion, Politik und der eigene Job zählen nie.
+- Schweigen ändert nichts. Keine Antwort ist kein schlechtes Zeichen.
+
+## Wenn jemand das Vertrauen in euch verloren hat
+
+Dann ist das Vibe höchstens 25, egal was die Person sonst sagt. Gute Worte, ein gutes Gespräch und Zeit
+beenden das nicht. Nur die Person selbst beendet es, wenn sie klar sagt, dass sie euch wieder vertraut. Dann
+endet auch die Warnung, und die Zählung beginnt wieder bei 50, mit dem neuen Vertrauen. Ältere gute Worte
+bleiben im Verlauf, und andere Beschwerden zählen weiter.
+
+- Wenn Aloy nicht sicher ist, dass sie euch wieder vertraut, bleibt die Grenze, und die Aussage sagt, warum.
+- Wenn du bei der Warnung **It is over** wählst, geht ihr Risk weg, und die Grenze des Vibe bleibt.
+- Wenn du bei einer Warnung, die ihre Worte beendet haben, **Undo** wählst, ist beides wieder da, bis die
+  Person es noch einmal sagt.
+
+Wenn sie eine andere Firma gemeint hat, wähle **This is wrong**. Die Grenze ist weg, und alle früheren Worte
+zählen wie vorher.
+
+## Ein altes Vibe
+
+Freundliche Worte zählen 90 Tage, Worte über das Produkt 180 Tage und Worte über die Beziehung 365 Tage. Die
+Tage beginnen, wenn die Person es gesagt hat, nicht wenn du es importiert hast.
+
+Aloy prüft diese Tage, wenn die Person etwas Neues über euch sagt. Schweigen bewegt also keine Zahl, und ein
+älteres Kompliment zählt bis dahin weiter.
+
+Wenn länger als alle diese Tage nichts Neues kommt, bleibt die Zahl mit ihrem Datum und zeigt das Wort
+**Old**. Freundliche Worte allein machen sie nicht neu.
+
+## Health
+
+Health braucht ein aktuelles Vibe und ein aktuelles Risk. Sie beginnt bei 100. Das Risk zieht seine eigene Zahl ab.
+Das Vibe zieht bis zur Hälfte vom Rest ab: nichts bei 100 und die Hälfte bei 0. Das Fenster der Zahl nennt beide
+Beträge:
+
+| Risk | Vibe | Health |
+|---|---|---|
+| 5 | 80 | 86 |
+| 20 | 70 | 68 |
+| 60 | 45 | 29 |
+| 85 | 88 | 14 |
+
+Auch wer euch mag, kann gehen. Deshalb gibt ein hohes Risk immer eine niedrige Health.
+
+Wenn Vibe oder Risk unbekannt oder alt ist, ist Health unbekannt und zeigt **–**. Die Zahl, die Aloy hat,
+steht trotzdem da. Aloy zeigt nie 0 oder 50 für eine Zahl, die es nicht kennt.
+
+## Nach einem Gespräch
+
+Wenn ein Teammate nach einem Gespräch gesagt hat, wie die Beziehung war, zeigt Aloy diese Antwort im Fenster des
+Vibe, mit Namen und Datum. Sie bewegt keine Zahl, denn es sind nicht die Worte der Person.
+
+## Etwas korrigieren
+
+In der Karte **Words behind the Vibe** zeigt jede Aussage ihre Worte, ihr Datum und ihre Punkte. Wähle **This is wrong**, wenn Aloy sie falsch
+verstanden hat, und sag, warum. Vibe und Health ändern sich sofort. Wenn die Aussage auch eine Warnung ist,
+ändert sich das Risk mit. **Undo** bringt sie zurück. Aloy behält die Korrektur in der Karte.
+
+Die Karte zeigt die 10 neuesten Aussagen, die zählen. Wähle **Show more** für die nächsten. Bei sehr vielen
+Aussagen listet sie die 50 wichtigsten, und die Zahl nutzt weiter alle.
+
+Wähle im Fenster einer Zahl **How it changed**, um jeden Schritt der Zahl mit seinem Grund zu sehen.
+
+## In Segments und Listen verwenden
+
+Dort heißen sie **Vibe from words** und **Health from words and warnings**.
+
+- **Segments**: Füge die Bedingung **Vibe from words** is **Weak** hinzu, um die Personen zu sehen, die
+  persönlichen Kontakt brauchen.
+- **Listen**: Füge sie in **Contacts** und in **Accounts** als Spalte oder Filter hinzu.
+
+Eine unbekannte oder alte Zahl ist dort leer.

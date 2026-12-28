@@ -1,0 +1,98 @@
+---
+title: SLA-Ziele festlegen
+description: "Lege fest, wie lange ein Kunde auf eine Antwort oder eine Lösung warten darf, sieh die vier SLAs eines Issues und bekomme rechtzeitig eine Warnung."
+releaseFlag: atlas_slas
+---
+
+Ein SLA-Ziel sagt, wie lange ein Kunde warten darf. Aloy misst vier SLAs für jedes Issue, in den
+**Business hours** deines Workspaces, und warnt dein Team, bevor ein Ziel abläuft.
+
+## Die vier SLAs
+
+| SLA | Was es misst |
+|---|---|
+| **First response** | Von der ersten Nachricht des Kunden bis zu deiner ersten Antwort |
+| **Next response** | Von einer späteren Nachricht des Kunden bis zu deiner nächsten Antwort |
+| **Follow-up** | Von deiner letzten Antwort bis zur nächsten, solange der Kunde nichts schreibt |
+| **Resolution** | Von der ersten Nachricht des Kunden bis zu deiner letzten Antwort, bevor du das Issue schließt |
+
+- Nur eine Antwort, die ein Teammate dem Kunden schickt, zählt. Eine automatische Antwort und eine
+  interne Notiz zählen nicht.
+- **On hold** hält alle vier an: Das Issue wartet auf eure Entwicklung oder ein anderes Team. Eine Frage,
+  die noch niemand beantwortet hat, gehört nach **New**, wo die First response zählt. **On customer** hält die First response an und beendet die Next
+  response. Ein „Danke!“ braucht also keine Antwort: Verschiebe das Issue nach **On customer** oder
+  schließe es.
+- Schreibt der Kunde wieder in einem Issue, das du beantwortet oder geschlossen hast, geht das Issue
+  zurück nach **On you**, und nach einer Antwort von dir beginnt die Next response. Das hängt nicht
+  von deinen SLA-Zielen ab: siehe [Mit Issues arbeiten](/de/docs/getting-started/issues/).
+- Öffnet sich ein Issue wieder, läuft die Resolution weiter, ohne die Zeit, in der es geschlossen war.
+
+## Die Ziele des Workspaces festlegen (Admin)
+
+Jeder Teammate kann die Ziele lesen. Nur ein Admin ändert sie.
+
+1. Öffne **Settings** → **Workspace** → **SLA targets**.
+2. Schalte die SLAs ein, die du messen willst.
+3. Schreibe eine Zeit in **Target**, zum Beispiel `4h`, `30m` oder `1h 30m`.
+4. Optional: Schreibe eine andere Zeit für **P0**, **P1**, **P2** oder **P3**. Ein leeres Feld nutzt
+   **Target**. Auch ein Issue ohne Priorität nutzt **Target**.
+5. Wähle **Save changes**.
+
+Neue Ziele gelten für neue Issues. Ein offenes Issue bekommt sie, wenn sich seine Priorität oder sein
+Account ändert. Frühere Ergebnisse ändern sich nicht.
+
+{/* screenshot needed: Settings, SLA targets, with the four SLAs and a shorter First response for P0 */}
+
+Ein neuer Workspace beginnt mit 4 Stunden für First response und Next response, 8 Stunden für
+Follow-up und 16 Stunden für Resolution. Ein Workspace, den es schon gab, beginnt nur mit der First
+response, und jeder Account behält sein bisheriges Ziel.
+
+## Einem Account eigene Ziele geben (Admin)
+
+1. Öffne den Account. **SLA targets** steht rechts im Tab **Overview**.
+2. Wähle **Edit**.
+3. Wähle für jedes SLA **Workspace** für das Ziel des Workspaces, **Own** für eine eigene Zeit dieses
+   Accounts oder **Off**, um nichts zu messen.
+4. Wähle **Save changes**.
+
+## Einem Segment eigene Ziele geben (Admin)
+
+1. Öffne **Settings** → **Workspace** → **SLA targets**.
+2. Wähle unter **Exceptions for Segments** die Aktion **Add exception**. Schreibe den Namen eines
+   Account-Segments und wähle es aus.
+3. Stelle nur die Ziele ein, die anders sind.
+4. Ordne die Ausnahmen mit **Move up** und **Move down**.
+5. Wähle **Save changes**.
+
+Für jedes SLA zählt zuerst das eigene Ziel des Accounts, dann das erste Segment der Liste, das zum Account
+passt, dann der Workspace. Ein offenes Issue behält seine Ziele, wenn sein Account in ein Segment kommt
+oder es verlässt.
+
+{/* screenshot needed: Settings, SLA targets, Exceptions for Segments with one Segment */}
+
+## Die SLAs eines Issues sehen
+
+Eine Karte in **New** zeigt die Zeit, die für die First response bleibt. In den anderen Spalten zeigt
+sie die Resolution. Öffne das Issue, um alle vier unter **Response** zu sehen:
+
+| Zustand | Bedeutung |
+|---|---|
+| Restzeit oder Zeit über dem Ziel | Der Kunde wartet. Die Farbe ändert sich, wenn das Ziel nah ist und wenn es abgelaufen ist |
+| **Paused** | Die Zeit zählt gerade nicht. Du siehst, wie viel noch bleibt |
+| **Met** oder **Missed** | Du hast rechtzeitig oder zu spät geantwortet |
+| **Ended without a reply** | Es war keine Antwort nötig. Das Ziel ist weder eingehalten noch verpasst |
+| **Not started** | Darauf wartet noch niemand |
+| **Not measured yet** | Das Issue ist älter als die Messung |
+| **Off** | Dieses SLA hat kein Ziel |
+
+## Rechtzeitig eine Warnung bekommen
+
+Aloy warnt 1 Stunde, bevor ein Ziel abläuft, und meldet sich noch einmal, wenn es abgelaufen ist. Ein
+Admin kann die Stunde unter **Warn before the target** ändern. Eine Warnung kommt nie, bevor die
+Hälfte eines Ziels vorbei ist: Bei einem Ziel von 1 Stunde kommt sie nach 30 Minuten.
+
+Eine Warnung geht an den bestätigten Triage-Kanal des Teams, das das Issue hat, und an die
+zugewiesene Person. Hat das Team keinen Kanal, geht sie an die bestätigten Triage-Kanäle des
+Workspaces. Ein Admin legt diese Kanäle unter **Settings** → **Workspace** → **Internal alerts** fest.
+Sie enthält die Nummer des Issues und einen Link, aber nie den Text des Kunden. Die Zeile
+**Warnings** im Issue zeigt, wohin sie ging.

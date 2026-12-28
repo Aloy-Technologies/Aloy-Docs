@@ -1,0 +1,106 @@
+---
+title: Deine Custom Properties steuern
+description: Lege fest, wer eine Property ändern kann, sieh den Verlauf eines Werts, gib ihr eine Bedeutung und archiviere sie sicher.
+releaseFlag: atlas_properties
+---
+
+Custom Properties halten fest, was dir bei einem Account, einem Contact oder einem Issue wichtig ist.
+Du siehst, wer einen Wert geändert hat, begrenzt, wer ihn ändern kann, und prüfst vor dem Archivieren,
+was eine Property nutzt.
+
+## Den Verlauf eines Werts sehen
+
+1. Öffne einen Account oder Contact.
+2. Zeige an der Seite auf eine Property und wähle den Button **History**.
+
+Jeder Eintrag zeigt den Wert, die Zeit und wer oder was ihn gesetzt hat. Wähle **Show earlier** für
+ältere Werte.
+
+## Sehen, woher ein Wert kommt
+
+Hinter einem Wert, den kein Teammate gesetzt hat, steht ein kleines Icon. Bleib mit dem Mauszeiger darauf,
+oder wähle es.
+
+| Icon | Bedeutung |
+|---|---|
+| Das Logo eines Tools | Der Wert kommt aus dieser Connection. Die Karte sagt, wann Aloy ihn dort zuletzt gesehen hat. |
+| Sterne | Aloy hat den Wert gesetzt oder berechnet. Die Karte sagt, warum. |
+| Schloss | Nur ein Workspace Admin kann den Wert ändern. |
+
+**Two different values** bleibt unter der Property sichtbar: Das Tool und dein Team haben denselben Wert
+geändert. Wähle **Review** und entscheide dich für einen.
+
+{/* screenshot needed: Account, properties on the side */}
+
+## Festlegen, wer eine Property ändern kann
+
+Du brauchst die Admin-Rolle.
+
+1. Öffne **Settings** → **Workspace** → **Custom properties**.
+2. Öffne das Menü **···** der Property und wähle **Edit**.
+3. Wähle unter **Who can change** die Option **Every Teammate** oder **Workspace Admins only**.
+4. Wähle **Save changes**.
+
+Teammates sehen eine Property auch dann, wenn nur Admins sie ändern können.
+
+**Come from** im selben Panel zeigt, woher die Werte kommen, zum Beispiel **Entered by hand** oder
+**Calculated by Aloy**. **Description** sagt deinem Team, was die Property bedeutet, und steht
+unter ihrem Namen in **Custom properties**; eine Rolle erscheint als Badge neben dem Namen.
+**Instructions for Donna** sagen, wie der Wert zu lesen oder zu füllen ist. Dein Team sieht sie
+nicht, und Donna nutzt sie noch nicht.
+
+## Eine eigene Property in einer Tabelle finden und bearbeiten
+
+Eine eigene Property ist eine Spalte in der Tabelle ihres Record-Typs: Accounts, Contacts oder
+Issues. Eine neue eigene Property erscheint erst in einer View, wenn du ihre Spalte einschaltest.
+
+1. Öffne die Tabelle, zum Beispiel **Accounts**.
+2. Wähle das Werkzeug **Properties** rechts neben den View-Tabs. **Custom properties** stehen oben
+   in der Liste.
+3. Hake eine Property an, um ihre Spalte zu zeigen.
+4. Als Admin wählst du den Stift neben der Property, um sie zu bearbeiten. Du kannst auch das Menü
+   ihrer Spalte öffnen und **Edit property** wählen.
+
+Das Panel ist dasselbe wie unter **Settings** → **Workspace** → **Custom properties**.
+
+## Einer Property eine Bedeutung geben
+
+Eine Property role sagt, was eine Property bedeutet, zum Beispiel **Renewal date**, **Plan** oder
+**Recurring revenue**. Rollen gibt es für Properties von Accounts. Jede Rolle ist optional, und noch
+kein Score nutzt eine Rolle.
+
+1. Öffne **Settings** → **Workspace** → **Property roles** und wähle eine Rolle.
+2. Wähle die Property.
+3. Prüfe die Abdeckung unter **Coverage**: Sie zeigt, wie viele Accounts einen Wert haben.
+4. Wähle **Assign role**.
+
+Um später eine andere Property zu nutzen, wähle sie und dann **Change Property**. Um die Rolle zu
+beenden, wähle **Remove role**. Die Property behält ihre Werte.
+
+## Eine Option entfernen, die genutzt wird
+
+Du brauchst die Admin-Rolle. Das gilt für eine Property mit einer Liste von Optionen.
+
+1. Öffne **Settings** → **Workspace** → **Custom properties**.
+2. Öffne das Menü **···** der Property und wähle **Edit**.
+3. Wähle unter **Options** das **×** neben der Option.
+4. Wähle **Save changes**. Wenn nichts die Option nutzt, ist sie weg.
+5. Wenn etwas die Option nutzt, zeigt Aloy, was sie nutzt: Werte in Einträgen, gespeicherte
+   Ansichten, Segmente, Automations oder Zuordnungen von Connections. Noch ist nichts gespeichert.
+6. Lies, was jeweils passiert, und wähle **Remove option and save**. Um die Option zu behalten, wähle
+   **Cancel**.
+
+Aloy schreibt nichts um. Einträge behalten die Option als Wert, aber niemand kann sie neu wählen.
+Gespeicherte Ansichten, Segmente und Automations behalten ihre Einstellungen. Wenn du das nicht
+willst, ändere die Werte und die Einstellungen, bevor du die Option entfernst.
+
+## Eine Property sicher archivieren
+
+1. Öffne in **Custom properties** das Menü **···** der Property und wähle **Archive**.
+2. Lies, was die Property nutzt, zum Beispiel gespeicherte Ansichten, Segmente oder Automations, und
+   was jeweils passiert.
+3. Wenn die Property eine Rolle hat, entferne zuerst die Rolle.
+4. Bestätige das Archivieren.
+
+Aloy behält die Werte. Um die Property zurückzuholen, finde sie unter **Archived properties** und
+wähle **Restore**.

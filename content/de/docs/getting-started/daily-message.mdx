@@ -1,0 +1,224 @@
+---
+title: In Donnas Nachrichten beantworten, was auf dich wartet
+description: "Aloy fragt dich nur, was es nicht allein entscheiden kann. Donna bringt dir diese Fragen in ihren Nachrichten. Lies, was darin steht, wie du antwortest und wie du ausblendest oder ausschaltest, was du nicht brauchst."
+releaseFlag: atlas_commitments
+---
+
+Aloy erledigt die Routine und fragt eine Person nur, wenn es nicht sicher ist, zum Beispiel ob ein Kunde eine
+Antwort bekommen hat. **Donna** bringt dir diese Fragen in ihren Nachrichten. Du musst sie nicht auf
+jeder Seite suchen.
+
+Eine Frage bleibt auch an ihrem Ort, zum Beispiel am Gespräch oder am Account. Antworte an einer der beiden
+Stellen: Damit endet sie an beiden.
+
+## Die Nachricht öffnen
+
+Die Nachricht ist eine Zeile oben im Panel **Donna**, zum Beispiel "Donna · 08:00" mit "Good morning. 12 things need
+you." (12 Dinge brauchen dich.) Wähle sie aus, um sie als Session zu öffnen. Die Einträge stehen nach Kunden geordnet, und die Fragen zu einem
+Gespräch stehen zusammen unter seinem Namen. Wenn dich nichts braucht, bekommst du keine Nachricht.
+
+Die Zahl ist alles, was dich noch braucht, auch die Neuigkeiten. Sie wird mit jedem Eintrag kleiner, den du
+beantwortest oder ausblendest. Nach dem letzten des Tages sagt die Nachricht "All done for today." (Für heute ist alles erledigt.)
+
+Die ernstesten Einträge stehen zuerst. Eine lange Nachricht beginnt mit 8 davon. Wähle **Show all** (Alle zeigen), um die
+anderen zu sehen.
+
+{/* screenshot needed: the session page of the daily message with entries of two customers, one marked answer, one entry with the check mark, Show all and the bar with Apply 1 answer */}
+
+## Was darin stehen kann
+
+Du siehst einen Eintrag nur, wenn dein Workspace die Funktion verwendet und wenn die Frage für dich ist.
+
+| Eintrag | Wer ihn bekommt | Was du tust |
+|---|---|---|
+| **May be critical** (Kann kritisch sein): Niemand hat eine Priorität für ein Issue gewählt, das ein kritischer Vorfall sein kann | Der Assignee, sonst der Owner des Accounts, sonst jedes Mitglied des Teams des Issues | Die Priorität wählen |
+| Eine ernste Warnung, die du noch nicht gesehen hast | Der Owner des Accounts. Bei einer nicht gehaltenen Zusage der Teammate, der sie gemacht hat | **I have seen it** |
+| **Please check** (Bitte prüfen): Aloy ist nicht sicher, was ein Kunde meint | Der Owner des Accounts | **Yes, real**, **No** oder **Not sure** |
+| Eine Zusage, deren Datum vorbei ist oder von der der Kunde nichts gehört hat | Der Owner der Zusage | Sagen, was passiert ist, oder **Reply to Sarah** |
+| **No owner** (kein Owner): eine Zusage, für die niemand zuständig ist, weil ihr Owner gegangen ist und niemand die Arbeit übernommen hat | Die Admins | **I'll take it**, oder **Give it to a Teammate**. Die erste Antwort gilt für alle |
+| **Question about the call** (Frage zum Gespräch), zum Beispiel wer eine unbekannte Person ist | Der Teammate, der das Gespräch hinzugefügt hat, dann der Owner des Accounts, dann der Co-owner | Dieselben Antworten wie am Gespräch |
+| **Which account?** (Welcher Account?): Donna kennt den Account einer Nachricht oder eines Gesprächs nicht, das du ihr gegeben hast | Der Teammate, der es ihr gegeben hat | Den Account wählen |
+| **Donna needs your yes** (Donna braucht dein Ja): Sie schlägt eine Warnung oder eine Zusage vor, und ein Admin hat **Ask first** gewählt | Der Teammate, der ihr die Nachricht oder das Gespräch gegeben hat | Annehmen, oder **Dismiss** |
+| Ein fälliger Check-in | Der Owner des Accounts | Planen, oder sagen, dass er war |
+| **Access request** (Zugriffsanfrage): Jemand aus deiner Organization bittet um Zugriff auf diesen Workspace | Die Admins des Workspace, und der Owner und die Admins der Organization, die in diesem Workspace sind | **Approve** mit einer Rolle, oder **Decline** |
+| **Announcement to approve** (Ankündigung zur Freigabe): Ein Roadmap-Eintrag ist fertig, und seine Ankündigung ist bereit | Der Teammate, der sie freigeben kann | **Read and send**, oder **Don't announce** |
+| **Memory to approve** (Memory zur Freigabe): ein Text, den Donna nach einem Ja behält | Der Teammate, von dem die Anfrage kam. Bei einem Memory für den ganzen Workspace die Admins | **Approve** oder **Reject**. **Change it first** öffnet die Karte |
+
+Hat ein Account keinen Owner, bekommt der Co-owner den Eintrag.
+
+Einige Einträge sind Neuigkeiten. Sie fragen nichts. Wähle **Got it** (Verstanden), wenn du einen gelesen hast: Dann ist
+er für dich erledigt, und sonst ändert sich nichts. **Records to check**, nur für Admins, sagt, wie viele Einträge
+eines verbundenen Tools keinen sicheren Account haben. Er kommt nur wieder, wenn es mehr geworden sind.
+
+## In der Nachricht antworten
+
+1. Wähle eine Antwort. Damit ist sie nur markiert. Wähle sie noch einmal, um die Markierung zu entfernen, oder
+   wähle eine andere Antwort.
+2. Braucht Aloy mehr, zum Beispiel ein neues Datum, fülle die Felder aus, die sich öffnen.
+3. Solange eine Antwort markiert ist, steht unten eine Leiste mit **Apply 3 answers** (3 Antworten anwenden). Wähle
+   sie aus. Erst jetzt sind die Antworten gespeichert.
+
+Ein Link mit einem Pfeil, zum Beispiel **Reply to Sarah**, öffnet sich sofort und markiert nichts.
+
+Kann eine Antwort nicht gespeichert werden, sind die anderen gespeichert, und diese bleibt mit dem Grund
+markiert. Hat ein Kollege vor dir geantwortet, bleibt seine Antwort, und die Nachricht zeigt sie. Deine
+Markierungen bleiben in diesem Browser, bis der Tag endet. Ein Text, den du getippt hast, oder eine Person, die du
+gesucht hast, ist weg, wenn du die Seite neu lädst.
+
+Ein beantworteter Eintrag bleibt für den Rest des Tages an seiner Stelle, mit einem Häkchen und ruhigem Text. Er
+sieht bei jeder Antwort gleich aus, auch wenn jemand an seinem Ort geantwortet hat. Die meisten Antworten haben dort
+ein **Undo**. Wer eine Person im Gespräch ist und zu welchem Account eine Nachricht gehört, änderst du am Gespräch oder an der
+Nachricht. Die Antwort auf eine Zugriffsanfrage, ein Memory oder eine Zusage ohne Owner hat kein **Undo**. Der Eintrag sagt es, bevor du
+**Apply** wählst.
+
+Eine Ankündigung geht nie aus der Nachricht hinaus. **Read and send** öffnet sie auf der Roadmap, und dort sendest du
+sie. Ein Memory aus deiner eigenen Session kommt am nächsten Tag in die Nachricht, wenn du seine Karte nicht
+beantwortet hast.
+
+## Wann Donna schreibt
+
+Donna schreibt jeden Tag um 08:00 Uhr, in deiner Personal timezone. Öffnest du Aloy später, bekommst du die Nachricht
+dann. Darin steht nur, was dich jetzt braucht. Ein Admin kann für den Workspace andere Zeiten wählen, auch mehrere am
+Tag, und du kannst für dich eigene Zeiten wählen.
+
+Gibt es zu einer dieser Zeiten nichts Neues, schreibt Donna nichts. Was nach der letzten Zeit des Tages dazukommt,
+kommt am nächsten Tag.
+
+Jede neue Nachricht ist eine eigene Session. Sie hat eine eigene Zeile oben im Panel **Donna**, mit ihrer Uhrzeit, ihrer Zahl
+und nur dem Neuen, zum Beispiel "Donna · 14:00" mit "2 more things need you." (2 weitere Dinge brauchen dich.) Die neueste steht
+zuerst. Was in einer früheren Nachricht noch offen ist, bleibt dort, und eine Nachricht, die du offen hast, bekommt nie neue Einträge.
+Ist das Panel zu, zählt seine Zahl die offenen Einträge aller Nachrichten des Tages.
+
+Ist in einer Nachricht nichts mehr offen, geht sie von selbst nach **Settled** (Erledigt) unten im Panel **Donna**. Das
+passiert auch, wenn ein Kollege den letzten Eintrag beantwortet hat oder wenn du ihn mit **Not now** ausgeblendet hast. Hast
+du die Nachricht offen, bleibt sie offen. **Undo** holt sie nach oben zurück, eine Nachricht eines früheren Tages in deine Sessions. Eine Frage an Donna in der Nachricht oder
+**Un-settle** holt sie zurück in deine Sessions. Solange Donna an einer Antwort für dich arbeitet, bleibt die
+Nachricht an ihrem Platz, bis du die Antwort gelesen hast. Aloy sendet für eine neue Nachricht keine Benachrichtigung.
+
+Eine ernste Warnung, die dir keine Benachrichtigung gebracht hat, und ein möglicher kritischer Vorfall warten nicht auf
+die nächste Zeit: Donna schreibt sofort, auch an einem ausgeschalteten Tag. Nach der ersten Nachricht des Tages kommt das als eigene Nachricht, auch wenn gleichzeitig anderes
+kommt. Jede Benachrichtigung kommt wie bisher.
+
+### Festlegen, wann Donna in deinem Workspace schreibt
+
+Dafür musst du Admin sein.
+
+1. Öffne **Settings** → **AI & agents** → **Donna's message**.
+2. Wähle **Once a day** (einmal am Tag), **Twice a day** (zweimal am Tag) oder **Three times a day** (dreimal am Tag).
+   Aloy trägt die Zeiten ein.
+3. Um eine Zeit zu ändern, wähle sie aus und tippe die neue, zum Beispiel `1230`. **Add a time** fügt eine Zeit hinzu,
+   das **×** entfernt eine. Es sind bis zu 6 Zeiten am Tag möglich.
+4. Schalte unter **Days** die Tage aus, an denen Donna nichts schreibt, zum Beispiel Samstag und Sonntag. Was wartet,
+   kommt am nächsten eingeschalteten Tag.
+5. Wähle **Save changes**.
+
+Mit **As soon as something needs you** (sobald dich etwas braucht) gibt es keine Zeiten. Donna sammelt das Neue
+etwa zehn Minuten lang und schreibt dann eine Nachricht mit allem.
+
+Jedes Teammate kann die Seite öffnen und die Einstellung lesen.
+
+{/* screenshot needed: Settings, AI & agents, Donna's message with three times, Monday to Friday, and the card What comes in it */}
+
+### Festlegen, was in der Nachricht steht
+
+Am Anfang kommt alles mit der nächsten Nachricht. Ein Admin kann das für jede Gruppe von Fragen ändern:
+
+1. Öffne **Settings** → **AI & agents** → **Donna's message**.
+2. Wähle in der Karte **What comes in it** den Knopf **Change**.
+3. Wähle für jede Gruppe:
+   - **With the next message**: Sie kommt zur nächsten Zeit.
+   - **At once**: Sie wartet nicht auf die nächste Zeit. Donna sammelt etwa zehn Minuten lang und schreibt dann. An einem
+     ausgeschalteten Tag wartet sie trotzdem.
+   - **Not in the message**: Die Seite sagt, wo du sie weiter findest.
+4. Wähle **Save changes**.
+
+| Gruppe | Wo du sie findest, wenn sie nicht in der Nachricht steht |
+|---|---|
+| **Promises** (Zusagen) | Am Account, in der Karte **Promises** |
+| **Warnings to check** (Warnungen zum Prüfen) | Am Account, in der Karte **Warnings** |
+| **Check-ins** | Am Account und in **Tasks** → **Check-ins** |
+| **Calls and shared messages** (Gespräche und geteilte Nachrichten) | Am Gespräch und in **Settings** → **Shared messages** |
+| **Access requests** (Anfragen auf Zugang) | In **Settings** → **Members** |
+| **Announcements to approve** (Ankündigungen zum Freigeben) | Auf der **Roadmap** |
+| **Memory to approve** (Memory zum Freigeben) | In der Session mit Donna und in **Settings** → **Agent context** |
+| **Records to check** (Datensätze zum Prüfen) | In **Settings** → **Connections** |
+
+Du siehst nur die Gruppen, die dein Workspace nutzt. Eine Gruppe, die du herausnimmst, verlässt die Nachricht von heute
+sofort. Nimmst du sie wieder auf, sind die noch offenen Fragen wieder da.
+
+Ernste Warnungen, Notfälle und ein möglicher kritischer Vorfall kommen immer sofort. Niemand kann sie hier ausschalten.
+
+### Eigene Zeiten für dich wählen
+
+1. Öffne **Settings** → **Personal** → **Notifications**.
+2. Wähle in der Karte **Donna** bei **When she writes** die Option **Own times**.
+3. Wähle die Zeiten oder **As soon as something needs you**.
+4. Wähle **Save changes**.
+
+Nur du siehst deine eigenen Zeiten. Die Tage und die Gruppen sind die des Workspace. Mit **As the Workspace** hast du
+wieder die Zeiten des Workspace.
+
+### Was wiederkommt
+
+Was du nicht beantwortest, kommt am nächsten Tag wieder. Einige Einträge haben eine Grenze:
+
+- Höchstens drei **Please check**, drei ernste Warnungen und drei Check-ins am Tag. Die anderen kommen an den
+  nächsten Tagen.
+- Höchstens drei **Memory to approve** am Tag, die ältesten zuerst. Warten mehr, sagt eine Zeile am Ende, wie viele
+  es sind und wo sie sind. Bei einem Memory für den ganzen Workspace öffnet **Open Agent context** die Liste in **Settings**.
+- Höchstens fünf Zusagen mit **No owner** am Tag, das früheste Datum zuerst. Warten mehr, sagt eine Zeile am Ende, wie viele es sind.
+- Eine Frage, die länger offen ist, verlässt die Nachricht und bleibt an ihrem Ort: **Please check** nach
+  7 Tagen und eine Frage zu einem Gespräch nach 14 Tagen.
+- Ein Check-in ist eine einzige Erinnerung. Hattest du ihn auf dem Bildschirm, kommt er nicht wieder. Er bleibt
+  am Account und in **Tasks** → **Check-ins**.
+
+## Einen Eintrag mit Not now ausblenden
+
+Jeder offene Eintrag hat nach seinen Antworten **Not now** (Jetzt nicht). Wähle einen Grund und
+dann in der Leiste unten **Apply**:
+
+| Auswahl | Was passiert |
+|---|---|
+| **Remind me later** (Später erinnern) | Der Eintrag ist bis zu dem Tag ausgeblendet, den du wählst. An diesem Tag kommt er zurück, wenn er dann noch auf dich wartet. |
+| **I did it already** (Schon erledigt) | Der Eintrag ist für dich ausgeblendet. Aloy schließt nichts und ändert kein Datum. Neuigkeiten haben dafür **Got it**. |
+| **It does not help me** (Hilft mir nicht) | Der Eintrag ist für dich ausgeblendet. Andere Teammates sehen ihren weiterhin. |
+| **It is wrong** (Das ist falsch) | Eine Warnung oder eine Frage zu den Worten eines Kunden ist für alle als falsch markiert, wie in der Karte **Warnings**. Jeder andere Eintrag ist nur für dich ausgeblendet. Korrigiere ihn deshalb auch an seinem Ort. |
+
+**Not now** gilt nur für dich. Der Eintrag bleibt in der Nachricht von heute als **Hidden for you**, mit
+**Undo**. Er hat eine Uhr oder ein geschlossenes Auge und kein Häkchen, weil niemand ihn beantwortet hat. Auch ein
+Check-in mit **Not needed now** hat die Uhr, weil Aloy wieder fragt. Ein ausgeblendeter Eintrag kommt vor dem
+gewählten Tag zurück, wenn sich etwas ändert, zum Beispiel wenn eine Warnung stärker wird oder eine Zusage ein
+neues Datum bekommt. Eine Warnung, die stärker wurde, beginnt neu, und der Tag, den du für sie gewählt hast, zählt nicht mehr.
+
+## Die Nachricht für dich ausschalten
+
+1. Öffne **Settings** → **Personal** → **Notifications**.
+2. Schalte in der Karte **Donna** den Schalter **Donna's message** aus.
+3. Wähle **Save changes**.
+
+Der Schalter gilt nur für dich, und nur du siehst ihn. Die Fragen bleiben für alle an ihrem Ort.
+
+Der Schalter stoppt keine ernsten Warnungen zu deinen eigenen Accounts, keinen möglichen kritischen Vorfall, den
+niemand beantwortet hat, keine Notfälle und keine Fragen an dein ganzes Team. Die Karte nennt die, die dein
+Workspace hat.
+
+{/* screenshot needed: Settings, Personal, Notifications, card Donna with its switch and own times */}
+
+## Donna zur Nachricht fragen
+
+Jede Nachricht ist eine Session mit Donna. Frage darunter, zum Beispiel "Was davon ist dringend?" Donna kennt dort die
+Einträge dieser Nachricht. Eine Antwort kostet Credits wie in jeder anderen Session. **Move to panel** zeigt die Session neben deiner
+Seite.
+
+Die Nachricht selbst kostet keine Credits, und sie kommt auch, wenn Donna für deinen Workspace aus ist. Dann
+kannst du Donna darin nichts fragen. Eine Memory oder eine Ankündigung, die darin gewartet hat, sagt dann, dass Donna
+aus ist, und sie ist wieder da, wenn Donna an ist.
+
+## Wer sie sieht
+
+Nur du siehst deine Nachricht. Solange du **Unavailable** bist, bekommt deine Vertretung deine Fragen auch, und
+jeder Eintrag sagt, für wen er ist.
+
+Eine Nachricht eines früheren Tages steht in deinen Sessions, wenn du Donna dort etwas gefragt hast, und
+in **Settled**, wenn du sie geöffnet hast und nichts mehr darin offen ist. Ihr Titel nennt den Tag und
+die Uhrzeit. Was dort noch offen ist, kannst du weiter beantworten. Nach 30 Tagen sind die Einträge nicht mehr darin.

@@ -2,6 +2,67 @@
 
 What changed in each Aloy release, newest first.
 
+## v0.8.1 — 2026-12-28
+
+Aloy tells you when a customer needs you, and why.
+
+Aloy now reads the new messages of your customers and shows warnings, promises and good signs in
+their exact words. Donna brings you every open question in one message, and nothing goes to a
+customer by itself.
+
+### Added
+
+- **Warnings in the words of your customer.** When a customer may leave, is unhappy or lost trust,
+  you see the exact words, who wrote them and a link to the message. When Aloy is not certain, it
+  asks **Please check** first. The owner of the account hears once about a serious warning, in the
+  Slack channels that an admin confirmed. Aloy reads the messages that come in from this version on.
+- **Vibe, Risk and Health, with the reasons.** An account shows how the customer is in three numbers,
+  with a line of up to 12 months and the words behind each change. The people count by their
+  **Buying role**. A number that Aloy does not know stays unknown. Use all three in lists and segments.
+- **Who matters at a customer.** The tab **Humans** lists the people by their influence. The larger
+  **Relationship map** puts each person at their Health and shows how they moved in 30 or 90 days.
+- **Promises to customers.** When you write "We'll fix it by Friday.", Aloy records the promise with
+  its date and its owner. It is kept when the customer hears back, not when the work is done.
+- **Donna's message.** All questions about your customers in one place, the most serious first, also
+  access requests, announcements and Memories that wait for a yes. An admin chooses the times, the
+  days and what comes in it. You can choose your own times or turn it off. It uses no credits.
+- **Calls and private Slack messages.** Upload the transcript of a call, or answer three questions, and
+  Aloy finds the warnings and your promises. In Slack, **Send to Donna** and **Add to Aloy** bring in
+  one message that you choose. Aloy first says who can read it.
+- **Check-ins and renewals.** The owner of an account hears when a check-in or a strategic review is
+  due, and 90 days before a renewal decision. An admin sets how often, also for one segment.
+- **SLA targets.** Aloy measures the first response, the next response, the follow-up and the
+  resolution in your business hours, and warns your team before a target is over.
+- **A new issue that is sorted.** Aloy sets the priority, the issue type and the team when the words of
+  the customer are clear. Your own choice always wins. An admin confirms the Slack channels for
+  triage, alerts and emergencies, and chooses a backup for each teammate.
+- **Correct accounts and contacts.** Merge two accounts or two contacts, split an account, set a parent,
+  archive an account, mark churn, or erase the data of one person for good. **Records to check** lists
+  each sender that Aloy could not match.
+
+### Changed
+
+- **A new customer message opens an issue at once,** or joins the issue of its thread. The pages
+  **Needs triage** and **Issue Groups** are gone: an issue can have child issues, and one bulk reply
+  goes to all their customers. Conversations that waited before are in **Messages to place**.
+- **Search reads the full text of your articles,** also in your customer portal, and shows the passage.
+- **An edit in Slack counts.** The issue shows the new text. When the customer takes a sentence back,
+  its warning ends.
+- **You see who set a value.** A small icon behind it says why, and an admin can limit who changes a
+  custom property.
+- **The Trash keeps records for 90 days,** not 30 (14 for accounts).
+
+### Fixed
+
+- **Email.** An email that arrives two times shows one time, and one with a very long ID arrives. Your
+  answer from your own mailbox is your reply on the issue when the support address is in copy.
+- **Slack.** Each channel gets a broadcast one time. The windows and the post of a new issue also work
+  in a large workspace.
+- **Issues and lists.** An archived issue stays as it is. Long lists open faster, and a day is right
+  when the clocks change.
+- **Donna.** A session says when an answer was removed. The safety check also reads the subject of an
+  issue and the messages behind the brief of an account.
+
 ## v0.8.0 — 2026-12-27
 
 One view for every record, clear colours, and Settings you save.

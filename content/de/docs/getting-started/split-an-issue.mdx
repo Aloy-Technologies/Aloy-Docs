@@ -1,0 +1,84 @@
+---
+title: Ein Issue aufteilen und Nachrichten zuordnen
+description: Gib einem zweiten Problem ein eigenes Issue, mach eine Aufteilung rückgängig und ordne Nachrichten zu, bei denen Aloy nicht sicher ist.
+releaseFlag: atlas_conversations
+---
+
+Manchmal meldet ein Kunde im selben Thread ein zweites Problem. Gib ihm ein eigenes Issue, damit
+jedes Problem seinen eigenen Owner, seine Priorität und seinen Status hat. Der Kunde merkt davon
+nichts: Beide Issues nutzen denselben Slack- oder E-Mail-Thread, und das Aufteilen sendet nichts.
+
+## Ein Issue aufteilen
+
+1. Öffne das Issue und zeige auf die Kundennachricht mit dem zweiten Problem.
+2. Öffne das Menü **···** der Nachricht und wähle **Split into a new Issue…**.
+3. Hake jede Nachricht an, die zum neuen Issue gehört, und wähle **Preview the split**.
+4. Fülle **Title** aus und wähle **Owner** und **Priority**.
+5. Hake unter **Keep on … too** eine Nachricht an, die beide Probleme meldet. Sie zählt dann für
+   beide Issues.
+6. Prüfe, was umzieht und was bleibt. Interne Notizen bleiben beim alten Issue.
+7. Wähle **Split into a new Issue**.
+
+Beide Issues zeigen, dass sie sich einen Thread teilen. Die Antwortzeiten des neuen Issues
+beginnen mit seiner ersten Kundennachricht.
+
+## Eine Aufteilung rückgängig machen
+
+1. Öffne das neue Issue.
+2. Wähle **Undo split** und bestätige mit **Undo split**.
+
+Die Nachrichten gehen zurück zum alten Issue, und das neue Issue wird entfernt.
+
+Du kannst eine Aufteilung nicht mehr rückgängig machen, wenn das neue Issue eine Antwort oder eine
+Notiz hat, wenn sich sein Status geändert hat oder wenn eines der beiden Issues archiviert wurde.
+
+## Neue Nachrichten in einem Thread mit mehreren Issues
+
+Nach einer Aufteilung erscheint die nächste Nachricht des Kunden in jedem offenen Issue des
+Threads. Sie trägt den Hinweis **Also in #12** (die Nummer des anderen Issues). Ist keines der
+Issues offen, erscheint sie in allen. Geht es in der Nachricht nicht um das Issue, in dem du bist,
+öffne ihr Menü **···** und wähle **Not about this Issue**. Die Nachricht bleibt in den anderen
+Issues.
+
+Eine Antwort, die du in Slack in so einem Thread schreibst, erscheint ebenfalls in beiden Issues.
+
+## In einem Thread mit mehreren Issues antworten
+
+Wenn ein Thread weitere offene Issues hat, zeigt das Antwortfeld **This reply answers**. Das
+Issue, in dem du bist, ist angehakt. Hake die anderen Issues an, die deine Antwort auch
+beantwortet. Mindestens eines bleibt angehakt.
+
+## Die Issues einer Nachricht ändern
+
+Öffne das Menü **···** einer Kundennachricht:
+
+- **Link to Issues…**: Wähle die Issues, um die es in der Nachricht geht, und dann **Save**. Die
+  Nachricht zählt für die Antwortzeiten dieser Issues. Wähle keines, wenn sie kein Issue braucht.
+- **Share as context with…**: Zeige die Nachricht in einem anderen Issue als Hintergrund. Sie
+  trägt den Hinweis **Shared as context** und zählt nicht für die Antwortzeiten.
+
+## Nachrichten zuordnen, die noch warten
+
+Eine neue Kundennachricht wartet nie auf einen Menschen. Hat der Thread kein Issue oder nur
+archivierte Issues, öffnet die Nachricht ein neues Issue. Hat der Thread ein Issue, kommt die
+Nachricht dorthin, auch wenn das Issue geschlossen ist. Hast du eine Conversation mit **No Issue
+needed** markiert und der Kunde schreibt wieder, öffnet Aloy ein Issue.
+
+Conversations, die vor dieser Änderung gewartet haben, bleiben, bis du sie zuordnest. Auf der
+Seite Issues zeigt der Eintrag **Conversations to place** sie mit ihrer Anzahl an. Der Eintrag
+erscheint nur, solange eine wartet. Es gibt keine eigene Seite dafür.
+
+1. Wähle **Conversations to place**. Das Panel **Messages to place** öffnet sich neben den Issues.
+   Wähle eine Conversation.
+2. Hake die Nachrichten an, die du zuordnen möchtest.
+3. Entscheide, was mit ihnen passiert:
+   - **Create Issue from selected Messages**: legt ein neues Issue an.
+   - **Link to an existing Issue**: fügt sie einem oder mehreren Issues der Conversation hinzu.
+   - **No Issue needed**: nimmt die ganze Conversation ohne Issue von der Warteliste. Das geht nur,
+     wenn die Conversation kein Issue hat.
+
+Diese Conversations stehen dann im Tab **No Issue needed**. Um eine davon erneut zuzuordnen, wähle
+**Put back on the waiting list**.
+
+Eine Conversation kann **No Account yet** zeigen. Du kannst sie trotzdem zuordnen und beantworten.
+Nichts, was du in diesem Panel tust, sendet eine Nachricht an den Kunden.

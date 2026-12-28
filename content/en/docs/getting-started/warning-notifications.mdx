@@ -1,0 +1,141 @@
+---
+title: Who gets a notification about a warning
+description: "When a customer writes something serious, Aloy notifies the owner of the Account once. Read who gets the notification, where it goes, and how you see what happened."
+releaseFlag: atlas_warning_alerts
+---
+
+When a customer writes something serious, for example "We're considering alternatives.", Aloy shows
+a warning on the Account. Aloy also tells one person in your team, once, so that the right person
+hears it and nobody has to watch every Account.
+
+A notification goes only to an internal Slack channel that an Admin confirmed. Aloy sends no email
+for a warning, and it sends nothing to the customer.
+
+## When Aloy sends a notification
+
+- A serious warning is new for a customer, for example **Considering alternatives**, **Very unhappy** or
+  **Lost trust in us**.
+- A change that you must know today: **Our contact leaves**, **Somebody new looks at the contract**,
+  **Cancels a product**, or **Wants fewer seats** from 10% of the seats. When Aloy does not know how many
+  seats the customer has, it tells you too.
+- A customer is **Frustrated** or **Disappointed** for the second time in 30 days, or two people of one
+  customer have the same problem in 30 days. The first time shows only on the Account.
+- A customer says that you missed a promise. The Teammate who made the promise gets it. When nobody
+  recorded the promise in Aloy, the owner of the Account gets it.
+- A warning gets stronger: the customer writes something more serious than before, or what they warned
+  about happened. That is one more notification.
+
+When one Message has two of these, you get one notification that names both. A warning that Aloy is not
+certain about waits for the answer to **Please check**, and the notification goes out after **Yes, real**.
+
+Aloy sends no notification when the customer repeats the same thing, for a copy of a Message, when
+you import old Messages, for a warning that a Teammate marked incorrect before the notification went
+out, or for a warning that was there before the notifications were turned on for your Workspace. A
+customer who is not a current customer, for example a prospect, gets a warning but no notification.
+
+## Who gets it
+
+Aloy asks in this order and stops at the first person who can look at it now:
+
+1. The **Owner** of the Account.
+2. The backup of the owner, when the owner is unavailable.
+3. The **Co-owner** of the Account, and then the backup of the Co-owner.
+
+A Teammate is unavailable while their Availability is **Unavailable**, for example on time off.
+**After hours** and **Away** do not count: the owner still gets the notification. Read
+[Work with your team on People](/en/docs/getting-started/people/) for the Availability.
+
+Each person has one backup, and a backup does not pass the notification on. Nobody is asked twice,
+so two Teammates who cover each other make no loop. A person who is the owner and the backup hears
+it once.
+
+When the customer has no Account yet, the warning goes with the Issue. The assignee of the Issue
+gets it, and the confirmed triage channel of the Team of the Issue. When the Issue has no Team, or
+the Team has no confirmed channel or nobody who can look at it now, each confirmed team channel for
+triage gets it. When the customer gets an Account later, Aloy sends no second notification.
+
+A notification never changes the owner of an Account or the assignee of an Issue, and it gives
+nobody more access. A new owner does not get a notification again that the old owner got.
+
+## A warning that you did not see yet
+
+Aloy sends one notification for a warning, and it does not send it again. When you do not say that you have
+seen it, the warning is one line in Donna's message from the next morning on, for 7 days from the
+day on which it first reached you. When no notification reached you, for example because you have no channel,
+the line stays until you open Aloy, and then the 7 days start.
+
+The message has three of these lines at most. What did not reach you yet is first, then the most serious.
+
+Select **I have seen it** in Donna's message, or in the card **Warnings** of the Account. The line then
+ends for you. The warning stays and still counts, and the card says who has seen it. **Undo** is beside your
+name. When the warning gets stronger, Aloy tells you again.
+
+A warning can also be over and then count again, for example because a Teammate marked it incorrect and takes
+that back a week later. When the 7 days are over by then, Aloy tells you again: one notification, and one line
+for 7 days, also when you had seen the warning before. The Teammate who takes it back gets only the line. When
+a Teammate takes a wrong click back on the same day, nobody hears it again. A warning that was over before
+anybody heard it is new for you when it counts, so you hear it at once.
+
+When an Admin deactivates a Teammate who had the line, the next person in the order above gets it for 7 days:
+first the backup of this Teammate, then the Co-owner, then the assignee of the Issue. When there is none of
+them, nobody gets the line until the Account has a new owner. There is no second notification.
+
+You can turn off Donna's message for yourself. That does not stop the notification of a serious warning
+about your own Account. When no notification reached you, Donna shows this warning in the panel, also with
+Donna's message off. The same is true when Slack did not confirm the post, so you can see a warning there
+that is also in your channel.
+
+{/* screenshot needed: Account, card Warnings, one serious warning with "Seen by you" and Undo */}
+
+## Where it goes
+
+- The **own channel** of the person who gets it.
+- Each **Alerts** channel of your Workspace.
+- For a customer with no Account yet: also the team channels for **Triage**, as written above.
+
+A channel with two of these uses gets one post. When the person has no own channel, the post in the Alerts
+channel mentions them.
+
+The post is short: the name of the Account, the kind of warning and the link **Open warning**. It
+has no words of the customer, no name of a Contact and no number.
+
+Aloy checks each channel again when it sends. A channel that people outside your company can read
+now, an archived channel, or a channel that Aloy was removed from gets nothing.
+
+## Set the channels and the backups (Admin)
+
+1. Open **Settings** → **Workspace** → **Internal alerts**. The tab **Channels** is open.
+2. In the card **Alerts**, select **Add channel**, choose a channel and confirm it.
+3. In the card **Triage**, select **Add own channel** for each Teammate who owns Accounts, choose
+   the channel and the Teammate, and confirm it.
+4. Open the tab **Backups** and choose a backup for each Teammate.
+
+Every Teammate can read the page. Only an Admin changes it. Until a channel is confirmed, a warning
+stays in Aloy and the warning says that nobody was notified.
+
+## See who was notified
+
+Open the Account and find the card **Warnings** on the tab **Overview**. Under the words of the
+customer, each warning shows its notification:
+
+- the state: **Delivered**, **Partly delivered**, **Waiting**, **Retrying** or **Not sent**;
+- who got it and why, for example "Lisa is unavailable, so it went to James in #alerts-james.";
+- the time;
+- **Route**: each person that Aloy asked, in order, and each channel with what happened there.
+
+**Not sent** always comes with the reason, for example that no channel is confirmed. Aloy never
+shows **Delivered** before a channel confirmed the post.
+
+**Delivered** also means that the person has it. When the own channel of the person fails and only
+the Alerts channel has the post, the state is **Partly delivered**. At the next try, the person who
+is the owner or the backup at that time gets it in their own channel, also when an Admin gave them
+a new channel in the meantime. The Alerts channel gets no second post.
+
+When a channel fails, Aloy tries that channel again by itself, a few times. A channel that already
+has the post gets no second one. When Slack gives no answer, Aloy cannot know if the post arrived,
+so it sends no second post and the channel shows as failed.
+
+A warning that got no notification gets none later, also when you confirm a channel afterwards. It
+stays in the card **Warnings**.
+
+{/* screenshot needed: Account, tab Overview, card Warnings with a delivered notification, the sentence who got it, and the open Route */}

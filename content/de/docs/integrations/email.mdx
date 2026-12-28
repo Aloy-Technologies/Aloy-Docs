@@ -50,6 +50,25 @@ trotzdem beim Kunden ist.
 Google hängt an jede E-Mail, die die Gruppe weitergibt, die Fußzeile „To unsubscribe from this group…“ an.
 Deine Kunden sehen sie nie, darum entfernt Aloy sie aus dem Issue.
 
+## Aus dem eigenen Postfach antworten
+
+Du kannst einem Kunden aus deinem eigenen Postfach antworten, zum Beispiel mit **Allen antworten**. Lass deine
+Support-Adresse in **An** oder **Cc** stehen. Aloy speichert deine E-Mail als deine Antwort am Issue, und das Issue
+wartet auf den Kunden. Aloy sendet sie nicht noch einmal. Auch der Kunde muss in **An** oder **Cc** stehen: Wenn du die
+E-Mail an einen Kollegen oder einen Partner weiterleitest, wartet der Kunde noch auf deine Antwort.
+
+Schreibe von der E-Mail-Adresse deines Aloy-Kontos. Dein E-Mail-Anbieter muss außerdem beweisen, dass die E-Mail von
+deiner Domain kommt (DMARC, DKIM oder SPF). Ohne diesen Beweis behandelt Aloy die E-Mail wie eine von einem Kunden,
+denn jeder kann deine Adresse in eine E-Mail schreiben.
+
+Ein Teammate ist kein Kunde, also legt Aloy keinen Contact für dich an. Wenn du eine neue E-Mail an einen Kunden mit
+deiner Support-Adresse in Kopie schreibst oder eine E-Mail an deine Support-Adresse weiterleitest, öffnet Aloy ein Issue,
+das noch keinen Contact hat.
+
+Wenn deine Support-Adresse eine Google Group oder eine andere Mailingliste ist, kommt deine E-Mail über die Liste zu
+Aloy, und die Liste beweist nur sich selbst. Aloy behandelt sie dann wie eine von einem Kunden. Antworte in diesem Fall
+in Aloy.
+
 ## Eine Test-E-Mail senden
 
 1. Wähle in Schritt 3 des Panels **Send one for me**. Aloy sendet eine Test-E-Mail an deine

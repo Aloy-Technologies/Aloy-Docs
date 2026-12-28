@@ -1,0 +1,99 @@
+---
+title: Accounts und Contacts korrekt halten
+description: Setze den übergeordneten Account, führe Duplikate zusammen, teile einen Account auf, erfasse eine Übernahme und verschiebe einen Contact.
+releaseFlag: atlas_identity
+---
+
+Kunden verändern sich. Firmen kaufen andere Firmen, Menschen wechseln den Job, und dieselbe Firma
+taucht doppelt auf. Hier korrigierst du deine Accounts und Contacts und behältst ihre Geschichte.
+
+Jeder Teammate kann den übergeordneten Account ändern und einen Contact verschieben. Nur ein Admin
+kann zusammenführen, aufteilen oder eine Übernahme erfassen. Die Vorschau dieser Änderungen kann
+jeder Teammate lesen.
+
+## Die Familie eines Accounts sehen
+
+Öffne einen Account und wähle den Tab **Family**:
+
+- **Parent** und **Sub-Accounts** zeigen die Firmen über und unter diesem Account.
+- **The family in numbers** vergleicht diesen Account allein mit dem Account samt seinen
+  Sub-Accounts. Du siehst Contacts, offene Issues und Opportunities.
+- **Earlier parents** zeigt die früheren übergeordneten Accounts mit ihren Daten.
+- **People from other companies** zeigt Personen, die beteiligt sind, aber woanders hingehören,
+  zum Beispiel einen Partner.
+
+## Den übergeordneten Account ändern
+
+1. Wähle im Tab **Family** den Button **Change parent**.
+2. Wähle unter **New parent** den Account, oder schalte **No parent** ein.
+3. Wähle die Art der Änderung:
+   - **This changed on a date**: Für die Zeit vor diesem Datum bleibt der alte Account richtig.
+   - **This was never right**: eine Korrektur. Der alte Account zählt für kein Datum.
+4. Lies den Satz, der die Änderung beschreibt, und wähle **Change parent**.
+
+## Zwei Accounts oder zwei Contacts zusammenführen
+
+1. Öffne den Account und wähle im Menü **···** den Punkt **Merge into another Account…**. Bei einem
+   Contact wählst du **Merge into another Contact…**. Du kannst auch in der Tabelle zwei Zeilen
+   auswählen und dann **Merge** wählen.
+2. Wähle den anderen Eintrag und dann den Eintrag, der bleibt.
+3. Wähle **Preview merge** und lies, was umzieht, was dazukommt und welche Werte sich
+   unterscheiden. Bei unterschiedlichen Werten behält der bleibende Eintrag seinen eigenen.
+4. Wähle den Button **Merge** mit den beiden Namen.
+
+Der andere Eintrag bleibt nur als zusammengeführter Eintrag bestehen. Sein alter Link öffnet den
+Eintrag, der bleibt.
+
+:::caution[Das Zusammenführen lässt sich nicht rückgängig machen]
+Lies die Vorschau, bevor du zusammenführst. Du kannst die Daten nicht wieder trennen und den
+zusammengeführten Eintrag nicht wiederherstellen. Wenn es nicht möglich ist, zeigt die
+Vorschau den Grund unter **Why it cannot happen**.
+:::
+
+Nachdem du zwei Accounts zusammengeführt hast, zeigt die **Timeline** des Accounts, der bleibt, auch
+die frühere Geschichte des anderen. Jeder dieser Einträge nennt den Account, bei dem es passiert ist.
+
+Wenn du zwei Contacts zusammenführst, wird die E-Mail-Adresse des Contacts, der wegfällt, zu einer
+weiteren Adresse des Contacts, der bleibt. Neue Nachrichten von dort erreichen die richtige Person.
+
+## Einen Account aufteilen
+
+Teile einen Account auf, wenn er zwei Firmen enthält.
+
+1. Öffne den Account und wähle im Menü **···** den Punkt **Split this Account…**.
+2. Gib den Namen des neuen Accounts ein.
+3. Wähle unter **Contacts that move** und **Issues that move**, was umzieht. Issues eines Contacts,
+   der umzieht, bleiben, außer du wählst sie auch aus.
+4. Wähle unter **Domains** für jede Domain, ob sie bleibt, umzieht oder zu beiden gehört.
+5. Wähle unter **Family**, ob ein Account dem anderen übergeordnet ist.
+6. Wähle **Preview split**, lies die Vorschau und wähle den Button **Split into**. Ist **Preview
+   split** aus, sagt der Dialog, was fehlt, und markiert das Feld.
+
+Conversations und Kanäle bleiben beim alten Account.
+
+## Eine Übernahme erfassen
+
+1. Öffne den Account, der gekauft wurde, und wähle im Menü **···** den Punkt **Record an
+   acquisition…**.
+2. Wähle den Account, der ihn gekauft hat, und das Datum. Ergänze bei Bedarf eine Notiz.
+3. Lies, was sich ändert. Wenn der Account jetzt einen anderen übergeordneten Account hat, nennt Aloy
+   den, der an diesem Tag endet.
+4. Wähle **Record acquisition**.
+
+Der Käufer ist ab diesem Tag der übergeordnete Account. Nichts zieht um, und beide Accounts
+bleiben getrennt. Für die Zeit davor bleibt der alte übergeordnete Account bestehen. Wenn der Käufer
+schon der übergeordnete Account ist, gibt es nichts zu erfassen, und du kannst den Button nicht wählen.
+
+## Einen Contact zu einem anderen Account verschieben
+
+1. Öffne den Contact und wähle im Menü **···** den Punkt **Move to another Account…**.
+2. Wähle die Art der Änderung:
+   - **This changed on a date**: Wähle **Moved to another Account**, **Left the company** oder **Has
+     no Account from now on** und setze das Datum. Für die Zeit davor bleibt der alte Account
+     richtig.
+   - **This was never right**: Wähle den richtigen Account, oder schalte **The Contact belongs to no
+     Account** ein. Wähle dann die Issues, die zum richtigen Account gehören. Die anderen bleiben.
+3. Wähle **Move Contact**.
+
+Wo ein Contact früher gearbeitet hat, siehst du unter
+[Geschichte und Adressen eines Contacts pflegen](/de/docs/getting-started/contact-history/).

@@ -1,0 +1,130 @@
+---
+title: What Vibe and Health mean
+description: "Vibe says how good your relationship with one person is, from their own words. Health puts Vibe and Risk together. Read what moves them, and how to correct one."
+releaseFlag: atlas_scores
+---
+
+**Vibe** says how good your relationship with one person is, from 0 to 100. It comes only from what that
+person says about you in their own words. **Health** puts the Vibe and the [Risk](/en/docs/getting-started/risk/)
+of that person together.
+
+Vibe is not a score for a Teammate. It also does not say that somebody wants to buy, or that you may
+contact them more often.
+
+## Where you see it
+
+Open a Contact. The card **Health** at the top of the tab **Overview** has the Health, the Vibe and the Risk of this
+person, and a line of how they changed. What the person said is in the card **Words behind the Vibe** below. An Account has a Vibe and a Health
+too, from all its people: [How Aloy calculates the Health of an Account](/en/docs/getting-started/account-health/).
+
+Rest the pointer on a number to read why it is what it is. How to read the line and the signs above it is on the page
+of the Account.
+
+{/* screenshot needed: Contact, tab Overview, card Health with a Vibe of 88 and the card Words behind the Vibe */}
+
+## What the numbers mean
+
+| Vibe | Word | Color |
+|---|---|---|
+| 0 to 29 | **Weak** | Red |
+| 30 to 69 | **Neutral** | Amber |
+| 70 to 100 | **Strong** | Green |
+
+| Health | Word | Color |
+|---|---|---|
+| 0 to 29 | **Poor** | Red |
+| 30 to 69 | **Mixed** | Amber |
+| 70 to 100 | **Healthy** | Green |
+
+## What moves the Vibe
+
+The Vibe starts at 50 when a person says something that counts. Then their words move it:
+
+| What they say | Points |
+|---|---|
+| **Warm words**, for example "Great to see you again!" | +1 |
+| **Remembers something personal** | +3 |
+| **Likes the product** | +10 |
+| **Offers to help us** | +10 |
+| **Speaks openly with us** | +15 |
+| **Trusts us**, or **Trusts us again** | +25 |
+| **Frustrated** | −5 |
+| **Disappointed** | −15 |
+| **Very unhappy** | −15 |
+| **Lost trust in us** | No points. The Vibe stays at 25 or lower. |
+
+- Warm words and something personal add 5 at most, and only to a Vibe that is there. Alone they give no
+  number: the Vibe stays unknown. A plain hello or thank you counts for nothing.
+- Good words about the product add 15 at most, and complaints take away 15 at most. So a new complaint
+  shows, also after many compliments.
+- An offer, openness, trust and disappointment count once each. When somebody says it again, the date is
+  new and the points stay.
+- Only their own words count. What a colleague says about them, and what a Teammate writes, moves no Vibe.
+- Illness, family, religion, politics and their own job never count.
+- Silence changes nothing. No answer is no bad sign.
+
+## When somebody lost trust in you
+
+Then the Vibe is 25 at most, whatever else they say. Good words, a good call and time do not end this. Only
+the person ends it, when they say clearly that they trust you again. Then the warning ends too, and the count
+starts at 50 again, with the new trust. Older good words stay in the history, and other complaints still count.
+
+- When Aloy is not certain that they trust you again, the limit stays, and the statement says why.
+- When you select **It is over** on the warning, its Risk goes, and the limit of the Vibe stays.
+- When you select **Undo** on a warning that their words ended, both are there again until they say it again.
+
+If they meant another company, select **This is wrong**. The limit goes, and all earlier words count as
+before.
+
+## An old Vibe
+
+Warm words count for 90 days, words about the product for 180 days, and words about the relationship for
+365 days. The days start when the person said it, not when you imported it.
+
+Aloy looks at these days when the person says something new about you. So silence moves no number, and an
+older compliment still counts until then.
+
+When nothing new comes for longer than all of these days, the number stays with its date and shows the word
+**Old**. Warm words alone do not make it new.
+
+## Health
+
+Health needs a Vibe and a Risk of now. It starts at 100. The Risk takes its own number away. The Vibe takes up to half
+of the rest: nothing when it is 100, and half when it is 0. The window of the number says both amounts:
+
+| Risk | Vibe | Health |
+|---|---|---|
+| 5 | 80 | 86 |
+| 20 | 70 | 68 |
+| 60 | 45 | 29 |
+| 85 | 88 | 14 |
+
+A person who likes you can still leave, so a high Risk always gives a low Health.
+
+When the Vibe or the Risk is unknown or old, Health is unknown and shows **–**. The number that Aloy has
+still shows. Aloy never shows 0 or 50 for a number that it does not know.
+
+## After a call
+
+When a Teammate said after a call how the relationship was, Aloy shows that answer in the window of the Vibe, with
+their name and the date. It moves no number, because these are not the words of the person.
+
+## Correct it
+
+In the card **Words behind the Vibe**, each statement shows its words, its date and its points. Select **This is wrong** when Aloy misunderstood
+it, and say why. Vibe and Health change at once. When the statement is a warning too, the Risk changes with
+it. **Undo** brings it back. Aloy keeps the correction in the card.
+
+The card shows the 10 newest statements that count. Select **Show more** for the next ones. With very many
+statements it lists the 50 that matter most, and the number still uses all of them.
+
+Select **How it changed** in the window of a number to see each step of the number with its reason.
+
+## Use them in Segments and lists
+
+There, the names are **Vibe from words** and **Health from words and warnings**.
+
+- **Segments**: add the condition **Vibe from words** is **Weak** to see the people who need personal contact.
+- **Lists**: add them as a column or a filter in **Contacts** and in **Accounts**.
+
+An unknown or an old number is empty there.

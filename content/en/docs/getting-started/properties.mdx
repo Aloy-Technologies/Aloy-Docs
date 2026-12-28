@@ -1,0 +1,102 @@
+---
+title: Control your custom properties
+description: Choose who can change a property, see the history of a value, give a property a business meaning and archive it safely.
+releaseFlag: atlas_properties
+---
+
+Custom properties hold what matters to you about an account, a contact or an issue. You can see who
+changed a value, limit who can change it, and check what uses a property before you archive it.
+
+## See the history of a value
+
+1. Open an account or a contact.
+2. In the properties on the side, point to a property and select the **History** button.
+
+Each entry shows the value, the time and who or what set it. Select **Show earlier** for older
+values.
+
+## See where a value comes from
+
+A value that no teammate set has a small icon behind it. Hold the pointer on the icon, or select it.
+
+| Icon | Meaning |
+|---|---|
+| The logo of a tool | The value comes from this connection. The card says when Aloy last saw it there. |
+| Stars | Aloy set or calculated the value. The card says why. |
+| Lock | Only a workspace admin can change the value. |
+
+**Two different values** stays in view under the property: the tool and your team changed the same value.
+Select **Review** and choose one.
+
+{/* screenshot needed: account, properties on the side */}
+
+## Choose who can change a property
+
+You need the admin role.
+
+1. Open **Settings** → **Workspace** → **Custom properties**.
+2. Open the **···** menu of the property and select **Edit**.
+3. Under **Who can change**, choose **Every Teammate** or **Workspace Admins only**.
+4. Select **Save changes**.
+
+Teammates can still see a property that only admins can change.
+
+**Come from** in the same panel shows where the values come from, for example **Entered by hand** or
+**Calculated by Aloy**. **Description** tells your team what the property means and shows under its
+name in **Custom properties**; a role shows as a badge next to the name. **Instructions for Donna**
+say how to read or fill the value. Your team does not see them, and Donna does not use them yet.
+
+## Find and edit a custom property in a table
+
+A custom property is a column of the table of its record type: Accounts, Contacts or Issues. A new
+custom property does not show in a view until you turn its column on.
+
+1. Open the table, for example **Accounts**.
+2. Select the **Properties** tool at the right of the view tabs. **Custom properties** are at the
+   top of the list.
+3. Tick a property to show its column.
+4. As an admin, select the pencil next to the property to edit it. You can also open the menu of
+   its column and select **Edit property**.
+
+The panel is the same one as in **Settings** → **Workspace** → **Custom properties**.
+
+## Give a property a business meaning
+
+A property role says what a property means, for example **Renewal date**, **Plan** or **Recurring
+revenue**. Roles are for account properties. Every role is optional, and no score uses a role yet.
+
+1. Open **Settings** → **Workspace** → **Property roles** and select a role.
+2. Choose the property.
+3. Check the coverage: it shows how many accounts have a value.
+4. Select **Assign role**.
+
+To use a different property later, choose it and select **Change Property**. To end the role, select
+**Remove role**. The property keeps its values.
+
+## Remove an option that is in use
+
+You need the admin role. This is for a property with a list of options.
+
+1. Open **Settings** → **Workspace** → **Custom properties**.
+2. Open the **···** menu of the property and select **Edit**.
+3. Under **Options**, select the **×** next to the option.
+4. Select **Save changes**. If nothing uses the option, it is gone.
+5. If something uses the option, Aloy shows what uses it: values on records, saved views, segments,
+   automations or connection mappings. Nothing is saved yet.
+6. Read what happens to each, then select **Remove option and save**. To keep the option, select
+   **Cancel**.
+
+Aloy rewrites nothing. Records keep the option as their value, but nobody can choose it again. Saved
+views, segments and automations keep their settings. If you do not want that, change the values and
+the settings before you remove the option.
+
+## Archive a property safely
+
+1. In **Custom properties**, open the **···** menu of the property and select **Archive**.
+2. Read what uses the property, for example saved views, segments or automations, and what happens to
+   each.
+3. If the property has a role, remove the role first.
+4. Confirm the archive.
+
+Aloy keeps the values. To bring the property back, find it under **Archived properties** and select
+**Restore**.

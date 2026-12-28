@@ -2,6 +2,73 @@
 
 Was sich in jedem Aloy-Release geändert hat, das neueste zuerst.
 
+## v0.8.1 — 2026-12-28
+
+Aloy sagt dir, wann ein Kunde dich braucht, und warum.
+
+Aloy liest jetzt die neuen Nachrichten deiner Kunden und zeigt Warnungen, Zusagen und gute Zeichen in
+ihren genauen Worten. Donna bringt dir jede offene Frage in einer Nachricht, und nichts geht von selbst
+an einen Kunden.
+
+### Neu
+
+- **Warnungen in den Worten deines Kunden.** Wenn ein Kunde vielleicht geht, unzufrieden ist oder das
+  Vertrauen verloren hat, siehst du die genauen Worte, die Person und einen Link zur Nachricht. Wenn
+  Aloy nicht sicher ist, fragt es zuerst **Please check**. Der Owner des Accounts erfährt einmal von
+  einer ernsten Warnung, in den Slack-Channels, die ein Admin bestätigt hat. Aloy liest die
+  Nachrichten, die ab dieser Version ankommen.
+- **Vibe, Risk und Health, mit den Gründen.** Ein Account zeigt in drei Zahlen, wie es dem Kunden geht,
+  mit einer Linie über bis zu 12 Monate und den Worten hinter jeder Änderung. Die Personen zählen nach
+  ihrer **Buying role**. Eine Zahl, die Aloy nicht kennt, bleibt unbekannt. Nutze alle drei in Listen und
+  Segmenten.
+- **Wer bei einem Kunden wichtig ist.** Der Tab **Humans** zeigt die Personen nach ihrem Einfluss. Die
+  größere **Relationship map** zeigt jede Person bei ihrer Health und wie sie sich in 30 oder 90 Tagen
+  bewegt hat.
+- **Zusagen an Kunden.** Wenn du „Wir beheben das bis Freitag.“ schreibst, hält Aloy die Zusage mit
+  Datum und Owner fest. Sie ist gehalten, wenn der Kunde Bescheid weiß, nicht wenn die Arbeit fertig ist.
+- **Donna's message.** Alle Fragen zu deinen Kunden an einem Ort, die ernstesten zuerst, auch
+  Zugriffsanfragen, Ankündigungen und Memories, die auf ein Ja warten. Ein Admin wählt die Zeiten, die
+  Tage und was darin steht. Du kannst eigene Zeiten wählen oder sie ausschalten. Sie kostet keine Credits.
+- **Gespräche und private Slack-Nachrichten.** Lade das Transkript eines Gesprächs hoch oder beantworte
+  drei Fragen, und Aloy findet die Warnungen und deine Zusagen. In Slack holen **Send to Donna** und
+  **Add to Aloy** eine Nachricht, die du wählst. Aloy sagt vorher, wer sie lesen kann.
+- **Check-ins und Verlängerungen.** Der Owner eines Accounts erfährt, wann ein Check-in oder ein
+  Strategiegespräch fällig ist, und 90 Tage vor der Entscheidung über die Verlängerung. Ein Admin legt
+  fest, wie oft, auch für ein Segment.
+- **SLA-Ziele.** Aloy misst die erste Antwort, die nächste Antwort, das Nachfassen und die Lösung in
+  deinen Geschäftszeiten und warnt dein Team, bevor ein Ziel abläuft.
+- **Ein neues Issue, das sortiert ist.** Aloy setzt Priorität, Issue type und Team, wenn die Worte des
+  Kunden klar sind. Deine eigene Wahl gilt immer mehr. Ein Admin bestätigt die Slack-Channels für
+  Triage, Alerts und Notfälle und wählt für jeden Teammate eine Vertretung.
+- **Richtige Accounts und Contacts.** Führe zwei Accounts oder zwei Contacts zusammen, teile einen
+  Account, setze einen übergeordneten Account, archiviere einen Account, markiere einen Kunden als
+  verloren oder lösche die Daten einer Person endgültig. **Records to check** listet jeden Absender, den Aloy nicht zuordnen konnte.
+
+### Geändert
+
+- **Eine neue Kundennachricht öffnet sofort ein Issue** oder gehört zum Issue ihres Threads. Die Seiten
+  **Needs triage** und **Issue Groups** gibt es nicht mehr: Ein Issue kann Child Issues haben, und eine
+  gemeinsame Antwort geht an alle ihre Kunden. Unterhaltungen, die vorher gewartet haben, stehen unter
+  **Messages to place**.
+- **Die Suche liest den ganzen Text deiner Artikel,** auch in deinem Kundenportal, und zeigt die Stelle.
+- **Eine Änderung in Slack zählt.** Das Issue zeigt den neuen Text. Nimmt der Kunde einen Satz zurück,
+  endet seine Warnung.
+- **Du siehst, wer einen Wert gesetzt hat.** Ein kleines Symbol dahinter sagt, warum, und ein Admin kann
+  festlegen, wer eine Custom property ändern darf.
+- **Der Trash behält Einträge 90 Tage,** nicht 30 (bei Accounts 14).
+
+### Behoben
+
+- **E-Mail.** Eine E-Mail, die zweimal ankommt, steht einmal da, und eine mit sehr langer ID kommt an.
+  Deine Antwort aus deinem eigenen Postfach ist deine Antwort am Issue, wenn die Support-Adresse in Kopie
+  ist.
+- **Slack.** Jeder Channel bekommt einen Broadcast einmal. Die Fenster und der Post zu einem neuen Issue
+  funktionieren auch in einem großen Workspace.
+- **Issues und Listen.** Ein archiviertes Issue bleibt, wie es ist. Lange Listen öffnen schneller, und ein
+  Tag stimmt auch bei der Zeitumstellung.
+- **Donna.** Eine Session sagt, wenn eine Antwort entfernt wurde. Die Sicherheitsprüfung liest auch den
+  Betreff eines Issues und die Nachrichten hinter dem Brief eines Accounts.
+
 ## v0.8.0 — 2026-12-27
 
 Eine Ansicht für jeden Eintrag, klare Farben und Settings, die auf dich warten.

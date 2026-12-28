@@ -22,10 +22,10 @@ Each issue is in one of five columns: **New**, **On you**, **On customer**, **On
 | Closed | Closed |
 
 Use **On hold** when an issue waits for your engineers or another team, and nobody can act on it now.
-You or an automation put it there. A question that nobody answered yet stays in **New**.
+You put it there. A question that nobody answered yet stays in **New**.
 
-Automations read the state. To change the column, drag the card to another column, or pick a
-column in the issue. When you answer an issue, it moves to **On customer**, unless it is on hold.
+To change the column, drag the card to another column, or pick a column in the issue. When you
+answer an issue, it moves to **On customer**, unless it is on hold.
 
 When the customer writes again, the issue goes back to **On you**. This is the same for Slack,
 email and forms:
@@ -34,6 +34,8 @@ email and forms:
   also when nobody answered it before.
 - An issue in **New** or **On hold** goes back to **On you** when a teammate answered it before.
   When nobody answered it yet, it stays where it is.
+- When the customer writes while you send a reply, the issue goes to **On you**. Your reply does
+  not answer that message.
 - An automatic reply, for example an out-of-office message, moves nothing.
 - A new form submission opens its own issue in **New**, unless the same person sent a form a few
   minutes before and that issue is still open.
@@ -88,7 +90,9 @@ width. Your queue is on the left. In the view **Unassigned and mine**, it shows 
 - **Reply** sends your message, in your name, to the channel of the open tab.
 - **Internal note** stays in Aloy. It is not sent to a channel. Type `@` to mention a teammate.
 - **+ Internal thread** starts a thread about the issue in one of your internal Slack channels.
-  Replies in that thread show in the issue.
+  Replies in that thread show in the issue. When the issue moves to another account, a thread in
+  the channel of the old account stays there: you can read it, and Aloy writes nothing more in it.
+  Start a new thread in the channel of the new account.
 
 When you are the first person to answer an issue that is not assigned, Aloy assigns it to you.
 Text that you did not send stays in place when you go to another tab or issue.
@@ -101,7 +105,8 @@ an internal note, **Shift+C** closes the issue, and **Esc** goes back to the boa
 menu on the right has **Close issue** and **Archive issue**.
 
 An archived issue opens read-only. A notice shows who archived it and when. Select **Restore** to
-work on it again.
+work on it again. This is the same in Slack: Aloy does not save a reply in an internal thread of an
+archived issue, the buttons of its card change nothing, and Slack tells you why.
 
 ## Create an issue by hand
 

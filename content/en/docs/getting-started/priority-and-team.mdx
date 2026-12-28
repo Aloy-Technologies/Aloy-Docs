@@ -1,0 +1,111 @@
+---
+title: Let Aloy set the priority and the team
+description: "Aloy reads a new issue and sets the priority, the issue type and the team when the words of the customer are clear. See why, correct it with one click, and take an issue that nobody owns."
+releaseFlag: atlas_issue_triage
+---
+
+A new issue starts with **No priority**. Aloy reads the words of the customer and sets the priority, the
+issue type and the team when the words are clear enough. When they are not, Aloy leaves the value
+empty and says why. Your choice always counts more than the one of Aloy.
+
+## How Aloy chooses the priority
+
+Aloy looks at two things in the words of the customer: **how soon** somebody must act, and **how large the
+impact** is. Together they give the priority:
+
+| The customer says | Priority |
+|---|---|
+| Work is blocked now, or it is needed today, and the impact is large | **P0 Urgent** |
+| The impact is large, and there is some time | **P1 High** |
+| It is needed soon, and one or a few people cannot work well | **P2 Normal** |
+| The impact is small, and it can wait | **P3 Low** |
+
+Aloy sets a priority only when it is sure. For **P0** and **P1**, one of the two is enough: "The payroll
+run is tomorrow at 10" is urgent, also when nobody says how large the impact is. **P2** and **P3** need
+both, so that a serious problem never looks small. "The sync does not work." says neither how soon nor how large, so
+the issue stays at **No priority**. That is not an alarm. In a list by priority, **No priority** stands after P1
+and before P2, so you see these issues before the ones that can wait.
+
+An issue that a teammate creates by hand keeps what the teammate chose. Aloy sets nothing there.
+
+## See why
+
+1. Open the issue.
+2. In **Details**, look behind the value of **Priority**, **Issue type** or **Team**. A small icon shows that
+   no teammate set it.
+3. Hold the pointer on the icon, or select it.
+
+| Icon | What its card shows |
+|---|---|
+| Stars | **Set by Aloy**: the reason, how sure Aloy was, the words of the customer and a link to the message. With no priority, it says what the messages do not show. |
+| Stars with a dot | **Aloy suggests** another value, with the reason. |
+| No icon | A teammate set the value, or it is from before Aloy kept a record. |
+
+On the keyboard, go to the icon with **Tab**. **Enter** goes into the card, and **Escape** closes it. You can
+also hold the pointer on the priority in the bar at the top.
+
+{/* screenshot needed: issue, Details, Priority with the open card "Set by Aloy", the reason and the words of the customer */}
+
+## Correct it
+
+Select the value and choose another one. This is all: the icon goes away, and Aloy never changes your
+choice again.
+
+**Undo** gives the value back as it was. When Aloy had set it, Aloy can change it again.
+
+When the customer writes something new and Aloy would choose differently, your value stays and gets the
+icon with a dot. Open it to see why, and select **Use it** to take the suggestion, or leave it.
+
+## When the customer writes again
+
+- Aloy raises its own priority at once when a new message says that it is worse.
+- Aloy lowers it only after it read the whole issue again. A small wish in the same conversation does not hide a
+  serious problem.
+- A "thank you" changes nothing.
+
+## When it may be a critical incident
+
+Sometimes the words say that something critical is possible, but they are not clear. The issue then has the
+mark **May be critical**, also when it has no priority. Open it: the card asks you to choose the
+priority. The channels for **Emergencies** get one notification. With no such channel, the Admins
+get an email. When nobody takes the issue, answers the customer or chooses a priority in 30 minutes, the
+Admins get one email.
+
+Until somebody chooses a priority, the question is also in Donna's message, for the assignee of the
+issue or else for the owner of the Account. When there is neither, each member of the team of the issue has it, until
+one of them takes the issue. It is there also when these people turned Donna's message off. An issue with no team
+either is in no message: the notification or the email above and the mark on the issue show it.
+
+Your choice counts for the messages that are there. When the customer reports another emergency in the same
+issue later, the channels get a new notification. When you split the issue, the email is about the
+issue that has the critical message. An Admin sets the channels in **Settings** → **Workspace** → **Internal alerts**.
+
+## Tell Aloy what each team does (Admin)
+
+1. Open **People** and select the team in the **Teams** card.
+2. Select **Edit team**.
+3. In **Issues for this team**, write what the team is responsible for, for example "Invoices, payments
+   and contracts".
+4. To choose the team for everything that fits no team, turn on **Default team**. One team has it.
+5. Select **Save changes**.
+
+A new workspace starts with the team **Support** as the default team. It has no members until you add them.
+You can rename it. To delete the default team, make another team the default first.
+
+When Aloy cannot read an issue, for example because the customer sent only a picture, the default team
+gets it after 10 minutes. When the customer writes more, Aloy can still find a better team.
+
+## Take an issue that nobody owns
+
+When a team gets an issue that nobody owns, Aloy asks its people in Slack. The question goes to the
+channels of the team that an Admin linked to the team and confirmed for **Triage**. With no such
+channel, or when nobody of the team is available, all confirmed team channels get it.
+
+Select **Claim** in the message, or assign the issue to yourself in Aloy. The first person gets it. The next
+one reads who has it. Aloy never assigns an issue to a person by itself, and it asks nobody about an
+issue that has an owner.
+
+## What stays the same
+
+Aloy never closes an issue, never moves it to **On hold** and never answers the customer because of a
+priority.

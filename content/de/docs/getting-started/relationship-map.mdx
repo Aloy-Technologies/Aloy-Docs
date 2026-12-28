@@ -1,0 +1,75 @@
+---
+title: Die Personen eines Kunden auf der Relationship map sehen
+description: "Die Relationship map zeigt, wer bei einem Kunden Einfluss hat, wie gut es um jede Person steht, wie sie sich bewegt hat und wie alle verbunden sind. Lies, was jedes Zeichen bedeutet und wie du es änderst."
+releaseFlag: atlas_scores
+---
+
+Die **Relationship map** beantwortet eine Frage: Wer sind die Personen bei diesem Kunden, und wie stehen wir zu jeder von ihnen?
+Öffne einen Account und wähle den Tab **Humans**. Links steht die Liste der Personen, daneben die Karte.
+
+{/* screenshot needed: Account, tab Humans, the list of the people and the Relationship map with one person selected */}
+
+## Die Karte lesen
+
+| Was du siehst | Was es bedeutet |
+|---|---|
+| **Von links nach rechts** | Die Health der Person, von 0 bis 100. Der Balken darunter sagt **Poor**, **Mixed** oder **Healthy** |
+| **Von oben nach unten** | Der Einfluss: **High**, **Mid** oder **Low**. Er kommt aus der **Buying role** |
+| **Ein größeres Bild** | Mehr Einfluss |
+| **Der Ring um ein Bild** | Die Health von heute, als Teil von 100 |
+| **Punkte, die bei einer Person enden** | Woher die Person kommt. Die Punkte beginnen bei ihrer früheren Health |
+| **No score yet** | Aloy weiß über diese Person zu wenig für eine Health |
+| **Ein graues Bild mit einem Kreuz** | Die Person hat die Firma verlassen. Sie bleibt 90 Tage auf der Karte |
+
+Woraus die Health einer Person entsteht, steht in [Was Vibe und Health bedeuten](/de/docs/getting-started/vibe/).
+
+Die Karte hat Platz für 24 Personen. Hat ein Kunde mehr, zeigt sie die mit dem meisten Einfluss, und die
+Liste enthält alle.
+
+## Personen auf der Karte ausblenden
+
+Wähle das Auge in der Zeile einer Person, um sie mit ihren Punkten und Linien von der Karte zu nehmen. In der Liste bleibt sie, mit einem
+durchgestrichenen Auge. Wähle es noch einmal, um sie zurückzuholen, oder wähle oben auf der Karte **Show all**.
+
+Nur Personen auf der Karte und Personen, die du ausgeblendet hast, haben ein Auge. Was du ausblendest, ist nur für dich ausgeblendet, bei diesem Account und in diesem Browser. Es ändert keine Zahl.
+
+## Sehen, wie sich die Personen bewegt haben
+
+Wähle oben auf der Karte **30d** oder **90d** für die Bewegung der letzten 30 oder 90 Tage, oder **Now**, um sie auszublenden.
+Eine Person hat keine Punkte, wenn sich ihre Health um weniger als 3 Punkte bewegt hat oder Aloy damals keine Health für sie hatte.
+
+## Den Grund sehen
+
+Bewege den Mauszeiger über eine Person. Du siehst die Rolle, die Health, das Vibe, das Risk, den letzten Grund und wie weit sich die Health bewegt hat.
+
+## Die Seite einer Person öffnen
+
+Wähle den Pfeil neben einem Namen. Er steht in der Liste, in der Karte einer Person auf der Relationship map und unter **Humans** rechts im Tab **Overview**.
+E-Mail, Jobtitel und Memory stehen auf dieser Seite.
+
+## Beziehungen sehen und ändern
+
+Wähle eine Person auf der Karte oder in der Liste. Linien zeigen, wie diese Person verbunden ist: **Reports to**, **Manages** oder
+**Works with**. Eine grüne Linie ist eine gute Beziehung, eine dunkle ist neutral, und bei einer roten gibt es Spannungen. Der Pfeil zeigt auf die Führungskraft.
+Hat eine Linie keinen Platz für ihre Worte, bewege den Mauszeiger über die andere Person, um sie zu lesen.
+
+1. Wähle **Edit relations** unter der Karte.
+2. Wähle eine Person, die Art der Beziehung und wie gut die beiden miteinander auskommen.
+3. Wähle **Save changes**.
+
+Nur dein Team trägt Beziehungen ein. Aloy rät sie nie, und sie ändern keine Zahl.
+
+## Die Buying role setzen
+
+Wähle in der Liste die Rolle unter dem Namen einer Person und dann eine andere. Die Person wechselt in die Reihe der neuen Rolle,
+und die Health des Accounts zählt sie danach: siehe
+[Wie Aloy die Health eines Accounts berechnet](/de/docs/getting-started/account-health/).
+
+Eine **Shared mailbox**, zum Beispiel billing@, ist keine einzelne Person und hat deshalb keine Rolle.
+
+## Jemand hat die Firma verlassen
+
+Personen, die gegangen sind, sind auf der Karte grau und stehen am Ende der Liste unter **Left the company**. Wähle eine, um zu sehen, wann sie gegangen ist und wann sie in den Papierkorb kommt.
+
+- **Details** zeigt E-Mail, Jobtitel, letztes Gespräch, offene Issues und Memory.
+- **Bring back** ist für einen Fehler: Die Person ist wieder ein Kontakt des Accounts.

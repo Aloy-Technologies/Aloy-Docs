@@ -1,0 +1,121 @@
+---
+title: Add a check-in with a customer
+description: "Upload the transcript of a call or answer three questions. Aloy finds the warnings and the promises. Name a speaker, correct the Account, delete and restore a meeting."
+releaseFlag: atlas_meetings
+---
+
+After a call or a visit with a customer, bring it into Aloy. Upload the text file of your notetaker, or
+answer three questions when you have no file. Aloy then shows the call on the Account as a
+**Meeting**, next to the Conversations. A Meeting is no Conversation: it opens no Issue and the customer
+sees nothing.
+
+## Before you upload
+
+- Only upload calls where everyone knew about the recording.
+- Everyone in your Aloy Workspace can read it.
+- Aloy reads text files: `.vtt`, `.srt`, `.txt` and `.md`, up to 2 MB. It takes no audio, video, PDF or
+  Word file. Most notetakers can export the transcript as a text file.
+- The file needs the names of the speakers. Without them Aloy does not know who said what.
+
+Aloy reads the file once and does not keep it. Only the transcript stays.
+
+## Upload the transcript of a call
+
+1. Open the Account and find **Meetings** in the **Overview**.
+2. Select **Add a check-in**, then **Upload the transcript**.
+3. Choose the file, or drop it.
+4. Set when the call was. A date like "by Friday" follows this day.
+5. Select **Upload**.
+
+{/* screenshot needed: Account, tab Overview, dialog Add a check-in with a chosen file */}
+
+You can also give the file to Donna. In a session with Donna, select **Add a check-in** below the text
+field. She asks you which Account the call belongs to, and nothing changes until you choose.
+
+## Read the result
+
+Each Meeting has one short result, for example "2 warnings, 1 promise. Check 1." Select it to
+see:
+
+- **Needs you**: the questions that Aloy does not decide alone. They are first, each with its answers. See
+  [Answer a question](#answer-a-question).
+- **Warnings**: the exact words, who said them and when in the call. When somebody tells what a
+  colleague thinks, the warning says **Reported by**. When Aloy is not certain, or does not know who
+  spoke, the Account asks you **Please check**.
+- **Promises**: what your Teammates promised, with the date.
+- **Transcript**: the whole call, with the time.
+
+The warnings and the promises also show in **Warnings** and **Promises** of the Account, and the call in
+its **Timeline** under the filter **Meetings**.
+
+When Aloy could not read a call, or only a part of it, the result says so. The transcript is saved, and
+Aloy tries again by itself when the result says that. What it found in the first part counts already. You
+can answer the three questions in the meantime.
+
+Sometimes nobody can read one part of a long call, for example because the check that hides names does not
+work for it. After three failed tries, or after a day of waiting, Aloy leaves this part out and reads the rest.
+The result then names the minutes that are missing, and the three questions are for them.
+
+## Answer a question
+
+A Meeting with the mark **Needs you** waits for you, in the list and when you open it. Donna's suggestions
+and her question about the Account have the same mark. An answered question goes at once and leaves its result with **Undo**.
+
+The Teammate who added the call also gets each question in Donna's message, for 14 days. When this
+Teammate does not work with you any more, the owner of the Account gets it. One answer ends it in both places.
+
+| Aloy asks | What you can do |
+|---|---|
+| Who a speaker is | Select the name that Aloy suggests, or **Say who it is**. |
+| A Teammate reported a concern or a promise, and the transcript does not have it | **Keep it** when it is right. If you reported it, **Change my answers**. If not, **No, it is not right** removes the promise, or the reported concern stops to count. The warning then goes away, unless another source gives it too. If the reporter writes other words later, Aloy asks again. |
+| Two promises have the same day | **Yes, one promise** removes the one of this call. **No, two promises** keeps both. |
+| Somebody said a new date, and Aloy does not know for which promise | **Choose the promise** gives it the new date. You can also add **Another promise** with its own name. It then belongs to this call like the others. **No promise** changes nothing. |
+
+## Name a speaker
+
+Aloy connects a name in the file with a Contact or a Teammate only when it is clear. Any other person is
+an **unknown speaker**, and Aloy adds no warning about them as a person.
+
+1. Open the Meeting.
+2. Under **Needs you**, select the name that Aloy suggests, or **Say who it is**. You can also select a
+   name in the transcript.
+3. Choose a Contact, a Teammate or **Nobody that we know**, and select **Save**.
+
+Aloy checks what this person said again. No sentence counts twice.
+
+When an Admin erases a person, Aloy removes their words from every Meeting. An unknown speaker with only
+a part of the name, such as "Sarah", can be somebody else. Aloy keeps these words and lists the Meeting
+under **Check these by hand**.
+
+## Answer three questions instead
+
+1. Select **Add a check-in**, then **Answer three questions**.
+2. Set when the call was and who took part from the customer.
+3. Answer how the relationship was, if the customer raised a concern or a plan, and if you promised
+   anything. You can skip each question.
+4. Select **Save**.
+
+Your answers count as your report, not as the words of the customer. Leave out illness, family and other
+private matters.
+
+If you get the file later, upload it for the same call. Aloy compares it with your answers and counts
+nothing twice. When the transcript does not have something that you reported, Aloy asks if it is right. Each
+Teammate can answer.
+
+## Correct, delete and restore
+
+Everything has a way back. Every Teammate can do this in the menu of the Meeting:
+
+- **Edit title and time** when the date is wrong. The dates of the promises follow it.
+- **Move to another account** when the call belongs to another customer. Its warnings and promises
+  go with it.
+- **Delete** moves the Meeting to the Trash. Its warnings and promises stop to count, except for what
+  the customer or a Teammate also wrote in a message. You can restore it for 90 days in **Settings**,
+  **AI & agents**, **Shared messages**. After that, it is deleted forever.
+
+## Choose what Donna may do
+
+An Admin decides in **Settings**, **AI & agents**, **Shared messages**, **What Donna may do**, if Donna
+adds warnings and promises **Automatically**, after **Ask first**, or **Never**. This is for a file that you give
+to Donna. In a file that you upload on the Account page, Aloy always looks for both. Donna creates no Tasks from
+a call yet, so **Create tasks** changes nothing today.

@@ -49,6 +49,23 @@ on the customer.
 Google adds a "To unsubscribe from this group…" footer to each email that the group passes on.
 Your customers never see it, so Aloy removes it from the issue.
 
+## Answer from your own mailbox
+
+You can answer a customer from your own mailbox, for example with **Reply to all**. Keep your support address in
+**To** or **Cc**. Aloy stores your email on the issue as your reply, and the issue waits on the customer. Aloy does
+not send it again. The customer must be in **To** or **Cc** too: when you forward the email to a colleague or a
+partner, the customer still waits for your answer.
+
+Write from the email address of your Aloy account. Your email provider must also prove that the email comes from your
+domain (DMARC, DKIM or SPF). Without that proof Aloy handles the email as one from a customer, because anybody can
+write your address into an email.
+
+A teammate is no customer, so Aloy makes no contact for you. When you start a new email to a customer with your support
+address in copy, or forward an email to your support address, Aloy opens an issue that has no contact yet.
+
+When your support address is a Google Group or another mailing list, your email comes to Aloy over the list, and the
+list proves only itself. Aloy then handles it as one from a customer. Answer in Aloy instead.
+
 ## Send a test email
 
 1. In step 3 of the panel, select **Send one for me**. Aloy sends a test email to your

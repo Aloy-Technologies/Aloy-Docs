@@ -1,0 +1,153 @@
+---
+title: Wer eine Benachrichtigung über eine Warnung bekommt
+description: "Wenn ein Kunde etwas Ernstes schreibt, benachrichtigt Aloy einmal den Owner des Accounts. Lies, wer die Benachrichtigung bekommt, wohin sie geht und wie du siehst, was passiert ist."
+releaseFlag: atlas_warning_alerts
+---
+
+Wenn ein Kunde etwas Ernstes schreibt, zum Beispiel "We're considering alternatives.", zeigt Aloy
+eine Warnung am Account. Aloy sagt es außerdem einer Person in deinem Team, einmal. So erfährt es
+die richtige Person, und niemand muss jeden Account beobachten.
+
+Eine Benachrichtigung geht nur an einen internen Slack-Kanal, den ein Admin bestätigt hat. Aloy
+sendet für eine Warnung keine E-Mail, und es sendet nichts an den Kunden.
+
+## Wann Aloy eine Benachrichtigung sendet
+
+- Eine ernste Warnung ist für einen Kunden neu, zum Beispiel **Considering alternatives**, **Very
+  unhappy** oder **Lost trust in us**.
+- Eine Änderung, die du heute kennen musst: **Our contact leaves**, **Somebody new looks at the
+  contract**, **Cancels a product** oder **Wants fewer seats** ab 10 % der Plätze. Wenn Aloy nicht weiß,
+  wie viele Plätze der Kunde hat, sagt es dir auch Bescheid.
+- Ein Kunde ist zum zweiten Mal in 30 Tagen **Frustrated** oder **Disappointed**, oder zwei Personen eines
+  Kunden haben in 30 Tagen dasselbe Problem. Das erste Mal steht nur am Account.
+- Ein Kunde sagt, dass ihr eine Zusage verpasst habt. Der Teammate, der sie gemacht hat, bekommt die
+  Benachrichtigung. Wenn niemand die Zusage in Aloy festgehalten hat, bekommt sie der Owner des Accounts.
+- Eine Warnung wird stärker: Der Kunde schreibt etwas Ernsteres als zuvor, oder das, wovor er gewarnt
+  hat, ist passiert. Das ist eine weitere Benachrichtigung.
+
+Wenn eine Message zwei davon hat, bekommst du eine Benachrichtigung, die beide nennt. Eine Warnung, bei
+der Aloy nicht sicher ist, wartet auf die Antwort zu **Please check**. Die Benachrichtigung geht nach
+**Yes, real** hinaus.
+
+Aloy sendet keine Benachrichtigung, wenn der Kunde dasselbe wiederholt, für eine Kopie einer
+Message, für einen Import alter Messages, für eine Warnung, die ein Teammate als falsch markiert
+hat, bevor die Benachrichtigung hinausging, und für eine Warnung, die schon da war, bevor die
+Benachrichtigungen für deinen Workspace eingeschaltet wurden. Ein Kunde, der aktuell kein Kunde
+ist, zum Beispiel ein Interessent, bekommt eine Warnung, aber keine Benachrichtigung.
+
+## Wer sie bekommt
+
+Aloy fragt in dieser Reihenfolge und hört bei der ersten Person auf, die jetzt darauf schauen kann:
+
+1. Der **Owner** des Accounts.
+2. Die Vertretung des Owners, wenn der Owner nicht verfügbar ist.
+3. Der **Co-owner** des Accounts, und dann die Vertretung des Co-owners.
+
+Ein Teammate ist nicht verfügbar, solange seine Availability **Unavailable** ist, zum Beispiel bei
+Abwesenheit. **After hours** und **Away** zählen nicht: Der Owner bekommt die Benachrichtigung
+trotzdem. Lies [Mit deinem Team auf People arbeiten](/de/docs/getting-started/people/) zur
+Availability.
+
+Jede Person hat eine Vertretung, und eine Vertretung gibt die Benachrichtigung nicht weiter.
+Niemand wird zweimal gefragt. Zwei Teammates, die sich gegenseitig vertreten, bilden also keine
+Schleife. Eine Person, die Owner und Vertretung ist, erfährt es einmal.
+
+Hat der Kunde noch keinen Account, geht die Warnung mit dem Issue. Der Assignee des Issues bekommt
+sie, und der bestätigte Triage-Kanal des Teams des Issues. Hat das Issue kein Team, oder hat das
+Team keinen bestätigten Kanal oder niemanden, der sie jetzt ansehen kann, bekommt sie jeder
+bestätigte Team-Kanal für Triage. Bekommt der Kunde später einen Account, sendet Aloy keine zweite
+Benachrichtigung.
+
+Eine Benachrichtigung ändert nie den Owner eines Accounts oder den Assignee eines Issues, und sie
+gibt niemandem mehr Zugriff. Ein neuer Owner bekommt eine Benachrichtigung, die der alte
+Owner bekommen hat, nicht noch einmal.
+
+## Eine Warnung, die du noch nicht gesehen hast
+
+Aloy sendet eine Benachrichtigung für eine Warnung und sendet sie nicht noch einmal. Sagst du nicht, dass du
+sie gesehen hast, steht die Warnung ab dem nächsten Morgen als eine Zeile in Donnas Nachricht,
+7 Tage lang ab dem Tag, an dem sie dich zuerst erreicht hat. Hat dich keine Benachrichtigung erreicht, zum
+Beispiel weil du keinen Kanal hast, bleibt die Zeile, bis du Aloy öffnest. Dann beginnen die 7 Tage.
+
+Die Nachricht hat höchstens drei solche Zeilen. Zuerst kommt, was dich noch nicht erreicht hat, dann die
+ernsteste Warnung.
+
+Wähle **I have seen it** (Ich habe es gesehen) in Donnas Nachricht oder in der Karte **Warnings** am
+Account. Die Zeile endet dann für dich. Die Warnung bleibt und zählt weiter, und die Karte sagt, wer sie
+gesehen hat. Neben deinem Namen steht **Undo**. Wird die Warnung stärker, sagt Aloy es dir noch einmal.
+
+Eine Warnung kann auch vorbei sein und dann wieder zählen, zum Beispiel weil ein Teammate sie als falsch
+markiert hat und das eine Woche später zurücknimmt. Sind die 7 Tage dann schon vorbei, sagt Aloy es dir noch
+einmal: eine Benachrichtigung und 7 Tage lang eine Zeile, auch wenn du die Warnung vorher gesehen hattest. Der
+Teammate, der es zurücknimmt, bekommt nur die Zeile. Nimmt ein Teammate einen falschen Klick am selben Tag
+zurück, hört es niemand noch einmal. War eine Warnung vorbei, bevor jemand von ihr gehört hat, ist sie für
+dich neu, wenn sie zählt. Du hörst sie dann sofort.
+
+Deaktiviert ein Admin einen Teammate, der die Zeile hatte, bekommt sie die nächste Person in der Reihenfolge
+oben, 7 Tage lang: zuerst die Vertretung dieses Teammates, dann der Co-owner, dann der Assignee des Issues.
+Gibt es niemanden davon, bekommt niemand die Zeile, bis der Account einen neuen Owner hat. Eine zweite
+Benachrichtigung gibt es nicht.
+
+Du kannst Donnas Nachricht für dich ausschalten. Das stoppt die Benachrichtigung einer ernsten Warnung zu
+deinem eigenen Account nicht. Hat dich keine Benachrichtigung erreicht, zeigt Donna diese Warnung im Panel,
+auch wenn Donnas Nachricht aus ist. Das gilt auch, wenn Slack die Nachricht nicht bestätigt hat. Dann
+kannst du dort eine Warnung sehen, die auch in deinem Kanal steht.
+
+{/* screenshot needed: Account, card Warnings, one serious warning with "Seen by you" and Undo */}
+
+## Wohin sie geht
+
+- In den **eigenen Kanal** der Person, die sie bekommt.
+- In jeden **Alerts**-Kanal deines Workspace.
+- Bei einem Kunden, der noch keinen Account hat: auch in die Team-Kanäle für **Triage**, wie oben
+  beschrieben.
+
+Ein Kanal mit zwei dieser Aufgaben bekommt einen Post. Hat die Person keinen eigenen Kanal, erwähnt der
+Post im Alerts-Kanal sie.
+
+Der Post ist kurz: der Name des Accounts, die Art der Warnung und der Link **Open warning**. Er
+enthält keine Worte des Kunden, keinen Namen eines Contacts und keine Zahl.
+
+Aloy prüft jeden Kanal beim Senden noch einmal. Ein Kanal, den jetzt Personen außerhalb deiner
+Firma lesen können, ein archivierter Kanal oder ein Kanal, aus dem Aloy entfernt wurde, bekommt
+nichts.
+
+## Kanäle und Vertretungen setzen (Admin)
+
+1. Öffne **Settings** → **Workspace** → **Internal alerts**. Der Tab **Channels** ist offen.
+2. Wähle in der Karte **Alerts** **Add channel**, wähle einen Kanal und bestätige ihn.
+3. Wähle in der Karte **Triage** **Add own channel** für jeden Teammate, der Accounts besitzt,
+   wähle den Kanal und den Teammate, und bestätige ihn.
+4. Öffne den Tab **Backups** und wähle für jeden Teammate eine Vertretung.
+
+Jeder Teammate kann die Seite lesen. Nur ein Admin ändert sie. Bis ein Kanal bestätigt ist, bleibt
+eine Warnung in Aloy, und die Warnung sagt, dass niemand benachrichtigt wurde.
+
+## Sehen, wer benachrichtigt wurde
+
+Öffne den Account und suche im Tab **Overview** die Karte **Warnings**. Unter den Worten des
+Kunden zeigt jede Warnung ihre Benachrichtigung:
+
+- den Zustand: **Delivered**, **Partly delivered**, **Waiting**, **Retrying** oder **Not sent**;
+- wer sie bekommen hat und warum, zum Beispiel "Lisa is unavailable, so it went to James in #alerts-james.";
+- die Zeit;
+- **Route**: jede Person, die Aloy gefragt hat, in der Reihenfolge, und jeden Kanal mit dem, was
+  dort passiert ist.
+
+**Not sent** steht immer mit dem Grund, zum Beispiel, dass kein Kanal bestätigt ist. Aloy zeigt
+nie **Delivered**, bevor ein Kanal den Post bestätigt hat.
+
+**Delivered** heißt auch, dass die Person sie hat. Schlägt der eigene Kanal der Person fehl und hat
+nur der Alerts-Kanal den Post, ist der Zustand **Partly delivered**. Beim nächsten Versuch bekommt
+die Person, die dann Owner oder Vertretung ist, sie in ihrem eigenen Kanal, auch wenn ein Admin ihr
+inzwischen einen neuen Kanal gegeben hat. Der Alerts-Kanal bekommt keinen zweiten Post.
+
+Schlägt ein Kanal fehl, versucht Aloy diesen Kanal von selbst noch einige Male. Ein Kanal, der den
+Post schon hat, bekommt keinen zweiten. Gibt Slack keine Antwort, kann Aloy nicht wissen, ob der
+Post angekommen ist. Aloy sendet dann keinen zweiten Post, und der Kanal erscheint als
+fehlgeschlagen.
+
+Eine Warnung, die keine Benachrichtigung bekommen hat, bekommt auch später keine, auch wenn du
+danach einen Kanal bestätigst. Sie bleibt in der Karte **Warnings**.
+
+{/* screenshot needed: Account, tab Overview, card Warnings with a delivered notification, the sentence who got it, and the open Route */}

@@ -1,0 +1,67 @@
+---
+title: Donna mit Agent context von deinem Unternehmen erzählen
+description: "Agent context ist das Hintergrundwissen, das Donna liest, bevor sie dir antwortet. Schreib für den ganzen Workspace, was ihr verkauft, oder nur für dich, wie du gern arbeitest, und sieh, wer es ändern kann."
+---
+
+import { Steps } from '@astrojs/starlight/components';
+
+Donna kennt deine Accounts und Issues, aber nicht, was ihr verkauft, welche Wörter ihr benutzt oder was dein Team nie zusagt.
+Schreib es einmal in **Agent context**. Donna liest es, bevor sie eine Anfrage beantwortet, und du musst es nicht wiederholen.
+
+Du findest es in **Settings**, **AI & agents**, **Agent context**. Es gibt zwei Tabs:
+
+| Tab | Was hierher gehört | Wer es sieht | Wer es ändert |
+|---|---|---|---|
+| **Workspace** | Was für das ganze Team gilt: euer Produkt, eure Kunden, eure Regeln im Support. | Alle Teammates im Workspace. | Admins. Andere Teammates schlagen neuen Kontext vor. |
+| **Personal** | Wie du gern arbeitest, zum Beispiel "Antworte in kurzen Listen." | Nur du. Auch ein Admin sieht es nicht. | Nur du. |
+
+## Kontext hinzufügen
+
+<Steps>
+
+1. Öffne **Settings**, **AI & agents**, **Agent context** und wähle **Add context**.
+2. Gib ihm einen Namen, zum Beispiel "Regeln im Support".
+3. Schreib den Text. Für den Anfang gibt es Vorlagen: **Company information** (Unternehmen), **Ideal customer profile**
+   (idealer Kunde), **Email writing style** (Stil eurer E-Mails) und **Support policies** (Regeln im Support).
+4. Schalte **Only for me** ein, wenn es darum geht, wie du arbeitest. Lass es aus, wenn es für das ganze Team gilt.
+5. Wähle **Save context**.
+
+</Steps>
+
+{/* screenshot needed: Settings › Agent context, tab Workspace with three contexts, and the panel Add context open */}
+
+Donna nutzt den neuen Text ab der nächsten Anfrage.
+
+## Kontext für den Workspace vorschlagen
+
+Du bist kein Admin und willst etwas für das ganze Team hinzufügen? Lass **Only for me** aus und wähle **Send to the Admins**.
+Donna liest einen Vorschlag erst, wenn ein Admin zustimmt.
+
+Auch Donna schlägt Kontext vor, zum Beispiel wenn du sie bittest, sich eine Regel deines Teams zu merken. Sie speichert ihn nie
+selbst.
+
+Ein Admin findet beides im Tab **Workspace** in der Karte **Waiting for approval**. Der Admin kann den Text vorher ändern und wählt
+dann **Approve** oder **Reject**. Ein Vorschlag, den niemand beantwortet, endet nach 14 Tagen.
+
+## Kontext ändern oder löschen
+
+Öffne einen Kontext, ändere ihn und wähle **Save changes**. Mit **Delete** löschst du ihn. Ein paar Sekunden lang holt **Undo** ihn
+zurück.
+
+Ein Teammate ohne Admin-Rolle kann den Kontext des Workspace öffnen und lesen, aber nicht ändern.
+
+## Wer es liest
+
+- **Den Tab Workspace liest Donna** bei den Anfragen aller Teammates.
+- **Den Tab Personal liest Donna** nur bei deinen eigenen Anfragen, nie bei denen eines anderen Teammates.
+- **Kunden sehen es nie.** Wenn Donna den Entwurf einer Antwort an einen Kunden schreibt, nutzt sie nur die Unterhaltung im Issue
+  und eure veröffentlichten Artikel in der Knowledge Base, nicht Agent context. Wenn du Donna um einen Entwurf bittest, sag
+  dazu, wie er sein soll, zum Beispiel "kürzer".
+
+## Kontext schreiben, der hilft
+
+- **Der wichtigste Satz kommt zuerst.** Donna liest die ersten 600 Zeichen jedes Texts. Ist er länger, sagt Aloy das unter dem Text.
+- **Ein Thema pro Kontext.** Drei kurze helfen mehr als ein langer.
+- **Schreib Fakten und Regeln**, zum Beispiel "Wir sagen nie ein Lieferdatum zu" und nicht "Vorsicht mit Terminen".
+- **Lass einzelne Kunden weg.** Ein Fakt über einen Kunden gehört in den Tab **Memory** des Accounts, und wie man mit einer Person
+  arbeitet, in den Tab **Memory** des Contacts. Donna liest es, wenn es in deiner Anfrage um sie geht.

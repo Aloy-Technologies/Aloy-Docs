@@ -1,0 +1,131 @@
+---
+title: Issues gruppieren und allen Kunden auf einmal antworten
+description: Fasse Issues mit derselben Ursache unter einer Issue Group zusammen, besprich das Problem an einem Ort und sende eine Antwort in den Slack- oder E-Mail-Thread jedes Kunden.
+releaseFlag: atlas_conversations
+---
+
+Wenn mehrere Kunden dasselbe Problem melden, fasst du ihre Issues in einer **Issue Group**
+zusammen. Die Gruppe ist ein übergeordnetes Issue: Sie hat eine eigene Nummer, einen eigenen
+Status, eine zuständige Person, Notizen und interne Threads. Die Issues der Kunden sind ihre
+**Child Issues**. Jedes Child Issue behält seinen Kunden, seinen Thread und seinen Status.
+
+Aus der Gruppe sendest du eine **Sammelantwort** (**Bulk reply**) an alle Kunden. Jeder Kunde
+bekommt sie in seinem eigenen Thread und sieht die anderen Kunden nie. Jede Gruppe legt ein
+Teammate an. Aloy schlägt nur ähnliche Issues vor; es nimmt nie von selbst ein Issue in eine Gruppe
+auf.
+
+Jeder Teammate kann mit Gruppen arbeiten.
+
+## Eine Gruppe finden
+
+Die Seite Issues zeigt die Gruppe anstelle ihrer Child Issues.
+
+- **Board:** Eine Gruppe sieht aus wie ein Stapel Karten mit blauem Kopf, **Issue Group**. **+3**
+  heißt, dass sie drei Child Issues hat. Die Karte zeigt auch, wie viele Accounts betroffen und wie viele Child Issues offen sind, und
+  die Zeit für den Kunden, der als Nächster eine erste Antwort braucht.
+- **Liste:** Eine Gruppe ist eine Zeile mit derselben Zahl.
+
+Suchst oder filterst du nach einem ihrer Kunden, erscheint die Gruppe ebenfalls.
+
+Wähle eine Gruppe, um sie zu öffnen. Die Seite ist aufgebaut wie jedes andere Issue. Ein Child Issue
+öffnest du unter **Child Issues** im Panel rechts. Im Child Issue führt dich **Parent Issue** oben im
+Panel zurück zur Gruppe.
+
+## Eine Gruppe anlegen
+
+**Auf der Seite Issues:**
+
+1. Hake die Issues mit derselben Ursache an.
+2. Wähle in der Leiste unten **Group** und dann **New group from … Issues**.
+3. Gib der Gruppe einen Namen, wähle ihre **Column** und lege sie an.
+
+**Aus einem Issue:**
+
+1. Öffne das Issue und finde **Parent Issue** im Panel rechts.
+2. Wähle **New group from this Issue**, gib der Gruppe einen Namen und wähle ihre **Column**.
+3. Hake unter **Add similar Issues** die Issues mit derselben Ursache an.
+4. Lege die Gruppe an.
+
+## Child Issues hinzufügen, verschieben und entfernen
+
+Ein Issue ist immer nur in einer Gruppe, und eine Gruppe kann nicht in einer anderen Gruppe sein.
+
+- **Hinzufügen:** Öffne die Gruppe und wähle **Add child Issue** unter **Child Issues**. Oder hake
+  auf der Seite Issues die Issues an, wähle in der Leiste unten **Group** und dann **Add to a
+  group**. Oder wähle in einem Issue **Add to group**.
+- **Verschieben:** Wähle im Issue **Move to another group**, dann die Gruppe und **Move here**.
+  Wenn du ein Issue hinzufügst, das schon in einer anderen Gruppe ist, sagt Aloy dir das zuerst.
+- **Entfernen:** Wähle im Issue **Remove from group**. Oder nutze die Schaltfläche zum Entfernen in
+  der Liste der Child Issues. Das Issue selbst bleibt, wie es ist.
+
+Das Gruppieren sendet nie etwas an einen Kunden.
+
+## Mit deinem Team am Problem arbeiten
+
+Eine Gruppe funktioniert wie jedes Issue. Weise sie zu, setze die Priorität, füge Tags hinzu,
+schreibe interne Notizen und starte interne Threads. Kunden sehen davon nichts.
+
+## Eine Sammelantwort senden
+
+1. Öffne die Gruppe. Im Antwortfeld ist **Reply to all customers** ausgewählt.
+2. Schreibe die Antwort und wähle **Review and send**. Noch wird nichts gesendet.
+3. Prüfe die Liste:
+   - **Gets the reply** listet jeden Kunden-Thread. Entferne den Haken, um einen auszulassen.
+   - **Does not get it** listet die anderen mit dem Grund.
+   - **No customer thread** listet Child Issues ohne Conversation.
+   - Unter dem Text siehst du die Signatur, die mit den E-Mails rausgeht, wenn dein Workspace eine
+     nutzt. Ein Slack-Thread bekommt keine Signatur.
+4. Wähle **Send to** mit der Anzahl der Kunden-Threads. Um zum Text zurückzugehen, wähle **Not
+   yet**.
+
+Die Antwort geht in den Slack- oder E-Mail-Thread jedes Kunden, in deinem Namen. Sie steht auch
+in jedem Child Issue, das sie bekommen hat, mit **Bulk reply from** und der Nummer der Gruppe. Wenn sich die
+Gruppe geändert hat, während du die Liste geprüft hast, sendet Aloy nichts und zeigt dir zuerst die
+neue Liste.
+
+:::caution[Du kannst eine Sammelantwort nicht zurückholen]
+Nachdem du **Send to** gewählt hast, sendet Aloy die Antwort. Lies den Text vorher noch einmal.
+:::
+
+## Das Ergebnis prüfen
+
+Der Tab **Bulk replies** zeigt jede Antwort mit ihrem Ergebnis. Wähle **Delivery details**, um jeden
+Kunden zu sehen:
+
+- **Sent**: Die Antwort ist im Thread angekommen.
+- **Failed**: Die Antwort ging nicht raus. Wähle **Retry** mit der Anzahl der fehlgeschlagenen
+  Threads. Aloy sendet nur an diese, nie noch einmal an Kunden, die die Antwort schon haben.
+- **Not sent**: Der Thread konnte die Antwort nicht bekommen. Die Zeile zeigt den Grund.
+- **Result unknown**: Aloy weiß nicht, ob die Antwort angekommen ist, und sendet sie nie von selbst
+  noch einmal. Sieh im Thread nach und wähle dann **It arrived** oder **It did not arrive**. Nach
+  **It did not arrive** kannst du es erneut versuchen.
+
+Im selben Fenster kannst du die Child Issues schließen, die die Antwort bekommen haben.
+
+## Eine Gruppe schließen
+
+Schließe die Gruppe wie jedes andere Issue. Wenn Child Issues offen sind, fragt Aloy, was passieren
+soll:
+
+- **Close the group only** lässt die Child Issues offen.
+- **Close all** schließt die Gruppe und ihre offenen Child Issues.
+
+Kein Kunde bekommt eine Nachricht. Ein paar Sekunden lang kannst du **Undo** wählen. Wenn du die
+Karte einer Gruppe auf dem Board ziehst, bewegt sich nur die Gruppe.
+
+## Vorschläge nutzen
+
+Aloy vergleicht den Wortlaut von Issues und schlägt eine Gruppe vor, wenn er ähnlich ist. Du siehst
+den Vorschlag im Issue als **Aloy suggests this group** und in der Gruppe unter **Similar Issues**.
+Der Vorschlag im Issue nennt die Accounts, die schon in der Gruppe sind. Über jeden Vorschlag
+entscheidet ein Teammate.
+
+Aloy vergleicht auch ein Issue, das ein Teammate von Hand erstellt. Dafür nutzt Aloy den Titel und die
+Beschreibung.
+
+- **Add to group** (im Issue) oder **Add** (in der Gruppe) nimmt ihn an. Wenn das Issue in einer
+  anderen Gruppe ist, siehst du stattdessen **Move here**.
+- **Not similar** entfernt den Vorschlag. Aloy schlägt dieselbe Kombination nicht noch einmal vor.
+
+Ein Admin kann die Vorschläge ein- oder ausschalten. Öffne **Settings** → **Workspace** →
+**General** und finde den Schalter **Similar Issues**.

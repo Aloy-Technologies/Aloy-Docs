@@ -1,0 +1,142 @@
+---
+title: Read and correct a warning
+description: "Aloy catches when a customer says that they may leave or are unhappy. See the warning with the exact words on the Account, end it when it is over, and mark it incorrect when Aloy understood it wrongly."
+releaseFlag: atlas_warnings
+---
+
+A customer sometimes writes that they may leave, for example "We're considering alternatives."
+Aloy reads the Messages that customers send and catches such a sentence. It shows it as a **warning**
+on the Account, with the exact words, so that you can act before the customer decides.
+
+## What Aloy catches
+
+**Warnings** say that the customer may leave or is unhappy:
+
+| Name in Aloy | What the customer says |
+|---|---|
+| **May switch if nothing changes** | They leave if a problem stays or happens again. |
+| **Preparing to leave** | They ask for an export of everything or for the way to cancel. |
+| **Reconsidering the subscription** | They are not sure that they renew. |
+| **Considering alternatives** | They look at other products. |
+| **Testing a competitor** | They try another product now. |
+| **Decided to leave** | They leave you. |
+| **Reported decision to leave** | Somebody else says that they leave you. |
+| **Stays only because a change is too hard** | They renew because a move is too much work. |
+| **Threatens to stop payments or take legal steps** | They hold back a payment until something works, want their money back because something does not work, let their bank take a payment back, or speak about a lawyer. A request to correct an invoice or to pay back a double charge is no warning, and neither is a payment that waits only for the corrected invoice. |
+| **Lost trust in us** | They no longer believe what your team says. |
+| **Very unhappy** | They are angry about your product or your team. |
+| **Frustrated**, **Disappointed** | One experience with your product or your team was bad. |
+| **Says that we missed a promise** | Your team promised something and did not do it. |
+
+**Changes** say that something is different at the customer. A change is not a Risk by itself:
+
+| Name in Aloy | What the customer says |
+|---|---|
+| **Wants fewer seats** | They want to pay for fewer people. Aloy shows the numbers when they name them clearly, for example "30 of our 100 seats". |
+| **Cancels a product** | They end one product and keep the others. |
+| **Our contact leaves** | The person you talk to leaves the company. |
+| **Somebody new looks at the contract** | A new person reviews what they pay for. |
+| **Somebody doubts the value** | A person at the customer asks why they pay for you. |
+
+**Good signs** are **Wants to stay** and **Speaks for us inside**.
+
+When Aloy is not certain about a warning, it asks you first. Read
+[Answer when Aloy asks "Please check"](/en/docs/getting-started/please-check/).
+
+:::tip
+Tell Aloy what you sell, who uses it and which words you use. An Admin writes it in **Settings**,
+**AI & agents**, [**Agent context**](/en/docs/getting-started/agent-context/), on the tab **Workspace**. This context also helps Aloy to understand
+customer messages. It never makes a warning by itself, and Aloy first hides the names in it
+that it knows.
+:::
+
+## What makes no warning
+
+- A Message from a Teammate, an automatic reply, a forwarded or quoted text, or an import of old
+  Messages.
+- Words about another company or another product.
+- Illness, family, religion, politics, or a person's own job.
+
+## Where you see a warning
+
+1. Open **Accounts** and select the Account.
+2. On the tab **Overview**, find the card **Warnings**.
+
+Each warning shows:
+
+- its name, for example **Considering alternatives**;
+- how urgent it is, as a word and a color: **High risk** in red, or **Medium risk** in amber. A change
+  shows **Change**, and a good sign shows **Good sign**. A warning that no longer counts has no color;
+- **Caught by Aloy**: Aloy found it, a person did not log it. **Reported by a Teammate** means that
+  somebody in your team wrote it down after a call;
+- the exact words of the customer, as they are in the Message;
+- who wrote them, and when;
+- **Open message**: the Message in its thread, in the Issue;
+- **Next**: one sentence that says what helps now.
+
+The same card is on the tab **Overview** of the Contact who wrote the words. When the same person
+says the same thing again, also in another channel, the warning stays one warning. The count next to
+the title shows how many warnings are active, how many changes there are, and how many need your check.
+
+When somebody tells you what another person thinks, the warning says **Reported by** with the name. It
+shows on the Account and not on the person who told you, and it does not change the Risk of that person.
+When Aloy does not know the Account yet, you find it on the page of the person who told you until the
+Account is known. When the person whom it is about later says it themselves, both passages show in one
+warning.
+
+{/* screenshot needed: Account, tab Overview, card Warnings with one active warning and the words of the customer */}
+
+## Mark a warning incorrect
+
+Aloy can be wrong. The customer can mean a different company or a different product. Every Teammate
+can correct a warning.
+
+1. In the card **Warnings**, select **Mark incorrect** in the row of the warning.
+2. Write why it is incorrect. A reason is required.
+3. Select **Mark incorrect**.
+
+The warning gets the mark **Marked incorrect** and no longer counts. It stays in the card with the
+words, your name, the time and your reason, so that everybody sees what Aloy understood and who
+corrected it.
+
+To reverse it, select **Undo** in the row of the warning. The warning is active again.
+
+## When a warning is over
+
+A warning ends in three ways:
+
+- **The customer says it.** When the same person writes clearly that they stay, or that they trust you
+  again, their warnings about it end. A repair, a thank-you or a closed Issue does not end a warning.
+  When they name one of your products, only the warnings about that product end. A warning about a
+  different product stays, and so does one that names no product. The time of the words counts: a call from
+  Monday that you upload after their "We stay" of Wednesday starts no active warning.
+- **You say it.** Select **It is over** in the row of the warning, write how you know it, and select
+  **It is over**. Use this when the customer told you in person. It also works on a warning that is too old.
+- **Nobody says it again.** After 90 days a single bad experience no longer counts. Other warnings end
+  after 180 days. A decision to leave stays until somebody changes it.
+
+The warning stays in the card with the reason and the date. To bring it back, select **Undo**, or
+**Count it again** when it was too old. When the customer says the same thing later, a new warning starts
+and says that it is back.
+
+## When a warning gets stronger
+
+A customer sometimes names a condition, for example "If it happens again, we switch." When they write
+that it happened again, the warning gets stronger and shows both passages.
+
+## When the Message changes
+
+- When the customer edits the message in Slack and the sentence is gone, the warning ends. The Issue
+  shows the new text. When the new text says the same thing again, the warning stays.
+- When the Message is deleted, or the Contact is erased, the words are removed from the warning too.
+
+## The Timeline
+
+The tab **Timeline** of the Account shows when Aloy caught a warning, when it got stronger, when it
+ended and why, when a Teammate marked it incorrect (with the reason) and when a Teammate restored it.
+Select the filter **Warnings** to see only these entries.
+
+## What a warning does not do
+
+A warning sends nothing to the customer. It does not change the priority or the assignee of an
+Issue, and it does not change the owner of an Account.

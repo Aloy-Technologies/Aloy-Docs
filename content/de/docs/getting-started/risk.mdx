@@ -1,0 +1,144 @@
+---
+title: Was Risk bedeutet
+description: "Risk ist eine Stufe von 0 bis 100, die aus den aktiven Warnungen eines Kunden kommt. Lies, wo du es siehst, wie Aloy es berechnet und warum unbekannt nicht dasselbe ist wie niedrig."
+releaseFlag: atlas_scores
+---
+
+**Risk** zeigt, wie ernst die aktiven Warnungen eines Kunden sind, als Stufe von 0 bis 100. Es ist
+keine Wahrscheinlichkeit, dass der Kunde geht, und keine Prognose. Es zeigt dir, wo du zuerst
+hinschauen solltest.
+
+## Wo du es siehst
+
+Öffne einen Account oder einen Contact und suche im Tab **Overview** die Karte **Health**. Dort steht das **Risk** neben
+Health und Vibe, mit einer Linie, wie es sich geändert hat. Lass den Mauszeiger auf der Zahl stehen, um zu lesen, warum sie
+so ist: Bei einem Account ist das eine kurze Rechnung, die mit der Zahl endet. Die Worte dahinter stehen darunter in der
+Karte **Warnings**. Ein Account und seine Contacts haben jeweils ihr
+eigenes Risk.
+
+Auf dieser Seite geht es um die Warnungen und das Risk einer Person. Wie Personen und Warnungen das Risk eines
+Accounts ergeben, steht unter [Wie Aloy die Health eines Accounts berechnet](/de/docs/getting-started/account-health/).
+Wie gut die Beziehung zu einer Person ist, ist eine andere Zahl:
+[Was Vibe und Health bedeuten](/de/docs/getting-started/vibe/).
+
+{/* screenshot needed: Contact, tab Overview, card Health with Risk 85 and its explanation */}
+
+## Low, Medium und High
+
+Risk zeigt immer sein Wort und seine Farbe:
+
+| Risk | Wort | Farbe |
+|---|---|---|
+| 0 bis 19 | **Low** | Grün |
+| 20 bis 59 | **Medium** | Gelb |
+| 60 bis 100 | **High** | Rot |
+
+Die Farbe wird mit der Zahl stärker. Deshalb sieht 95 ernster aus als 85.
+
+## Wie Aloy es berechnet
+
+Jede Art von Warnung hat eine niedrigste Stufe:
+
+| Warnung | Risk mindestens |
+|---|---|
+| **Decided to leave** | 100 |
+| **Reported decision to leave** | 95 |
+| **Testing a competitor** | 90 |
+| **Considering alternatives** | 85 |
+| **Reconsidering the subscription** | 75 |
+| **Preparing to leave** | 70 |
+| **May switch if nothing changes** | 60, und 75, wenn das Genannte passiert ist |
+| **Threatens to stop payments or take legal steps** | 60 |
+| **Lost trust in us** | 60 |
+| **Very unhappy** | 40 |
+| **Frustrated**, **Disappointed** | 20 |
+| **Stays only because a change is too hard** | 20 |
+| **Missed promise**, **Says that we missed a promise** | 20 |
+
+- Bei einer Person bestimmt die höchste Warnung das Risk. Warnungen, die fast dasselbe sagen, werden nicht
+  addiert.
+- Eine zweite schlechte Erfahrung derselben Person erhöht es um 10, und jede weitere auch, bis 50. Dasselbe
+  Problem noch einmal ist keine zweite Erfahrung.
+- Jede verpasste Zusage erhöht die schlechte Erfahrung, zu der sie gehört, um 5, höchstens um 10.
+- Wenn ein Kunde an einem anderen Tag noch einmal sagt, dass er vielleicht geht, kommen 5 dazu, höchstens
+  zweimal.
+- In einem Account zählt jede Person nach ihrer Buying role. Eine ernste Warnung von jemandem, der entscheiden
+  kann, setzt das niedrigste Risk des ganzen Accounts.
+- Änderungen wie **Wants fewer seats** bewegen das Risk nicht.
+- Wenn der Kunde entschieden hat zu bleiben, ist das Risk 5. Wenn sich eine Person in ihrer Firma für euch
+  einsetzt, ist es 10. Eine Warnung zählt mehr als ein gutes Zeichen.
+- Dieselben Warnungen ergeben immer dasselbe Risk.
+
+## Sieh, wie es sich geändert hat
+
+Die Karte **Health** zeigt das Risk als Linie über die Zeit. Für die Schritte in Worten öffne das Fenster der Zahl und
+wähle **How it changed**. Jeder Schritt hat seine Zahl, sein Datum und einen Satz, der sagt,
+warum, zum Beispiel "What they warned about happened."
+
+## Frag Donna, warum
+
+Der Grund der Zahl ist immer da und kostet nichts. Wenn du mehr wissen willst und dein Workspace Donna nutzt,
+wähle **Ask Donna why** im Fenster des Risk. Das Donna-Panel öffnet sich mit einer neuen AI Session, die mit dem Account oder dem
+Contact verknüpft ist, und die Frage wird gesendet, zum Beispiel "Why is the Risk of Acme 85?" Ihre Antwort verbraucht
+Credits, wie jede andere Antwort. Text im Panel, den du noch nicht gesendet hast, bleibt dort als Entwurf.
+
+Wenn du **Ask Donna why** noch einmal wählst, während Donna arbeitet, siehst du dieselbe AI Session. Nach ihrer Antwort ist es
+eine neue Frage, die wieder Credits verbraucht.
+
+Donna sagt dir:
+
+- welche Warnung das Risk bestimmt, mit den genauen Worten, der Person und dem Tag
+- was sich zuletzt geändert hat
+- was jede Warnung beendet
+- was Aloy nicht weiß, zum Beispiel dass es keine Zahlen zur Nutzung oder kein Datum der Verlängerung hat
+- bei einem Contact, wenn du danach fragst, auch [Vibe und Health](/de/docs/getting-started/vibe/), mit dem, was diese Person gesagt hat
+
+Öffne die Zeile mit den Quellen oben in der AI Session, um zur ursprünglichen Message oder zum Gespräch zu kommen.
+Wenn eine Message gelöscht wird, steht bei ihrer Quelle **No longer available**. Wenn ein Contact endgültig gelöscht wird,
+werden auch Donnas Antworten zu Warnungen gelöscht, in denen die Worte oder der Name dieser Person stehen.
+
+Drei Dinge macht Donna nicht. Sie nennt keine Wahrscheinlichkeit in Prozent, dass ein Kunde geht. Sie rät nicht, was
+jemand denkt, wenn es niemand gesagt hat. Und sie ändert weder das Risk noch eine Warnung: Verwende **Mark incorrect**
+oder **It is over** in der Karte, dann ändert sich auch das Risk.
+
+Auch ohne die Zahl, zum Beispiel wenn dein Workspace kein Risk zeigt, kannst du Donna nach den Warnungen eines
+Accounts fragen.
+
+{/* screenshot needed: Donna panel beside an Account, with the answer to "Why is the Risk of Acme 85?" */}
+
+## Unbekannt ist nicht niedrig
+
+Wenn Aloy keine aktive Warnung hat, zeigt Risk **–** und das Wort **Unknown**. Aloy
+zeigt nicht 0, denn keine Warnung bedeutet nicht, dass der Kunde sicher ist.
+
+Eine Warnung, die zu alt ist, zählt nicht mehr, und dann ist Risk wieder unbekannt. Es sinkt nicht, denn
+Schweigen bedeutet nicht, dass es besser ist.
+
+Eine Frage mit **Please check** ändert Risk nie, bevor jemand **Yes, real** antwortet.
+
+## Risk in Segments und Listen verwenden
+
+Dort heißt es **Risk from warnings** und hat die Wörter Low, Medium und High.
+
+- **Segments**: Füge die Bedingung **Risk from warnings** is **High** hinzu, um alle Accounts zu sehen,
+  die zuerst Aufmerksamkeit brauchen.
+- **Listen**: Füge in **Accounts** und in **Contacts** die Spalte oder den Filter **Risk from warnings**
+  hinzu.
+
+Ein Account mit unbekanntem Risk ist dort leer. Er ist nie in einem Segment für **Low**. Ein neues Risk
+kann ein paar Minuten brauchen, bis es in einem Segment oder einer Liste steht.
+
+## Wann sich Risk ändert
+
+- Wenn du eine Warnung als falsch markierst, berechnet Aloy das Risk sofort neu. Ohne andere aktive
+  Warnung ist Risk wieder unbekannt. **Undo** bringt die Stufe zurück.
+- Wenn eine Warnung endet, weil der Kunde sagt, dass er bleibt, oder weil du **It is over** wählst, wird
+  Risk auch neu berechnet.
+- Wenn eine Message gelöscht wird oder ein Contact gelöscht wird, zählt die Warnung daraus nicht mehr.
+
+## Nur für Kunden
+
+Risk gilt für deine Kunden. Ein Account, der ein ehemaliger Kunde ist, oder einer, der noch kein Kunde
+ist, hat kein aktuelles Risk, und das Fenster der Zahl sagt, warum. Seine Warnungen bleiben mit ihrem Datum
+erhalten. Wenn der Account wieder Kunde wird, zählen nur neue Warnungen und Zusagen, die danach
+nicht gehalten wurden.

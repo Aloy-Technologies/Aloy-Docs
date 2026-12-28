@@ -1,0 +1,113 @@
+---
+title: Kunden archivieren, löschen und wiederherstellen
+description: Archiviere einen Account, erfasse Churn, stelle aus dem Trash wieder her und lösche Personendaten.
+releaseFlag: atlas_lifecycle
+---
+
+Wenn ein Kunde geht, wählst du, was passt:
+
+| Du möchtest | Nutze |
+|---|---|
+| einen Account aus der täglichen Arbeit nehmen und alles behalten | **Archive** |
+| den Tag festhalten, an dem eine Kundenbeziehung endete | **Mark as churned** |
+| einen Account oder Contact entfernen, mit 90 Tagen Bedenkzeit | **Delete** |
+| die Daten einer Person endgültig entfernen | **Erase this person** |
+
+Jeder Teammate kann archivieren, Churn erfassen, löschen und wiederherstellen. Nur ein Admin kann
+die Daten einer Person endgültig löschen.
+
+## Einen Account archivieren
+
+1. Öffne den Account und wähle im Menü **···** den Punkt **Archive…**.
+2. Wähle **Archive**.
+
+Der Account verlässt deine Listen und Segmente. Der Support läuft weiter. Seine Geschichte, Contacts und Issues bleiben.
+
+So holst du einen Account zurück:
+
+1. Öffne **Accounts** und wähle den Tab **Archived**. Jeder Account zeigt den Tag, an dem er archiviert
+   wurde.
+2. Wähle einen oder mehrere Accounts aus und dann **Unarchive**.
+
+Du kannst auch einen archivierten Account öffnen und in seinem Menü **···** den Punkt **Unarchive**
+wählen.
+
+## Einen Account als churned markieren
+
+1. Öffne den Account und wähle im Menü **···** den Punkt **Mark as churned…**.
+2. Setze den Tag, an dem die Kundenbeziehung endete. Er kann nicht in der Zukunft liegen. Ergänze bei
+   Bedarf einen Grund.
+3. Um den Account im selben Schritt zu archivieren, schalte **Also archive this Account** ein.
+4. Wähle **Mark as churned**.
+
+Das hält eine Tatsache fest. Es ändert keinen Score und entfernt nichts. Später kannst du im selben
+Menü **Change churn date…** oder **Remove the churn date…** wählen.
+
+## Einen Account oder Contact löschen
+
+1. Öffne den Account und wähle im Menü **···** den Punkt **Delete account**.
+2. Lies, was mit dem Account verknüpft ist und ab welchem Tag Aloy ihn endgültig löschen kann.
+3. Wähle **Move to the Trash**.
+
+Du kannst auch in der Tabelle **Accounts** einen Account auswählen und dann **Delete** wählen. Dieselbe
+Vorschau öffnet sich. Wenn du mehrere Accounts auswählst, zeigt Aloy keine Vorschau.
+
+Um einen Contact zu löschen, öffne ihn und wähle im Menü **···** den Punkt **Delete contact**.
+
+Du kannst den Account oder Contact 90 Tage lang wiederherstellen. Danach kann Aloy ihn endgültig
+löschen, und dann kannst du ihn nicht mehr wiederherstellen. Die Contacts, Issues, Kanäle und
+Sub-Accounts eines gelöschten Accounts bleiben, ohne Account.
+
+## Aus dem Trash wiederherstellen
+
+1. Öffne **Settings** → **Workspace** → **Trash**.
+2. Wähle **Accounts** oder **Contacts**.
+3. Finde den Eintrag und wähle **Restore**. Die Spalte **Restore before** zeigt den Tag, vor
+   dem du den Eintrag wiederherstellen kannst. Ab diesem Tag kann Aloy ihn endgültig löschen.
+
+Auch seine Verknüpfungen kommen zurück. Aloy sagt dir, was nicht zurückkam, zum Beispiel ein Kanal,
+der jetzt zu einem anderen Account gehört.
+
+## Die Daten einer Person endgültig löschen
+
+Nutze das, wenn dich eine Person bittet, ihre Daten zu entfernen. Du brauchst die Admin-Rolle.
+
+1. Öffne den Contact und wähle im Menü **···** den Punkt **Erase this person…**.
+2. Lies **What Aloy removes**.
+3. Lies **Check these by hand**. An diesen Stellen haben andere über die Person geschrieben. Aloy
+   entfernt diesen Text nicht. Öffne jede Stelle jetzt aus der Liste, damit du sie später ändern
+   kannst. Auch was ein Teammate Donna über die Person gefragt hat, steht in der Liste. Eine Session ist
+   privat: Nur dieser Teammate kann sie öffnen und löschen, und sie endet 90 Tage nach ihrer letzten
+   Nachricht. Aloy entfernt die Antworten von Donna über die Person und jede spätere Antwort derselben
+   Session.
+4. Gib den Namen oder die E-Mail-Adresse des Contacts ein.
+5. Wähle **Erase for good**. Die Meldung danach nennt die Stellen, die noch zu prüfen sind.
+
+Aloy entfernt die Person auch aus E-Mails anderer Personen: aus den Empfängern, aus der Kopie (Cc) und
+aus einem Betreff, der nur ihr Name ist oder ihre Adresse enthält. Wenn die Person aus einem
+gemeinsamen Postfach geschrieben hat, verschwindet ihr Name auch bei diesen Nachrichten. Ein Betreff
+mit dem Namen zwischen anderen Wörtern steht in der Liste zum Prüfen von Hand.
+
+Auch Slack-Nachrichten, die die Person geschrieben hat, bevor ein Teammate sie mit diesem Contact
+verknüpft hat, werden entfernt. Hat ein Teammate die Verknüpfung wieder aufgehoben, gehören diese
+Nachrichten zu einer anderen Person und bleiben.
+
+Auch was Donna geschrieben hat, wird entfernt, wenn sie Worte gelesen hat, die die Person nennen. Das
+gilt auch, wenn die Worte von einem anderen Kunden kommen. Die Worte der anderen Personen bleiben. Hat
+jemand die Worte geändert, nachdem Donna sie gelesen hat, dann kann Aloy nicht mehr sehen, wen die alten
+Worte genannt haben. Dann wird auch diese Antwort entfernt. So kann auch eine Antwort zu etwas anderem
+verschwinden. In der Session steht dann, dass die Antwort entfernt wurde, und du kannst Donna noch einmal
+fragen.
+
+Schreibt Donna eine Antwort oder einen Antwortentwurf, während du eine Person löschst, dann behält Aloy
+den Text nicht, auch wenn er von etwas anderem handelt. Der Teammate sieht eine Meldung und kann noch
+einmal fragen.
+:::caution[Das lässt sich nicht rückgängig machen]
+Der Contact geht nicht in den Trash. Nachrichten behalten ihren Platz im Thread, aber ihr Text wird
+ersetzt. Eine neue Nachricht derselben Person legt einen neuen Contact an.
+:::
+
+## Aloy behält deine Support-Historie
+
+Aloy löscht ein Issue nie wegen seines Alters, auch wenn es geschlossen oder archiviert ist. Wenn du alte
+Issues löschen lassen musst, schreib an den Support.

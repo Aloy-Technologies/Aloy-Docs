@@ -1,0 +1,145 @@
+---
+title: Eine Warnung lesen und korrigieren
+description: "Aloy erkennt, wenn ein Kunde sagt, dass er vielleicht geht oder unzufrieden ist. Sieh die Warnung mit den genauen Worten am Account, beende sie, wenn sie vorbei ist, und markiere sie als falsch, wenn Aloy sie falsch verstanden hat."
+releaseFlag: atlas_warnings
+---
+
+Ein Kunde schreibt manchmal, dass er vielleicht geht, zum Beispiel "We're considering alternatives."
+Aloy liest die Messages, die Kunden senden, und erkennt so einen Satz. Aloy zeigt ihn als **Warnung**
+am Account, mit den genauen Worten, damit du handeln kannst, bevor der Kunde entscheidet.
+
+## Was Aloy erkennt
+
+**Warnungen** sagen, dass der Kunde vielleicht geht oder unzufrieden ist:
+
+| Name in Aloy | Auf Deutsch | Was der Kunde sagt |
+|---|---|---|
+| **May switch if nothing changes** | Wechselt vielleicht, wenn sich nichts ändert | Er geht, wenn ein Problem bleibt oder wieder passiert. |
+| **Preparing to leave** | Bereitet den Wechsel vor | Er fragt nach einem Export aller Daten oder nach dem Weg zur Kündigung. |
+| **Reconsidering the subscription** | Überdenkt das Abo | Er ist nicht sicher, ob er verlängert. |
+| **Considering alternatives** | Sieht sich Alternativen an | Er schaut sich andere Produkte an. |
+| **Testing a competitor** | Testet einen Wettbewerber | Er probiert gerade ein anderes Produkt aus. |
+| **Decided to leave** | Hat entschieden zu gehen | Er verlässt euch. |
+| **Reported decision to leave** | Jemand berichtet, dass er geht | Eine andere Person sagt, dass er euch verlässt. |
+| **Stays only because a change is too hard** | Bleibt nur, weil ein Wechsel zu schwer ist | Er verlängert, weil ein Umzug zu viel Arbeit ist. |
+| **Threatens to stop payments or take legal steps** | Droht mit Zahlungsstopp oder Anwalt | Er hält eine Zahlung zurück, bis etwas funktioniert, will sein Geld zurück, weil etwas nicht funktioniert, lässt eine Zahlung von seiner Bank zurückholen oder spricht von einem Anwalt. Die Bitte, eine Rechnung zu korrigieren oder eine doppelte Abbuchung zu erstatten, ist keine Warnung. Auch eine Zahlung, die nur auf die korrigierte Rechnung wartet, ist keine. |
+| **Lost trust in us** | Hat das Vertrauen verloren | Er glaubt deinem Team nicht mehr. |
+| **Very unhappy** | Sehr unzufrieden | Er ist wütend über euer Produkt oder dein Team. |
+| **Frustrated**, **Disappointed** | Frustriert, enttäuscht | Eine Erfahrung mit eurem Produkt oder deinem Team war schlecht. |
+| **Says that we missed a promise** | Sagt, dass eine Zusage nicht gehalten wurde | Dein Team hat etwas zugesagt und nicht getan. |
+
+**Änderungen** sagen, dass beim Kunden etwas anders wird. Eine Änderung ist für sich allein kein Risk:
+
+| Name in Aloy | Auf Deutsch | Was der Kunde sagt |
+|---|---|---|
+| **Wants fewer seats** | Will weniger Plätze | Er möchte für weniger Personen zahlen. Aloy zeigt die Zahlen, wenn er sie klar nennt, zum Beispiel "30 of our 100 seats". |
+| **Cancels a product** | Kündigt ein Produkt | Er beendet ein Produkt und behält die anderen. |
+| **Our contact leaves** | Unser Kontakt geht | Die Person, mit der du sprichst, verlässt die Firma. |
+| **Somebody new looks at the contract** | Jemand Neues prüft den Vertrag | Eine neue Person prüft, wofür die Firma zahlt. |
+| **Somebody doubts the value** | Jemand zweifelt am Nutzen | Eine Person beim Kunden fragt, warum sie für euch zahlen. |
+
+**Gute Zeichen** sind **Wants to stay** (will bleiben) und **Speaks for us inside** (setzt sich in der
+eigenen Firma für euch ein).
+
+Wenn Aloy bei einer Warnung nicht sicher ist, fragt es dich zuerst. Lies
+[Antworten, wenn Aloy "Please check" fragt](/de/docs/getting-started/please-check/).
+
+:::tip
+Sag Aloy, was ihr verkauft, wer es nutzt und welche Wörter ihr benutzt. Ein Admin schreibt das unter
+**Settings**, **AI & agents**, [**Agent context**](/de/docs/getting-started/agent-context/) im Tab **Workspace**. Dieser Kontext hilft Aloy auch, die
+Messages eurer Kunden zu verstehen. Er löst nie allein eine Warnung aus, und Aloy verbirgt vorher die
+Namen darin, die es kennt.
+:::
+
+## Was keine Warnung ergibt
+
+- Eine Message von einem Teammate, eine automatische Antwort, ein weitergeleiteter oder zitierter Text
+  oder ein Import alter Messages.
+- Worte über eine andere Firma oder ein anderes Produkt.
+- Krankheit, Familie, Religion, Politik oder der eigene Job einer Person.
+
+## Wo du eine Warnung siehst
+
+1. Öffne **Accounts** und wähle den Account.
+2. Suche im Tab **Overview** die Karte **Warnings**.
+
+Jede Warnung zeigt:
+
+- ihren Namen, zum Beispiel **Considering alternatives**;
+- wie dringend sie ist, als Wort und als Farbe: **High risk** in Rot oder **Medium risk** in Gelb. Eine
+  Änderung zeigt **Change**, ein gutes Zeichen zeigt **Good sign**. Eine Warnung, die nicht mehr zählt, hat
+  keine Farbe;
+- **Caught by Aloy**: Aloy hat sie gefunden, kein Mensch hat sie eingetragen. **Reported by a Teammate**
+  heißt: Jemand aus deinem Team hat sie nach einem Gespräch aufgeschrieben;
+- die genauen Worte des Kunden, so wie sie in der Message stehen;
+- wer sie geschrieben hat, und wann;
+- **Open message**: die Message in ihrem Verlauf, im Issue;
+- **Next**: ein Satz, der sagt, was jetzt hilft.
+
+Dieselbe Karte steht im Tab **Overview** des Contacts, der die Worte geschrieben hat. Wenn dieselbe
+Person dasselbe noch einmal sagt, auch in einem anderen Kanal, bleibt es eine Warnung. Neben dem Titel
+steht, wie viele Warnungen aktiv sind, wie viele Änderungen es gibt und wie viele deine Prüfung brauchen.
+
+Wenn dir jemand erzählt, was eine andere Person denkt, steht an der Warnung **Reported by** mit dem Namen.
+Sie steht am Account und nicht an der Person, die es dir erzählt hat, und sie ändert das Risk dieser
+Person nicht. Solange Aloy den Account nicht kennt, findest du sie auf der Seite der Person, die es
+erzählt hat. Wenn die Person, um die es geht, es später selbst sagt, stehen beide Stellen in einer Warnung.
+
+{/* screenshot needed: Account, tab Overview, card Warnings with one active warning and the words of the customer */}
+
+## Eine Warnung als falsch markieren
+
+Aloy kann sich irren. Der Kunde kann eine andere Firma oder ein anderes Produkt meinen. Jeder Teammate
+kann eine Warnung korrigieren.
+
+1. Wähle in der Karte **Warnings** in der Zeile der Warnung **Mark incorrect**.
+2. Schreibe, warum sie falsch ist. Ein Grund ist Pflicht.
+3. Wähle **Mark incorrect**.
+
+Die Warnung bekommt die Markierung **Marked incorrect** und zählt nicht mehr. Sie bleibt in der Karte,
+mit den Worten, deinem Namen, der Zeit und deinem Grund. So sehen alle, was Aloy verstanden hat und
+wer es korrigiert hat.
+
+Um das rückgängig zu machen, wähle **Undo** in der Zeile der Warnung. Die Warnung ist wieder aktiv.
+
+## Wenn eine Warnung vorbei ist
+
+Eine Warnung endet auf drei Wegen:
+
+- **Der Kunde sagt es.** Wenn dieselbe Person klar schreibt, dass sie bleibt oder euch wieder vertraut,
+  enden ihre Warnungen dazu. Eine Reparatur, ein Danke oder ein geschlossenes Issue beendet keine Warnung.
+  Wenn sie eines eurer Produkte nennt, enden nur die Warnungen zu diesem Produkt. Eine Warnung zu einem
+  anderen Produkt bleibt, und auch eine, die kein Produkt nennt. Es zählt, wann die Worte gesagt wurden: Ein
+  Gespräch vom Montag, das du nach ihrem „Wir bleiben“ vom Mittwoch hochlädst, ergibt keine aktive Warnung.
+- **Du sagst es.** Wähle **It is over** in der Zeile der Warnung, schreibe, woher du es weißt, und wähle
+  **It is over**. Das hilft, wenn der Kunde es dir persönlich gesagt hat. Es geht auch bei einer Warnung, die
+  zu alt ist.
+- **Niemand sagt es noch einmal.** Nach 90 Tagen zählt eine einzelne schlechte Erfahrung nicht mehr.
+  Andere Warnungen enden nach 180 Tagen. Eine Entscheidung zu gehen bleibt, bis jemand sie ändert.
+
+Die Warnung bleibt mit Grund und Datum in der Karte. Um sie zurückzuholen, wähle **Undo**, oder
+**Count it again**, wenn sie zu alt war. Wenn der Kunde später dasselbe sagt, beginnt eine neue Warnung.
+Sie sagt, dass das Thema zurück ist.
+
+## Wenn eine Warnung stärker wird
+
+Ein Kunde nennt manchmal eine Bedingung, zum Beispiel "If it happens again, we switch." Wenn er schreibt,
+dass es wieder passiert ist, wird die Warnung stärker und zeigt beide Stellen.
+
+## Wenn sich die Message ändert
+
+- Wenn der Kunde die Nachricht in Slack bearbeitet und der Satz weg ist, endet die Warnung. Das Issue
+  zeigt den neuen Text. Wenn der neue Text dasselbe noch einmal sagt, bleibt die Warnung.
+- Wenn die Message gelöscht wird oder der Contact gelöscht wird, werden auch die Worte aus der Warnung
+  entfernt.
+
+## Die Timeline
+
+Der Tab **Timeline** des Accounts zeigt, wann Aloy eine Warnung erkannt hat, wann sie stärker wurde, wann
+und warum sie endete, wann ein Teammate sie als falsch markiert hat (mit dem Grund) und wann ein Teammate
+sie wiederhergestellt hat. Wähle den Filter **Warnings**, um nur diese Einträge zu sehen.
+
+## Was eine Warnung nicht tut
+
+Eine Warnung sendet nichts an den Kunden. Sie ändert nicht die Priorität oder den Assignee eines
+Issues, und sie ändert nicht den Owner eines Accounts.

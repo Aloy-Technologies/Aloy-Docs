@@ -1,0 +1,132 @@
+---
+title: Keep track of a promise to a customer
+description: "Aloy records what you promise to a customer, with the exact words and the date. Read where the promises show, how to record or correct one, and how Aloy asks if the customer heard back."
+releaseFlag: atlas_commitments
+---
+
+You write to a customer "We'll fix it by Friday." That is a **promise**: the customer now waits for
+you. Aloy records it when you send the Message, with the exact words, the date and your name. You do
+not need to do anything. Later Aloy asks you one question: did the customer hear back?
+
+Aloy never writes to the customer on its own. It records, shows and asks you.
+
+## What Aloy records
+
+Aloy reads a Message only when a Teammate sent it to a customer, in an Issue or directly in the
+Slack channel of the customer. From such a Message it records a clear promise: who promised, what,
+to whom, and the date when one was named. "By Friday" becomes the date of that Friday in your
+Personal timezone.
+
+Aloy records nothing from:
+
+- an internal note, a Donna session, a Broadcast or an automatic reply;
+- an import of old Messages, or a forwarded copy;
+- the same reply that you send again within seven days, or words that you quote from an earlier
+  Message: the first promise stays the only one;
+- a second new promise in one reply: Aloy records the first one, so record the other one by hand. A
+  new date for an earlier promise and a new promise with its own day in one reply both count;
+- a vague intention, for example "We'll look into it.", or an answer that is not sure.
+
+Such a Message is used only to find promises. It never makes a warning and never changes Risk.
+
+## Where you see promises
+
+- **In an Issue:** open the details at the right and find **Promises**.
+- **On an Account or a Contact:** the tab **Overview** has the card **Promises**.
+
+Open promises come first. Each one shows its state, the date, the words, who promised and to whom.
+**Caught by Aloy** means that Aloy recorded it from a Message. **Open message** opens that Message
+in its thread.
+
+{/* screenshot needed: Account, tab Overview, card Promises with one promise past its date and one open promise */}
+
+| State | Meaning |
+|---|---|
+| **Open** | The promise stands. |
+| **Past its date** | The date has passed and nobody said what happened. |
+| **Customer not told** | The Issue is closed, or its linked work or the Task is done, and the customer has not heard back. |
+| **Kept** | The customer heard back. |
+| **Missed** | A Teammate confirmed that the promise was not kept. |
+| **Withdrawn** | The promise no longer applies. |
+
+## Record a promise by hand
+
+Use this for a promise from a call or a meeting.
+
+1. In the card or the block **Promises**, select **Record a promise**.
+2. Write **What was promised**.
+3. Optional: set the **Due date**, the **Owner** and the Contact in **Promised to**.
+4. Select **Record promise**.
+
+The customer gets no message.
+
+## Correct a promise
+
+Aloy can be wrong, and plans change. Open the menu at the right of the promise.
+
+- **Edit**: change the words, the date, the owner or the Contact.
+- **New date**: when the old date changes, Aloy asks why. **The customer knows the new date** moves
+  the promise, and it is not a miss. **The date was wrong** is a correction. The promise keeps its
+  first date in its history.
+- **Withdrawn**: the promise no longer applies, for example because the customer no longer needs it.
+- **Remove, not a promise**: Aloy removes it and does not record it again from the same Message.
+  When the same promise is in a call and in an email, it does not come back from the other one.
+
+A new state and a removal have **Undo**. When you tell the customer a new date in a reply, for
+example "It now comes Tuesday.", Aloy moves the date for you.
+
+## A promise is kept when the customer hears back
+
+The work can be done while the customer still waits for your answer. So closing an Issue does not
+keep a promise. After you close an Issue or complete a Task that has an open promise, Aloy asks:
+
+- **Reply to Sarah**: the reply box opens. When you send the reply, the promise is **Kept**, and the
+  reply is the proof. The Issue stays closed. If the customer answers, the Issue opens again.
+- **Already told them**: the promise is **Kept**, with today as the day of your report.
+- **Later**: nothing changes. The promise shows **Customer not told** and comes in
+  [Donna's message](/en/docs/getting-started/daily-message/).
+
+The Issue is closed in each case. The question never blocks you. When an Issue closes in another
+way, for example from Slack, Aloy does not ask at that moment: the promise comes
+in Donna's message.
+
+{/* screenshot needed: the dialog after closing an Issue with one open promise, with Later, Already told them and Reply to Sarah */}
+
+## Answer in Donna's message
+
+Donna writes to you what waits for your answer, once a day or at the times that you choose. Read
+[Answer what waits for you in Donna's messages](/en/docs/getting-started/daily-message/) to open it, to answer
+and to hide an entry.
+
+A promise is in the message when its date has passed, or when the work is done and the customer has
+not heard back. It comes again each day until you answer. While the owner of a promise is Unavailable, their
+backup gets the question too.
+
+When the date has passed, mark one answer:
+
+- **Kept**: the customer heard back.
+- **New date**: set the new date and say if the customer knows it.
+- **Missed**: the promise was not kept.
+- **Withdrawn**: the promise no longer applies.
+
+When the work is done, mark **Already told them**, or select **Reply to Sarah** to open the reply box.
+
+{/* screenshot needed: the session page of Donna's message: one promise past its date with a marked answer, one that is answered, and the button Apply 1 answer */}
+
+Aloy asks first. A date that passed is not a miss, and an overdue Task is
+not a miss. When a Teammate leaves, their open promises move with their other work.
+
+## A missed promise and Risk
+
+A miss counts when a Teammate confirms it, or when the customer says that the promise was not kept. In the
+second case Aloy sets the promise to **Missed**, with the Message of the customer as the reason.
+
+When your Workspace has the card **Warnings**, the Account and the Contact then show the warning **Missed
+promise** with the words of the promise. It gives a Risk of at least 20. When the customer also had a bad
+experience with you, each missed promise adds 5 to its level, 10 at most. To change this, change the
+promise: **Open again** in its menu takes the miss back, and Risk is calculated again.
+
+## The Timeline
+
+The tab **Timeline** of the Account shows when a promise was recorded, changed, kept, missed or
+withdrawn, and when its date passed. Select the filter **Promises** to see only these entries.

@@ -1,0 +1,117 @@
+---
+title: See when it is time to talk to a customer
+description: "Aloy reminds the owner of an Account that a check-in, a strategic review or a renewal decision is due. Set how often, give a Segment its own rhythm, and answer a reminder."
+releaseFlag: atlas_check_ins
+---
+
+Aloy reminds you when it is time to talk to a customer in person. There are three reasons:
+
+| Reminder | When it comes |
+|---|---|
+| **Regular check-in** | Every month, counted from the last personal contact |
+| **Strategic review** | Every 3 months, counted from the last meeting with a Decision maker or an Executive sponsor |
+| **Renewal decision** | 90 days before the customer decides about the renewal |
+
+Every customer has them from the start. Aloy sends nothing to the customer and books no meeting.
+
+## What counts as a contact
+
+- A meeting with a person of the customer that is in Aloy.
+- A personal exchange of messages: you wrote, and the customer answered.
+
+An automatic message, a Broadcast and a message with no answer do not count.
+
+When Aloy knows no contact with an Account, the first reminder does not come today. It comes after 7
+days at the earliest and after one interval at the latest, so they do not all come at once.
+
+## Who gets the reminder
+
+The owner of the Account gets it. When the owner is **Unavailable**, their backup gets it, then the
+Co-owner. A renewal decision goes to the Sales tandem too. One person gets each reminder once.
+
+- **In Donna's message:** at most three a day, one line each, with the next step.
+- **As a notification:** only a renewal decision, in the confirmed triage channel of the person. A person
+  without a channel finds it in Donna's message.
+- **In the list:** open **Tasks** → **Check-ins** to see everything that is due, the oldest first. Select a
+  row to open the Account and answer there. The view **Nobody to remind** has the Accounts where nobody gets
+  a reminder: the Account has no owner, or its owner is away and nobody stands in for them.
+
+A check-in is not a task. It is not in the list of your tasks, and Aloy does not count it there.
+
+When a check-in and a review are due within 14 days, you get one reminder for both.
+
+{/* screenshot needed: Tasks, Check-ins, view Your Accounts, with a check-in, a review and a renewal decision */}
+
+## Answer a reminder
+
+Open the Account. The card **Check-ins** in the **Overview** has the two schedules, each renewal and the
+next step:
+
+- **Plan a meeting**: write the day. The reminder waits for this meeting. The other reminders go on.
+- **Add a check-in**: upload the transcript or answer three questions about the call. Without this
+  function, use **We met…** and write the day.
+- **Not needed now…**: choose the day on which Aloy asks again. To correct a wrong day, open the menu
+  and choose **Change the day of the reminder…**.
+- **It is decided**: for a renewal. Aloy does not ask again about this renewal. To take this
+  back, open the menu of the renewal on the Account and choose **It is not decided yet**.
+
+In Donna's message you can answer too. Select **We met**, **Not needed now** or **It is
+decided**. This only marks the answer, and **Apply** at the bottom saves it. **Plan a meeting…** opens at once.
+
+**Not needed now** moves the reminder for everybody. **Not now** only hides the line for you: the reminder
+stays on the Account and in the list.
+
+After the day of a planned meeting, Aloy asks you once if it took place. If it was canceled or missed,
+the reminder comes back. When **It took place** or **We met…** was wrong, open the menu and choose
+**Undo “It took place”**.
+
+{/* screenshot needed: Account, tab Overview, card Check-ins with a due check-in, a planned review and a renewal */}
+
+## Which day counts for a renewal
+
+Aloy uses the first of these days that it knows:
+
+1. The **planned renewal decision** of the customer or the **notice deadline**, whichever comes first. The
+   notice deadline is the last day on which the customer can cancel. Its property role is **Cancellation
+   notice deadline**.
+2. The **renewal date**.
+3. The **contract end**, only when no other date is known and the Account is a customer now. It is the
+   property role **Contract end date**. Aloy calls it "contract end", because
+   the end of a contract is not always a renewal.
+
+One Account gets one reminder for one contract, also when a renewal date comes later than the contract end.
+A renewal each month gets no reminder.
+
+The days come from Properties of the Account. An Admin gives a Property its role in **Settings** →
+**Workspace** → **Property roles**.
+
+## Accounts that are not customers
+
+A former customer, a lead and a prospect get no reminder.
+
+## Set how often (Admin)
+
+1. Open **Settings** → **Workspace** → **Check-ins**.
+2. Choose an interval for **Regular check-in** and **Strategic review**, or **Off**.
+3. Select **Save changes**.
+
+The card **Renewals** below changes something only when a billing tool or a CRM is connected.
+
+A new interval sends no reminders for the time before. Warnings about a customer still reach the owner
+when both are off.
+
+## Give a Segment its own rhythm (Admin)
+
+Your largest customers can have a check-in every 2 weeks, and small ones none.
+
+1. In **Settings** → **Workspace** → **Check-ins**, select **Add exception**.
+2. Write the name of an Account Segment and choose it.
+3. Set only what is different. **Not changed here** leaves it to the next Segment or to the Workspace.
+4. Put the exceptions in order with **Move up** and **Move down**. The first Segment that matches an
+   Account decides.
+5. Select **Save changes**.
+
+An Account that joins or leaves a Segment follows it from then on. When you delete a Segment that the
+settings use, Aloy asks you first. The next exception that matches then decides.
+
+{/* screenshot needed: Settings, Check-ins, with two exceptions for Segments */}

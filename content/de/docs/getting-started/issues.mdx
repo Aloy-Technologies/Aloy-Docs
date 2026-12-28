@@ -22,10 +22,10 @@ und **Closed**. Die Spalte setzt den State des Issues:
 | Closed | Closed |
 
 Nutze **On hold**, wenn ein Issue auf eure Entwicklung oder ein anderes Team wartet und gerade niemand
-etwas tun kann. Du oder eine Automation verschieben es dorthin. Eine Frage, die noch niemand
+etwas tun kann. Du verschiebst es dorthin. Eine Frage, die noch niemand
 beantwortet hat, bleibt in **New**.
 
-Automations lesen den State. Um die Spalte zu ändern, ziehst du die Karte in eine andere Spalte
+Um die Spalte zu ändern, ziehst du die Karte in eine andere Spalte
 oder wählst eine Spalte im Issue. Wenn du ein Issue beantwortest, wandert es nach
 **On customer**, außer es ist on hold.
 
@@ -36,6 +36,8 @@ Formulare gleich:
   öffnet sich wieder, auch wenn es vorher niemand beantwortet hat.
 - Ein Issue in **New** oder **On hold** geht zurück nach **On you**, wenn ein Teammate es schon
   beantwortet hat. Hat es noch niemand beantwortet, bleibt es, wo es ist.
+- Schreibt der Kunde, während du eine Antwort sendest, geht das Issue nach **On you**. Deine
+  Antwort beantwortet diese Nachricht nicht.
 - Eine automatische Antwort, zum Beispiel eine Abwesenheitsnotiz, verschiebt nichts.
 - Ein neu gesendetes Formular öffnet ein eigenes Issue in **New**, außer dieselbe Person hat wenige
   Minuten vorher ein Formular gesendet und dieses Issue ist noch offen.
@@ -95,7 +97,9 @@ die offenen Issues in **New** und **On you**, die niemandem oder dir zugewiesen 
 - **Internal note** bleibt in Aloy. Sie geht an keinen Channel. Tippe `@`, um eine Teamkollegin
   oder einen Teamkollegen zu erwähnen.
 - **+ Internal thread** startet einen Thread zum Issue in einem deiner internen Slack-Channels.
-  Antworten in diesem Thread erscheinen im Issue.
+  Antworten in diesem Thread erscheinen im Issue. Wenn das Issue zu einem anderen Account wechselt,
+  bleibt ein Thread im Channel des alten Accounts dort: Du kannst ihn lesen, und Aloy schreibt
+  nichts mehr hinein. Starte einen neuen Thread im Channel des neuen Accounts.
 
 Wenn du als Erste oder Erster auf ein Issue antwortest, das niemandem zugewiesen ist, weist Aloy
 es dir zu. Text, den du noch nicht gesendet hast, bleibt stehen, wenn du zu einem anderen Tab oder
@@ -109,7 +113,9 @@ eine Internal note, **Shift+C** schließt das Issue, und **Esc** führt zurück 
 **•••** rechts enthält **Close issue** und **Archive issue**.
 
 Ein archiviertes Issue öffnet sich schreibgeschützt. Ein Hinweis zeigt, wer es wann archiviert hat.
-Mit **Restore** arbeitest du wieder daran.
+Mit **Restore** arbeitest du wieder daran. In Slack ist es genauso: Aloy speichert keine Antwort in
+einem internen Thread eines archivierten Issues, die Buttons der Karte ändern nichts, und Slack
+sagt dir, warum.
 
 ## Ein Issue von Hand anlegen
 
